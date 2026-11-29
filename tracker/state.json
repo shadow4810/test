@@ -1,13 +1,7 @@
 {
-  "last_checked": "2026-11-29T11:00:00Z",
+  "last_checked": "2026-11-29T12:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
-    "session_01VcRiswB5sYcoK6PQqF8c6K": {
-      "title": "🟥 M08教材作成",
-      "base_title": "M08教材作成",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-10-14T14:13:34.156354Z"
-    },
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
       "base_title": "SFWローラの修理・高寿命化",
       "group": "🟧手作業",
@@ -156,7 +150,7 @@
       "title": "🟧 テストネット",
       "base_title": "テストネット",
       "group": "🟧手作業",
-      "updated_at": "2026-11-29T10:47:34.271449Z"
+      "updated_at": "2026-11-29T11:44:07.340518Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
