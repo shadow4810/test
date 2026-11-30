@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-30T12:00:00Z",
+  "last_checked": "2026-11-30T13:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -150,7 +150,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-11-30T11:56:18.251220Z"
+      "updated_at": "2026-11-30T12:56:17.937845Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
@@ -162,7 +162,7 @@
       "title": "🟥 EDU00002実施記録",
       "base_title": "EDU00002実施記録",
       "group": "🟥判断待ち",
-      "updated_at": "2026-11-30T11:12:20.162900Z"
+      "updated_at": "2026-11-30T12:07:00.105449Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
