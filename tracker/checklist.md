@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-11-30 08:00 UTC
+最終確認: 2026-11-30 09:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,6 +8,7 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
+- [ ] テストネット ／ 試用登録が終わったので進め方を選ぶ。1は voucher 開始の正式発表を待って1 FLOPで口座払いを試す、2は今すぐ1 FLOPで試す、3は見送る ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 - [ ] エージェント構築 ／ 届いたEDU00002 M03抜粋の講義ガイドPDF（3ページ）を確認する。cam-kit用の質問（使用機械と制御装置・CAM・STLの出どころ・工具リスト・NCの用途）にもまだ答えていない ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
@@ -28,7 +29,6 @@
 ## 🟧 手作業
 - [ ] CAMエージェント構築 ／ Drive に保存された比較図4枚（COMP・AREA・ED_END・ED_START）を確認する。STL単体では ED_END の隅Rを3.3と過小評価（設計値6.5）、STEP併用なら一致 ／ https://claude.ai/code/session_01CYJnVsMhssa41wkKXGWYMN
 - [ ] Perpdex残高付きウォレットポートフォリオ ／ サーバー起動済み。http://localhost:8080/ で表示を確認する（17の取得元すべて最新値を取得済み） ／ https://claude.ai/code/session_01CYJnVrqZfCJo69P5GkJ7CJ
-- [ ] テストネット ／ GitHub での申請を自分で出す（運営の返信待ちで推論は未実行。issue #1699・#327 は無反応、登録は 404） ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 - [ ] Copilot環境改善 ／ doc-review-kit.zip を作り直した（用語の指摘は Linter の結果だけ、MUST が0件なら「配布可（WANT n件）」と判定）。Copilot で改善ログを登録し、ZIP を差し替えて、もう一度レビューして確かめる ／ https://claude.ai/code/session_01CYJnVt5xMzd8pvaqQEtia4
 - [ ] FLOP20260930 ／ セッションが以前のメッセージで示したコマンドを実行する ／ https://claude.ai/code/session_01CYJnVsHcZh7y7pvtFkyFbJ
 - [ ] SFWローラの修理・高寿命化 ／ 肉盛り層の詳細を見るため、NiBas 776 W40 の PDF を themes/machine_materials/references/ に置く。あわせて、試験計画スライド v6 の確認と、Höganäs 粉末の入手先のヘガネスジャパン（048-583-5561 か iProS のフォーム）への問い合わせ ／ https://claude.ai/code/session_01VhcnY2XVmxoGGmjiRfGqa3
