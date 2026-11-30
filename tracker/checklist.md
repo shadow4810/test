@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-11-30 11:00 UTC
+最終確認: 2026-11-30 12:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,7 +8,7 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
-- [ ] EDU00002実施記録 ／ （アーカイブから戻ったセッション）M03 の記録は進捗ファイルと講師メモに反映済み。M04・M05 は 12/11 に変更。M06 の進行ガイドが未作成で 12/11 までに必要なので、作るよう指示する ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
+- [ ] EDU00002実施記録 ／ 講義進行資料 script_short_course_m00_m07.md が v0.4 に更新された（M04 §5 を追加、気孔の説明を追加、柱状晶の誤りを修正）。内容を確認する。M04・M05 は 12/11 に変更済みで、M06 の進行ガイドは 12/11 までに必要なので作るよう指示する ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] エージェント構築 ／ 届いたEDU00002 M03抜粋の講義ガイドPDF（3ページ）を確認する。cam-kit用の質問（使用機械と制御装置・CAM・STLの出どころ・工具リスト・NCの用途）にもまだ答えていない ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
@@ -37,7 +37,7 @@
 - [ ] M09実践形式まとめ ／ 11/9 の割り付け案と再造形での補完計画をチェックリスト §6 に追加し、progress §7 に順序変更を記録済み。11/9 に PT などを実施し、終わったら結果をセッションに伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟦 外部待ち
-- [ ] テストネット ／ 口座払いで1回推論を試す案が承認され、実行中。結果が出るのを待つ（出たら内容を確認する） ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
+- [ ] テストネット ／ 口座払いで1回推論を試す案は承認済み。FLOP の faucet 受け取りが保留中で、セッションが毎時47分に自動で再試行している。結果が出るのを待つ ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 
 ## ✅ 完了
 - [x] キグチの試験結果におけるCu-10Al降伏応力 ／ Cu-10Al の硬さは HV0.5 で A条件 177HV・C条件 173HV と回答済み（HRB は換算の参考値、比較には HV0.5 を使う）。要対応なし ／ https://claude.ai/code/session_01CYJnVu3nutyZjEwgjtWqMW
