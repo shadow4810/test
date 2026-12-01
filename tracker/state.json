@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-01T21:00:00Z",
+  "last_checked": "2026-12-01T22:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -163,6 +163,18 @@
       "base_title": "EDU00002実施記録",
       "group": "🟥判断待ち",
       "updated_at": "2026-11-30T12:07:01.228266Z"
+    },
+    "session_01CYJnVudUiGnto6nDc3dBFY": {
+      "title": "✅ リモートでCopilot操作",
+      "base_title": "リモートでCopilot操作",
+      "group": "✅完了",
+      "updated_at": "2026-12-01T21:41:32.355544Z"
+    },
+    "session_01CYJnVtzN3Bh1fgNcaRJpxK": {
+      "title": "🟧 Chrome 操作",
+      "base_title": "Chrome 操作",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-01T21:35:35.857968Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
