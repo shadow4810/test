@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-01 23:00 UTC
+最終確認: 2026-12-02 00:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,9 +8,8 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
-- [ ] テストネット ／ faucet 補充待ちから進め方を変え、前回の miner で 1 FLOP の推論を1回だけ試す案が出た。この進め方で1回試してよいか答える ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 - [ ] EDU00002実施記録 ／ 講義進行資料 script_short_course_m00_m07.md が v0.4 に更新された（M04 §5 を追加、気孔の説明を追加、柱状晶の誤りを修正）。内容を確認する。M04・M05 は 12/11 に変更済みで、M06 の進行ガイドは 12/11 までに必要なので作るよう指示する ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
-- [ ] エージェント構築 ／ 届いたEDU00002 M03抜粋の講義ガイドPDF（3ページ）を確認する。cam-kit用の質問（使用機械と制御装置・CAM・STLの出どころ・工具リスト・NCの用途）にもまだ答えていない ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
+- [ ] エージェント構築 ／ 牧野フライス製作所の資料PDF2件（EPX特殊タグ仕様説明書11ページ、HYPERI_EPXデータ運用資料4ページ）が届いた。内容を確認する。EDU00002 M03抜粋の講義ガイドPDFも未確認で、cam-kit用の質問（使用機械と制御装置・CAM・STLの出どころ・工具リスト・NCの用途）にもまだ答えていない ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
 - [ ] 放電加工たわみ計算ツール ／ 深さ方向の削りすぎは電極の傾きでは説明できないと分かった（7枚目の「合わない」はそのまま）。pptx（1枚目修正済み）の表示を確認し、原因をどう追うか決める ／ https://claude.ai/code/session_01CYJnVr5dxXHPjrhgdxLwNL
@@ -39,7 +38,7 @@
 - [ ] M09実践形式まとめ ／ 11/9 の割り付け案と再造形での補完計画をチェックリスト §6 に追加し、progress §7 に順序変更を記録済み。11/9 に PT などを実施し、終わったら結果をセッションに伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟦 外部待ち
-（なし）
+- [ ] テストネット ／ 前回の miner で 1 FLOP の推論を1回試したが、miner が応答せず失敗した。1 FLOP は返金済みで、損失は手数料の約0.02 FLOP、残高は5.97 FLOP。セッションは faucet の補充を待つことを勧めている。補充されるのを待つ ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 
 ## ✅ 完了
 - [x] リモートでCopilot操作 ／ （新しいセッション）Copilot の操作を終えてタブを閉じた。要対応なし ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
