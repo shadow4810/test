@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-02T13:00:00Z",
+  "last_checked": "2026-12-02T14:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -237,10 +237,16 @@
       "updated_at": "2026-12-02T12:50:42.727727Z"
     },
     "session_01CYJnVtdVBJLvpoUqssoSvc": {
-      "title": "フォルダ整理",
+      "title": "🟥 フォルダ整理",
       "base_title": "フォルダ整理",
-      "group": "作業中",
-      "updated_at": "2026-12-02T12:59:28.437027Z"
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-02T13:04:48.983177Z"
+    },
+    "session_01CYJnVq8cHEaQ3Q4DsR56gU": {
+      "title": "🟥 Winroof形状特徴から欠陥分類エージェント構築",
+      "base_title": "Winroof形状特徴から欠陥分類エージェント構築",
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-02T13:02:30.457683Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
