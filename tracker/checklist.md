@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-02 21:00 UTC
+最終確認: 2026-12-02 22:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -37,7 +37,6 @@
 - [ ] 開発ツール作成 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）edm_detail_info を電極名順に並べ替え、SPEC 4.7・TESTPLAN 7.6 に改定、104件のテストは通過。USB への同期と NX 実機での確認を行う ／ https://claude.ai/code/session_01CYJnVsjq9QEQYcbkSFsBNL
 - [ ] 入力UIツール作成 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）SPEC 4.7・TESTPLAN 7.6 への改定で入力ツールに影響がないことは確認済み。残っている手作業を確認する ／ https://claude.ai/code/session_01CYJnVtbQRExU3eKpVAsWsm
 - [ ] EPXeditor開発 ／ v3.8 で、斜め放電でも放電方向欄に深さを1つ入れれば X・Y・Z が自動で計算されるようになった（ブラウザでの試験は全部合格）。Hyper i の実機で HOLE03 を使って確かめる ／ https://claude.ai/code/session_01CYJnVtiw7DdKU1y9Fhiv4U
-- [ ] Chrome 操作 ／ （新しいセッション）PCのフォルダがつながっていない。PCで Claude デスクトップアプリの「設定 → Claude Code → Remote Control」を有効にするか、作業フォルダで claude remote-control を実行してから、セッションに「準備できた」と送る ／ https://claude.ai/code/session_01CYJnVtzN3Bh1fgNcaRJpxK
 - [ ] CAMエージェント構築 ／ Drive に保存された比較図4枚（COMP・AREA・ED_END・ED_START）を確認する。STL単体では ED_END の隅Rを3.3と過小評価（設計値6.5）、STEP併用なら一致 ／ https://claude.ai/code/session_01CYJnVsMhssa41wkKXGWYMN
 - [ ] Perpdex残高付きウォレットポートフォリオ ／ サーバー起動済み。http://localhost:8080/ で表示を確認する（17の取得元すべて最新値を取得済み） ／ https://claude.ai/code/session_01CYJnVrqZfCJo69P5GkJ7CJ
 - [ ] Copilot環境改善 ／ doc-review-kit.zip を作り直した（用語の指摘は Linter の結果だけ、MUST が0件なら「配布可（WANT n件）」と判定）。Copilot で改善ログを登録し、ZIP を差し替えて、もう一度レビューして確かめる ／ https://claude.ai/code/session_01CYJnVt5xMzd8pvaqQEtia4

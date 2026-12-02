@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-02T21:00:00Z",
+  "last_checked": "2026-12-02T22:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -170,12 +170,6 @@
       "group": "✅完了",
       "updated_at": "2026-12-01T21:41:32.355544Z"
     },
-    "session_01CYJnVtzN3Bh1fgNcaRJpxK": {
-      "title": "🟧 Chrome 操作",
-      "base_title": "Chrome 操作",
-      "group": "🟧手作業",
-      "updated_at": "2026-12-01T21:35:35.857968Z"
-    },
     "session_01CYJnVrwwPTJTbFP6i3jHZu": {
       "title": "🟧 EDU00001実施記録",
       "base_title": "EDU00001実施記録",
@@ -222,7 +216,7 @@
       "title": "🟧 EPXeditor開発",
       "base_title": "EPXeditor開発",
       "group": "🟧手作業",
-      "updated_at": "2026-12-02T20:47:27.289762Z"
+      "updated_at": "2026-12-02T21:42:15.398475Z"
     },
     "session_01CYJnVurHQANEfMxrWC9AZ5": {
       "title": "🟥 M14 学習目標と確認テスト",
