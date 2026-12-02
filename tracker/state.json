@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-02T12:00:00Z",
+  "last_checked": "2026-12-02T13:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -175,6 +175,72 @@
       "base_title": "Chrome 操作",
       "group": "🟧手作業",
       "updated_at": "2026-12-01T21:35:35.857968Z"
+    },
+    "session_01CYJnVrwwPTJTbFP6i3jHZu": {
+      "title": "🟧 EDU00001実施記録",
+      "base_title": "EDU00001実施記録",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-02T12:50:48.752653Z"
+    },
+    "session_01CYJnVsKvTzDs3p8Uw2odVA": {
+      "title": "🟧 EPX_generator開発",
+      "base_title": "EPX_generator開発",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-02T12:52:38.955862Z"
+    },
+    "session_01CYJnVsjq9QEQYcbkSFsBNL": {
+      "title": "🟧 開発ツール作成",
+      "base_title": "開発ツール作成",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-02T12:52:42.684352Z"
+    },
+    "session_01CYJnVtbQRExU3eKpVAsWsm": {
+      "title": "🟧 入力UIツール作成",
+      "base_title": "入力UIツール作成",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-02T12:52:46.864878Z"
+    },
+    "session_01CYJnVtoPyzhGyXoPg1Ufst": {
+      "title": "🟦 EPXgen予備",
+      "base_title": "EPXgen予備",
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-02T12:52:55.801270Z"
+    },
+    "session_01CYJnVrdtgz4eVw8D5nudK5": {
+      "title": "🟥 自動電極設計",
+      "base_title": "自動電極設計",
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-02T12:58:14.506078Z"
+    },
+    "session_01CYJnVrAqFFo1MkhPYXvBRG": {
+      "title": "🟥 開始高さ自動設定ツール",
+      "base_title": "開始高さ自動設定ツール",
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-02T12:57:45.714913Z"
+    },
+    "session_01CYJnVtiw7DdKU1y9Fhiv4U": {
+      "title": "🟧 EPXeditor開発",
+      "base_title": "EPXeditor開発",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-02T12:52:06.802104Z"
+    },
+    "session_01CYJnVurHQANEfMxrWC9AZ5": {
+      "title": "🟥 M14 学習目標と確認テスト",
+      "base_title": "M14 学習目標と確認テスト",
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-02T12:50:25.930863Z"
+    },
+    "session_01CYJnVt7JjKeDRY242ZM8Q7": {
+      "title": "🟥 M15教材作成",
+      "base_title": "M15教材作成",
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-02T12:50:42.727727Z"
+    },
+    "session_01CYJnVtdVBJLvpoUqssoSvc": {
+      "title": "フォルダ整理",
+      "base_title": "フォルダ整理",
+      "group": "作業中",
+      "updated_at": "2026-12-02T12:59:28.437027Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"

@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-02 12:00 UTC
+最終確認: 2026-12-02 13:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,6 +8,10 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
+- [ ] M14 学習目標と確認テスト ／ （アーカイブから戻した）提案1（演習②を3回に分割）と提案3（§4.3.1に用語の予告）を本文とspecに反映し、コミットしてPDFを送付済み。PDFを確認する ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
+- [ ] M15教材作成 ／ （アーカイブから戻した）spec・本文・確認テスト10問の v0.1 下書きができた（未コミット）。確認し、未決事項3件に答える ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
+- [ ] 自動電極設計 ／ （新しいセッション）作られたばかりで、まだやり取りがない。最初の指示を出す ／ https://claude.ai/code/session_01CYJnVrdtgz4eVw8D5nudK5
+- [ ] 開始高さ自動設定ツール ／ （新しいセッション）作られたばかりで、まだやり取りがない。最初の指示を出す ／ https://claude.ai/code/session_01CYJnVrAqFFo1MkhPYXvBRG
 - [ ] EDU00002実施記録 ／ 講義進行資料 script_short_course_m00_m07.md が v0.4 に更新された（M04 §5 を追加、気孔の説明を追加、柱状晶の誤りを修正）。内容を確認する。M04・M05 は 12/11 に変更済みで、M06 の進行ガイドは 12/11 までに必要なので作るよう指示する ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] エージェント構築 ／ 牧野フライス製作所の資料PDF2件（EPX特殊タグ仕様説明書11ページ、HYPERI_EPXデータ運用資料4ページ）が届いた。内容を確認する。EDU00002 M03抜粋の講義ガイドPDFも未確認で、cam-kit用の質問（使用機械と制御装置・CAM・STLの出どころ・工具リスト・NCの用途）にもまだ答えていない ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
@@ -27,6 +31,11 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 
 ## 🟧 手作業
+- [ ] EDU00001実施記録 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）worklog の粉末作業ログに 11/27 ホッパ2簡易清掃を追記して検証済み。SharePoint へのデプロイがまだなので行う ／ https://claude.ai/code/session_01CYJnVrwwPTJTbFP6i3jHZu
+- [ ] EPX_generator開発 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）半角英数字の名前で作り直した zip（9ファイル）を受け取り、現場で使って確かめる ／ https://claude.ai/code/session_01CYJnVsKvTzDs3p8Uw2odVA
+- [ ] 開発ツール作成 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）edm_detail_info を電極名順に並べ替え、SPEC 4.7・TESTPLAN 7.6 に改定、104件のテストは通過。USB への同期と NX 実機での確認を行う ／ https://claude.ai/code/session_01CYJnVsjq9QEQYcbkSFsBNL
+- [ ] 入力UIツール作成 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）SPEC 4.7・TESTPLAN 7.6 への改定で入力ツールに影響がないことは確認済み。残っている手作業を確認する ／ https://claude.ai/code/session_01CYJnVtbQRExU3eKpVAsWsm
+- [ ] EPXeditor開発 ／ （アーカイブから戻した）座標系番号は電極詳細の加工点座標欄・座標一覧ツール・EPX比較の3か所で見られる（閲覧のみ）と案内あり。実際のツールで確認する ／ https://claude.ai/code/session_01CYJnVtiw7DdKU1y9Fhiv4U
 - [ ] Chrome 操作 ／ （新しいセッション）PCのフォルダがつながっていない。PCで Claude デスクトップアプリの「設定 → Claude Code → Remote Control」を有効にするか、作業フォルダで claude remote-control を実行してから、セッションに「準備できた」と送る ／ https://claude.ai/code/session_01CYJnVtzN3Bh1fgNcaRJpxK
 - [ ] CAMエージェント構築 ／ Drive に保存された比較図4枚（COMP・AREA・ED_END・ED_START）を確認する。STL単体では ED_END の隅Rを3.3と過小評価（設計値6.5）、STEP併用なら一致 ／ https://claude.ai/code/session_01CYJnVsMhssa41wkKXGWYMN
 - [ ] Perpdex残高付きウォレットポートフォリオ ／ サーバー起動済み。http://localhost:8080/ で表示を確認する（17の取得元すべて最新値を取得済み） ／ https://claude.ai/code/session_01CYJnVrqZfCJo69P5GkJ7CJ
@@ -38,8 +47,12 @@
 - [ ] M09実践形式まとめ ／ 11/9 の割り付け案と再造形での補完計画をチェックリスト §6 に追加し、progress §7 に順序変更を記録済み。11/9 に PT などを実施し、終わったら結果をセッションに伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟦 外部待ち
+- [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] テストネット ／ 推論は4回成功済み（残高3.94 FLOP）。12/3 の faucet 補充に向けて受け取り方を設定済み。12:00 UTC にテストネット改定の予告を確認し、反映されるかは定期監視で追う。12/3 の補充と改定の反映を待つ ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 
 ## ✅ 完了
 - [x] リモートでCopilot操作 ／ （新しいセッション）Copilot の操作を終えてタブを閉じた。要対応なし ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
 - [x] キグチの試験結果におけるCu-10Al降伏応力 ／ Cu-10Al の硬さは HV0.5 で A条件 177HV・C条件 173HV と回答済み（HRB は換算の参考値、比較には HV0.5 を使う）。要対応なし ／ https://claude.ai/code/session_01CYJnVu3nutyZjEwgjtWqMW
+
+## ⏳ 作業中（区分は次回つける）
+- [ ] フォルダ整理 ／ （新しいセッション）12:59 UTC 時点で作業中。終わったら区分を決める ／ https://claude.ai/code/session_01CYJnVtdVBJLvpoUqssoSvc
