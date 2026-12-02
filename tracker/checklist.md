@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-02 05:00 UTC
+最終確認: 2026-12-02 09:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -38,7 +38,7 @@
 - [ ] M09実践形式まとめ ／ 11/9 の割り付け案と再造形での補完計画をチェックリスト §6 に追加し、progress §7 に順序変更を記録済み。11/9 に PT などを実施し、終わったら結果をセッションに伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟦 外部待ち
-- [ ] テストネット ／ 推論は4回成功済み（残高3.94 FLOP）。04:47 UTC の確認では、公式Xに新しい投稿なし、FLOP Chat 公開、faucet のルール変更なし、CLI 0.10.8 リリース、gateway は停止中（記録は tasks/todo.md）。gateway の復旧と faucet 補充を待つ ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
+- [ ] テストネット ／ 推論は4回成功済み（残高3.94 FLOP）。gateway は 04:47 UTC 時点で停止中。08:30 UTC にXで紹介されたツールを読み、推論の前に FLOPScan で miner の状態を確かめる案を得た（ツール自体は入れない）。gateway の復旧と faucet 補充を待つ ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 
 ## ✅ 完了
 - [x] リモートでCopilot操作 ／ （新しいセッション）Copilot の操作を終えてタブを閉じた。要対応なし ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
