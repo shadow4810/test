@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-02T22:00:00Z",
+  "last_checked": "2026-12-02T23:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -138,7 +138,7 @@
       "title": "🟥 エージェント構築",
       "base_title": "エージェント構築",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-02T20:48:05.096651Z"
+      "updated_at": "2026-12-02T22:20:48.515011Z"
     },
     "session_01CYJnVsMhssa41wkKXGWYMN": {
       "title": "🟧 CAMエージェント構築",
@@ -150,7 +150,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-02T20:36:45.101357Z"
+      "updated_at": "2026-12-02T22:47:34.146517Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
@@ -216,7 +216,7 @@
       "title": "🟧 EPXeditor開発",
       "base_title": "EPXeditor開発",
       "group": "🟧手作業",
-      "updated_at": "2026-12-02T21:42:15.398475Z"
+      "updated_at": "2026-12-02T22:19:10.356649Z"
     },
     "session_01CYJnVurHQANEfMxrWC9AZ5": {
       "title": "🟥 M14 学習目標と確認テスト",
@@ -237,10 +237,10 @@
       "updated_at": "2026-12-02T20:47:57.318339Z"
     },
     "session_01CYJnVq8cHEaQ3Q4DsR56gU": {
-      "title": "🟥 Winroof形状特徴から欠陥分類エージェント構築",
+      "title": "🟧 Winroof形状特徴から欠陥分類エージェント構築",
       "base_title": "Winroof形状特徴から欠陥分類エージェント構築",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-12-02T20:45:57.180042Z"
+      "group": "🟧",
+      "updated_at": "2026-12-02T22:32:30.830873Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
