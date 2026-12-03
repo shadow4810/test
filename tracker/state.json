@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-03T09:00:00Z",
+  "last_checked": "2026-12-03T10:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -138,7 +138,7 @@
       "title": "🟥 エージェント構築",
       "base_title": "エージェント構築",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-02T22:20:48.515011Z"
+      "updated_at": "2026-12-03T09:26:26.897729Z"
     },
     "session_01CYJnVsMhssa41wkKXGWYMN": {
       "title": "🟧 CAMエージェント構築",
@@ -222,7 +222,7 @@
       "title": "🟥 M14 学習目標と確認テスト",
       "base_title": "M14 学習目標と確認テスト",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-03T08:11:26.222563Z"
+      "updated_at": "2026-12-03T09:57:45.740989Z"
     },
     "session_01CYJnVt7JjKeDRY242ZM8Q7": {
       "title": "🟥 M15教材作成",

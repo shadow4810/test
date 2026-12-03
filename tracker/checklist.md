@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-03 09:00 UTC
+最終確認: 2026-12-03 10:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,12 +8,12 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
-- [ ] M14 学習目標と確認テスト ／ 作業を再開し、08:11 UTC からセッションが確認を求めて止まっている。画面を開いて答える ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
+- [ ] M14 学習目標と確認テスト ／ 2時間版に作り直す計画が出た。この計画で進めてよいか答える（特に演習②を自習課題にする点と、§4.3.3 の硬さを残す点）。あわせて材料技術部とプロセス技術部の保有設備ページ（SharePoint）の URL を渡す ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
 - [ ] M15教材作成 ／ （アーカイブから戻した）spec・本文・確認テスト10問の v0.1 下書きができた（未コミット）。確認し、未決事項3件に答える ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] 自動電極設計 ／ 既存の資産を調べ、機能を6つに分けて棚卸しした（spec_electrode_design_inventory.md、コミット済み）。入力は形状ソリッドと範囲シートに電極ごとの項目を加える案、言語は Python、形はブーリアン方式がおすすめ。この方針で進めてよいか決める ／ https://claude.ai/code/session_01CYJnVrdtgz4eVw8D5nudK5
 - [ ] 開始高さ自動設定ツール ／ 仕様書を書く前の質問5つに答える（POS_Z_n の式とのつなぎ方、逃げ量は何 mm か、前加工面の扱いは安全側か滑らかか、ワーク以外に治具やクランプも確認するか など） ／ https://claude.ai/code/session_01CYJnVrAqFFo1MkhPYXvBRG
 - [ ] EDU00002実施記録 ／ 講義進行資料 script_short_course_m00_m07.md が v0.4 に更新された（M04 §5 を追加、気孔の説明を追加、柱状晶の誤りを修正）。内容を確認する。M04・M05 は 12/11 に変更済みで、M06 の進行ガイドは 12/11 までに必要なので作るよう指示する ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
-- [ ] エージェント構築 ／ kit の案が全部で18件、分野別の表で出た。すぐ作れるのは spc・msa・tolstack、DED 教育向けは quiz-grade と edu-kit の組み合わせ。作るものを番号で選ぶ（選べば仕様の下書きを作る） ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
+- [ ] エージェント構築 ／ 摩耗幅を画像から測るエージェントは作れると回答あり（VB・VBmax の算出と境界の重ね表示ができる。精度は撮影条件しだい）。進めるか決め、進めるなら実画像5〜10枚と手で測った VB 値を用意する。kit をどれにするか（spc・msa・tolstack など）もまだ決めていない ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
 - [ ] 放電加工たわみ計算ツール ／ 深さ方向の削りすぎは電極の傾きでは説明できないと分かった（7枚目の「合わない」はそのまま）。pptx（1枚目修正済み）の表示を確認し、原因をどう追うか決める ／ https://claude.ai/code/session_01CYJnVr5dxXHPjrhgdxLwNL
