@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-03 12:00 UTC
+最終確認: 2026-12-03 13:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -11,7 +11,7 @@
 - [ ] M14 学習目標と確認テスト ／ 本文 v0.4（16ページ）と確認テスト v0.3（10問）の PDF が届いた。読んで、本文から削った3か所でよいか答える ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
 - [ ] M15教材作成 ／ （アーカイブから戻した）spec・本文・確認テスト10問の v0.1 下書きができた（未コミット）。確認し、未決事項3件に答える ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] 自動電極設計 ／ 既存の資産を調べ、機能を6つに分けて棚卸しした（spec_electrode_design_inventory.md、コミット済み）。入力は形状ソリッドと範囲シートに電極ごとの項目を加える案、言語は Python、形はブーリアン方式がおすすめ。この方針で進めてよいか決める ／ https://claude.ai/code/session_01CYJnVrdtgz4eVw8D5nudK5
-- [ ] 開始高さ自動設定ツール ／ 仕様書を書く前の質問5つに答える（POS_Z_n の式とのつなぎ方、逃げ量は何 mm か、前加工面の扱いは安全側か滑らかか、ワーク以外に治具やクランプも確認するか など） ／ https://claude.ai/code/session_01CYJnVrAqFFo1MkhPYXvBRG
+- [ ] 開始高さ自動設定ツール ／ 確認3点に答える（①電極は位置1の終了姿勢で置かれ、位置nは平行移動だけか、回転の有無と中心 ②vu_UNIQUEsp=1に切り替えて案A・B・Cのどれにするか、位置5〜9の持ち上げ式は何か ③位置1の開始点XYのずれ(+50,+5)はテンプレのサンプル値か意図的か） ／ https://claude.ai/code/session_01CYJnVrAqFFo1MkhPYXvBRG
 - [ ] EDU00002実施記録 ／ 講義進行資料 script_short_course_m00_m07.md が v0.4 に更新された（M04 §5 を追加、気孔の説明を追加、柱状晶の誤りを修正）。内容を確認する。M04・M05 は 12/11 に変更済みで、M06 の進行ガイドは 12/11 までに必要なので作るよう指示する ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] エージェント構築 ／ 刃の摩耗の画像解析は、学習型（ランダムフォレスト）にすると誤差の中央値が 0.066→0.057 mm に下がった。学習型に進むか決める。進めるなら社内の顕微鏡画像20〜30枚に摩耗の輪郭を描いて渡し、Copilot で Pillow が動くかも確かめる。kit をどれにするかもまだ決めていない ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
@@ -52,6 +52,5 @@
 - [ ] テストネット ／ 推論は1回成功（残高4.2 FLOP）。Flop Chat の voucher は追わず、空いたときに1回試すだけにする方針。主な補充は次の自動実行 12/4 15:11 JST（06:11 UTC）。その結果を待つ ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 
 ## ✅ 完了
-- [x] mechanical-engineering-skills ／ （新しいセッション）やり取りを終え、お礼で締めくくった。残りの作業なし ／ https://claude.ai/code/session_01CYJnVuFGEtUNabmHtRiAoy
 - [x] リモートでCopilot操作 ／ （新しいセッション）Copilot の操作を終えてタブを閉じた。要対応なし ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
 - [x] キグチの試験結果におけるCu-10Al降伏応力 ／ Cu-10Al の硬さは HV0.5 で A条件 177HV・C条件 173HV と回答済み（HRB は換算の参考値、比較には HV0.5 を使う）。要対応なし ／ https://claude.ai/code/session_01CYJnVu3nutyZjEwgjtWqMW

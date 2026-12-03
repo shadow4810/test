@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-03T12:00:00Z",
+  "last_checked": "2026-12-03T13:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -210,7 +210,7 @@
       "title": "🟥 開始高さ自動設定ツール",
       "base_title": "開始高さ自動設定ツール",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-02T23:08:53.475960Z"
+      "updated_at": "2026-12-03T12:16:01.205085Z"
     },
     "session_01CYJnVtiw7DdKU1y9Fhiv4U": {
       "title": "🟧 EPXeditor開発",
@@ -241,12 +241,6 @@
       "base_title": "Winroof形状特徴から欠陥分類エージェント構築",
       "group": "🟧",
       "updated_at": "2026-12-02T22:32:30.830873Z"
-    },
-    "session_01CYJnVuFGEtUNabmHtRiAoy": {
-      "title": "✅ mechanical-engineering-skills",
-      "base_title": "mechanical-engineering-skills",
-      "group": "✅",
-      "updated_at": "2026-12-03T11:58:17.985307Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
