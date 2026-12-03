@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-03 08:00 UTC
+最終確認: 2026-12-03 09:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,7 +8,7 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
-- [ ] M14 学習目標と確認テスト ／ （アーカイブから戻した）提案1（演習②を3回に分割）と提案3（§4.3.1に用語の予告）を本文とspecに反映し、コミットしてPDFを送付済み。PDFを確認する ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
+- [ ] M14 学習目標と確認テスト ／ 作業を再開し、08:11 UTC からセッションが確認を求めて止まっている。画面を開いて答える ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
 - [ ] M15教材作成 ／ （アーカイブから戻した）spec・本文・確認テスト10問の v0.1 下書きができた（未コミット）。確認し、未決事項3件に答える ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] 自動電極設計 ／ 既存の資産を調べ、機能を6つに分けて棚卸しした（spec_electrode_design_inventory.md、コミット済み）。入力は形状ソリッドと範囲シートに電極ごとの項目を加える案、言語は Python、形はブーリアン方式がおすすめ。この方針で進めてよいか決める ／ https://claude.ai/code/session_01CYJnVrdtgz4eVw8D5nudK5
 - [ ] 開始高さ自動設定ツール ／ 仕様書を書く前の質問5つに答える（POS_Z_n の式とのつなぎ方、逃げ量は何 mm か、前加工面の扱いは安全側か滑らかか、ワーク以外に治具やクランプも確認するか など） ／ https://claude.ai/code/session_01CYJnVrAqFFo1MkhPYXvBRG
