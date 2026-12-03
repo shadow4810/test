@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-03T13:00:00Z",
+  "last_checked": "2026-12-03T14:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -19,12 +19,6 @@
       "base_title": "M09教材作成",
       "group": "🟥判断待ち",
       "updated_at": "2026-10-14T13:16:37.702641Z"
-    },
-    "session_01SVgbt7VeVyvk4xwFRoSeMe": {
-      "title": "🟥 ノズル閉塞を防ぐ休止条件の検証",
-      "base_title": "ノズル閉塞を防ぐ休止条件の検証",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-10-14T13:16:21.554534Z"
     },
     "session_01G7qbF8WDGPVjYBcqwzYuqW": {
       "title": "🟥 M13講師メモ",
@@ -135,10 +129,10 @@
       "updated_at": "2026-11-24T12:04:52.350092Z"
     },
     "session_01CYJnVs7GTusDmomLm1YC2v": {
-      "title": "🟥 エージェント構築",
+      "title": "🟧 エージェント構築",
       "base_title": "エージェント構築",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-12-03T11:06:47.967878Z"
+      "group": "🟧",
+      "updated_at": "2026-12-03T13:58:28.402936Z"
     },
     "session_01CYJnVsMhssa41wkKXGWYMN": {
       "title": "🟧 CAMエージェント構築",
