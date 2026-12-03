@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-02T23:00:00Z",
+  "last_checked": "2026-12-03T00:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -204,13 +204,13 @@
       "title": "🟥 自動電極設計",
       "base_title": "自動電極設計",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-02T12:58:14.506078Z"
+      "updated_at": "2026-12-02T23:07:09.793658Z"
     },
     "session_01CYJnVrAqFFo1MkhPYXvBRG": {
       "title": "🟥 開始高さ自動設定ツール",
       "base_title": "開始高さ自動設定ツール",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-02T12:57:45.714913Z"
+      "updated_at": "2026-12-02T23:08:53.475960Z"
     },
     "session_01CYJnVtiw7DdKU1y9Fhiv4U": {
       "title": "🟧 EPXeditor開発",
