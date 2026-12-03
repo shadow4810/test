@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-03T11:00:00Z",
+  "last_checked": "2026-12-03T12:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -138,7 +138,7 @@
       "title": "🟥 エージェント構築",
       "base_title": "エージェント構築",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-03T09:26:26.897729Z"
+      "updated_at": "2026-12-03T11:06:47.967878Z"
     },
     "session_01CYJnVsMhssa41wkKXGWYMN": {
       "title": "🟧 CAMエージェント構築",
@@ -150,7 +150,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-03T10:50:51.272669Z"
+      "updated_at": "2026-12-03T11:51:51.740030Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
@@ -222,7 +222,7 @@
       "title": "🟥 M14 学習目標と確認テスト",
       "base_title": "M14 学習目標と確認テスト",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-03T10:55:59.651102Z"
+      "updated_at": "2026-12-03T11:29:28.189971Z"
     },
     "session_01CYJnVt7JjKeDRY242ZM8Q7": {
       "title": "🟥 M15教材作成",
@@ -241,6 +241,12 @@
       "base_title": "Winroof形状特徴から欠陥分類エージェント構築",
       "group": "🟧",
       "updated_at": "2026-12-02T22:32:30.830873Z"
+    },
+    "session_01CYJnVuFGEtUNabmHtRiAoy": {
+      "title": "✅ mechanical-engineering-skills",
+      "base_title": "mechanical-engineering-skills",
+      "group": "✅",
+      "updated_at": "2026-12-03T11:58:17.985307Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
