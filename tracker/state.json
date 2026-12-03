@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-03T10:00:00Z",
+  "last_checked": "2026-12-03T11:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -150,7 +150,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-03T07:51:12.596191Z"
+      "updated_at": "2026-12-03T10:50:51.272669Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
@@ -180,7 +180,7 @@
       "title": "🟧 EPX_generator開発",
       "base_title": "EPX_generator開発",
       "group": "🟧手作業",
-      "updated_at": "2026-12-02T12:52:38.955862Z"
+      "updated_at": "2026-12-03T10:53:57.793477Z"
     },
     "session_01CYJnVsjq9QEQYcbkSFsBNL": {
       "title": "🟧 開発ツール作成",
@@ -216,13 +216,13 @@
       "title": "🟧 EPXeditor開発",
       "base_title": "EPXeditor開発",
       "group": "🟧手作業",
-      "updated_at": "2026-12-02T22:19:10.356649Z"
+      "updated_at": "2026-12-03T10:57:26.465759Z"
     },
     "session_01CYJnVurHQANEfMxrWC9AZ5": {
       "title": "🟥 M14 学習目標と確認テスト",
       "base_title": "M14 学習目標と確認テスト",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-03T09:57:45.740989Z"
+      "updated_at": "2026-12-03T10:55:59.651102Z"
     },
     "session_01CYJnVt7JjKeDRY242ZM8Q7": {
       "title": "🟥 M15教材作成",

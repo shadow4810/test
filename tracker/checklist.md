@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-03 10:00 UTC
+最終確認: 2026-12-03 11:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,7 +8,7 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
-- [ ] M14 学習目標と確認テスト ／ 2時間版に作り直す計画が出た。この計画で進めてよいか答える（特に演習②を自習課題にする点と、§4.3.3 の硬さを残す点）。あわせて材料技術部とプロセス技術部の保有設備ページ（SharePoint）の URL を渡す ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
+- [ ] M14 学習目標と確認テスト ／ 教材本文を v0.4 に縮めた（18→16ページ、PDF 送付とコミット済み）。削った3か所を確認して答える ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
 - [ ] M15教材作成 ／ （アーカイブから戻した）spec・本文・確認テスト10問の v0.1 下書きができた（未コミット）。確認し、未決事項3件に答える ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] 自動電極設計 ／ 既存の資産を調べ、機能を6つに分けて棚卸しした（spec_electrode_design_inventory.md、コミット済み）。入力は形状ソリッドと範囲シートに電極ごとの項目を加える案、言語は Python、形はブーリアン方式がおすすめ。この方針で進めてよいか決める ／ https://claude.ai/code/session_01CYJnVrdtgz4eVw8D5nudK5
 - [ ] 開始高さ自動設定ツール ／ 仕様書を書く前の質問5つに答える（POS_Z_n の式とのつなぎ方、逃げ量は何 mm か、前加工面の扱いは安全側か滑らかか、ワーク以外に治具やクランプも確認するか など） ／ https://claude.ai/code/session_01CYJnVrAqFFo1MkhPYXvBRG
@@ -33,10 +33,10 @@
 ## 🟧 手作業
 - [ ] Winroof形状特徴から欠陥分類エージェント構築 ／ 事前確認の文書（docs/winroof-kit_事前確認.md）が届いた。確認 A-1・A-2・B を新しいチャットで行い、文書末尾の記録欄に結果を書いて送る ／ https://claude.ai/code/session_01CYJnVq8cHEaQ3Q4DsR56gU
 - [ ] EDU00001実施記録 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）worklog の粉末作業ログに 11/27 ホッパ2簡易清掃を追記して検証済み。SharePoint へのデプロイがまだなので行う ／ https://claude.ai/code/session_01CYJnVrwwPTJTbFP6i3jHZu
-- [ ] EPX_generator開発 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）半角英数字の名前で作り直した zip（9ファイル）を受け取り、現場で使って確かめる ／ https://claude.ai/code/session_01CYJnVsKvTzDs3p8Uw2odVA
+- [ ] EPX_generator開発 ／ 同じ電極で終点 Z が違うと、自動で別の形状（PKT01_2 など）に分かれるようにした。オフラインのテストと NX での確認（旧版）は問題なし。牧野の実機で M-10 を確かめる ／ https://claude.ai/code/session_01CYJnVsKvTzDs3p8Uw2odVA
 - [ ] 開発ツール作成 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）edm_detail_info を電極名順に並べ替え、SPEC 4.7・TESTPLAN 7.6 に改定、104件のテストは通過。USB への同期と NX 実機での確認を行う ／ https://claude.ai/code/session_01CYJnVsjq9QEQYcbkSFsBNL
 - [ ] 入力UIツール作成 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）SPEC 4.7・TESTPLAN 7.6 への改定で入力ツールに影響がないことは確認済み。残っている手作業を確認する ／ https://claude.ai/code/session_01CYJnVtbQRExU3eKpVAsWsm
-- [ ] EPXeditor開発 ／ v3.8 が ZIP で届いた。斜め放電で X・Y・Z に振り分ける方法と符号の向きは、牧野に確認済みとして仕様書に記録された。Hyper i の実機で HOLE03 を使って確かめる ／ https://claude.ai/code/session_01CYJnVtiw7DdKU1y9Fhiv4U
+- [ ] EPXeditor開発 ／ 深さ違いで分かれた電極にも同じ電極 ID と ATC 番号が付き、エディタで12本にまとまることを確認した（16項目すべて合格）。社内 PC の Chrome での保存と、Hyper i 実機（HOLE03）を確かめる ／ https://claude.ai/code/session_01CYJnVtiw7DdKU1y9Fhiv4U
 - [ ] CAMエージェント構築 ／ Drive に保存された比較図4枚（COMP・AREA・ED_END・ED_START）を確認する。STL単体では ED_END の隅Rを3.3と過小評価（設計値6.5）、STEP併用なら一致 ／ https://claude.ai/code/session_01CYJnVsMhssa41wkKXGWYMN
 - [ ] Perpdex残高付きウォレットポートフォリオ ／ サーバー起動済み。http://localhost:8080/ で表示を確認する（17の取得元すべて最新値を取得済み） ／ https://claude.ai/code/session_01CYJnVrqZfCJo69P5GkJ7CJ
 - [ ] Copilot環境改善 ／ doc-review-kit.zip を作り直した（用語の指摘は Linter の結果だけ、MUST が0件なら「配布可（WANT n件）」と判定）。Copilot で改善ログを登録し、ZIP を差し替えて、もう一度レビューして確かめる ／ https://claude.ai/code/session_01CYJnVt5xMzd8pvaqQEtia4
@@ -49,7 +49,7 @@
 ## 🟦 外部待ち
 - [ ] フォルダ整理 ／ 古い export と vent のフォルダを ~/work/old/ に移し、ダッシュボードの変更（claude_history d950557）と作業リストの更新（nx_electrode_tool efa43c0）をコミットした。毎時の自動更新で push されるのを待つ ／ https://claude.ai/code/session_01CYJnVtdVBJLvpoUqssoSvc
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] テストネット ／ 補充を受け取り、推論が1回成功した（残高4.2 FLOP）。次の自動実行は 12/4 15:11 に予約済み。その結果を待つ ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
+- [ ] テストネット ／ 推論は1回成功（残高4.2 FLOP）。監視の報告は3つのうち2つ届いた。次の自動実行は 12/4 15:11 JST（06:11 UTC）。その結果を待つ ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 
 ## ✅ 完了
 - [x] リモートでCopilot操作 ／ （新しいセッション）Copilot の操作を終えてタブを閉じた。要対応なし ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
