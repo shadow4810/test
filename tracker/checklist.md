@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-04 01:00 UTC
+最終確認: 2026-12-04 02:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -30,7 +30,7 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 
 ## 🟧 手作業
-- [ ] Winroof形状特徴から欠陥分類エージェント構築 ／ winroof-kit が完成。Lists の SceneTag に「欠陥分析」を追加し、Copilot に winroof-kit を登録して ZIP 2つを入れ替える。試験1〜4を行い、試験2の docx をセッションに返す ／ https://claude.ai/code/session_01CYJnVq8cHEaQ3Q4DsR56gU
+- [ ] Winroof形状特徴から欠陥分類エージェント構築 ／ winroof-kit が完成し、ZIP 3本が MyDrive/claudecode/out_copilot_custom/03_スキルZIP/ に置かれた（feedback-logger.zip は Drive の新版を使う）。Lists の SceneTag に「欠陥分析」を追加し、Copilot に winroof-kit を登録して ZIP を入れ替える。試験1〜4を行い、試験2の docx をセッションに返す ／ https://claude.ai/code/session_01CYJnVq8cHEaQ3Q4DsR56gU
 - [ ] EDU00001実施記録 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）worklog の粉末作業ログに 11/27 ホッパ2簡易清掃を追記して検証済み。SharePoint へのデプロイがまだなので行う ／ https://claude.ai/code/session_01CYJnVrwwPTJTbFP6i3jHZu
 - [ ] EPX_generator開発 ／ v4.8 で変わったテキスト6本が .txt 付きで届いた（pptx 3本は Google ドライブ 02_説明資料 の最新版を使う）。差し替えて、牧野の実機で M-10 を確かめる ／ https://claude.ai/code/session_01CYJnVsKvTzDs3p8Uw2odVA
 - [ ] 開発ツール作成 ／ 電極を body から読む設定と COMMENT の材料サイズ式を反映した（SPEC 4.8・TESTPLAN 7.7、テスト106件すべて通過）。反映のため USB を挿す。そのあと NX 実機で確認 ／ https://claude.ai/code/session_01CYJnVsjq9QEQYcbkSFsBNL
