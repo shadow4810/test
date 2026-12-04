@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-04T02:00:00Z",
+  "last_checked": "2026-12-04T03:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -129,10 +129,10 @@
       "updated_at": "2026-11-24T12:04:52.350092Z"
     },
     "session_01CYJnVs7GTusDmomLm1YC2v": {
-      "title": "🟥 エージェント構築",
+      "title": "🟧 エージェント構築",
       "base_title": "エージェント構築",
-      "group": "🟥",
-      "updated_at": "2026-12-04T00:58:52.220972Z"
+      "group": "🟧",
+      "updated_at": "2026-12-04T02:31:18.379469Z"
     },
     "session_01CYJnVsMhssa41wkKXGWYMN": {
       "title": "🟧 CAMエージェント構築",
@@ -174,13 +174,13 @@
       "title": "🟧 EPX_generator開発",
       "base_title": "EPX_generator開発",
       "group": "🟧手作業",
-      "updated_at": "2026-12-04T01:44:22.771740Z"
+      "updated_at": "2026-12-04T01:44:23.783636Z"
     },
     "session_01CYJnVsjq9QEQYcbkSFsBNL": {
       "title": "🟧 開発ツール作成",
       "base_title": "開発ツール作成",
       "group": "🟧手作業",
-      "updated_at": "2026-12-04T01:27:21.655003Z"
+      "updated_at": "2026-12-04T01:27:22.465846Z"
     },
     "session_01CYJnVtbQRExU3eKpVAsWsm": {
       "title": "🟧 入力UIツール作成",
@@ -234,7 +234,7 @@
       "title": "🟧 Winroof形状特徴から欠陥分類エージェント構築",
       "base_title": "Winroof形状特徴から欠陥分類エージェント構築",
       "group": "🟧",
-      "updated_at": "2026-12-04T01:13:45.566794Z"
+      "updated_at": "2026-12-04T02:08:20.198716Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
