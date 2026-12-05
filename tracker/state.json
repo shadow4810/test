@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-05T02:00:00Z",
+  "last_checked": "2026-12-05T03:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01VhcnY2XVmxoGGmjiRfGqa3": {
@@ -144,7 +144,7 @@
       "title": "🟥 テストネット",
       "base_title": "テストネット",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-05T01:39:48.558790Z"
+      "updated_at": "2026-12-05T02:34:13.099756Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
