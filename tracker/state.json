@@ -1,13 +1,7 @@
 {
-  "last_checked": "2026-12-05T03:00:00Z",
+  "last_checked": "2026-12-05T05:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
-    "session_01VhcnY2XVmxoGGmjiRfGqa3": {
-      "base_title": "SFWローラの修理・高寿命化",
-      "group": "🟧手作業",
-      "updated_at": "2026-10-14T13:16:13.909293Z",
-      "title": "🟧 SFWローラの修理・高寿命化"
-    },
     "session_01PN8DUjPuBCKfHo3QgLGcRA": {
       "title": "🟧 電極prt一括エクスポート開発",
       "base_title": "電極prt一括エクスポート開発",
@@ -141,10 +135,10 @@
       "updated_at": "2026-11-28T04:44:28.220440Z"
     },
     "session_01CYJnVqTjUQjL5MMntpcdRF": {
-      "title": "🟥 テストネット",
+      "title": "🟦 テストネット",
       "base_title": "テストネット",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-12-05T02:34:13.099756Z"
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-05T04:48:16.422296Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
