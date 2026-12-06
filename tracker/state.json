@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-06T17:00:00Z",
+  "last_checked": "2026-12-06T18:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_013hd3EPjADEmujSjZePLGam": {
@@ -126,7 +126,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-06T16:48:16.120166Z"
+      "updated_at": "2026-12-06T17:23:00.451633Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
@@ -186,7 +186,7 @@
       "title": "🟥 開始高さ自動設定ツール",
       "base_title": "開始高さ自動設定ツール",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-06T15:20:52.907284Z"
+      "updated_at": "2026-12-06T15:20:53.717217Z"
     },
     "session_01CYJnVtiw7DdKU1y9Fhiv4U": {
       "title": "🟧 EPXeditor開発",
