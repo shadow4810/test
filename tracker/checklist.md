@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-06 08:00 UTC
+最終確認: 2026-12-06 09:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -11,7 +11,7 @@
 - [ ] M14 学習目標と確認テスト ／ 本文 v0.4（16ページ）と確認テスト v0.3（10問）の PDF が届いた。読んで、本文から削った3か所でよいか答える ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
 - [ ] M15教材作成 ／ （アーカイブから戻した）spec・本文・確認テスト10問の v0.1 下書きができた（未コミット）。確認し、未決事項3件に答える ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] 自動電極設計 ／ 既存の資産を調べ、機能を6つに分けて棚卸しした（spec_electrode_design_inventory.md、コミット済み）。入力は形状ソリッドと範囲シートに電極ごとの項目を加える案、言語は Python、形はブーリアン方式がおすすめ。この方針で進めてよいか決める ／ https://claude.ai/code/session_01CYJnVrdtgz4eVw8D5nudK5
-- [ ] 開始高さ自動設定ツール ／ 確認3点に答える（①電極は位置1の終了姿勢で置かれ、位置nは平行移動だけか、回転の有無と中心 ②vu_UNIQUEsp=1に切り替えて案A・B・Cのどれにするか、位置5〜9の持ち上げ式は何か ③位置1の開始点XYのずれ(+50,+5)はテンプレのサンプル値か意図的か） ／ https://claude.ai/code/session_01CYJnVrAqFFo1MkhPYXvBRG
+- [ ] 開始高さ自動設定ツール ／ Sonnetに切り替えて「probeを作って」と頼むか、このままOpusで進めるかを決める ／ https://claude.ai/code/session_01CYJnVrAqFFo1MkhPYXvBRG
 - [ ] EDU00002実施記録 ／ 講義進行資料 script_short_course_m00_m07.md が v0.4 に更新された（M04 §5 を追加、気孔の説明を追加、柱状晶の誤りを修正）。内容を確認する。M04・M05 は 12/11 に変更済みで、M06 の進行ガイドは 12/11 までに必要なので作るよう指示する ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
@@ -28,8 +28,8 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 
 ## 🟧 手作業
-- [ ] エージェント構築 ／ ラジアスエンドミル対応の新しい wear-kit.zip ができた（画像4枚で測り直し OK）。Copilot の wear-kit を差し替え、依頼文に「ラジアスエンドミル」と「コーナR」を書いて試す。そのあと社内の正解データでの学習とエンドミル実画像での確認に進む ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
-- [ ] Winroof形状特徴から欠陥分類エージェント構築 ／ winroof-kit が完成し、ZIP 3本が MyDrive/claudecode/out_copilot_custom/03_スキルZIP/ に置かれた（feedback-logger.zip は Drive の新版を使う）。Lists の SceneTag に「欠陥分析」を追加し、Copilot に winroof-kit を登録して ZIP を入れ替える。試験1〜4を行い、試験2の docx をセッションに返す ／ https://claude.ai/code/session_01CYJnVq8cHEaQ3Q4DsR56gU
+- [ ] エージェント構築 ／ 4枚の画像のコーナ部摩耗幅を顕微鏡で測って送る（Copilotでのラジアス構図測定は確認済み） ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
+- [ ] Winroof形状特徴から欠陥分類エージェント構築 ／ 残りの試験1・2・4を実施して結果を貼る。feedback-logger.zipはDrive版を使う ／ https://claude.ai/code/session_01CYJnVq8cHEaQ3Q4DsR56gU
 - [ ] EDU00001実施記録 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）worklog の粉末作業ログに 11/27 ホッパ2簡易清掃を追記して検証済み。SharePoint へのデプロイがまだなので行う ／ https://claude.ai/code/session_01CYJnVrwwPTJTbFP6i3jHZu
 - [ ] EPX_generator開発 ／ v4.8 で変わったテキスト6本が .txt 付きで届いた（pptx 3本は Google ドライブ 02_説明資料 の最新版を使う）。差し替えて、牧野の実機で M-10 を確かめる ／ https://claude.ai/code/session_01CYJnVsKvTzDs3p8Uw2odVA
 - [ ] 開発ツール作成 ／ 電極を body から読む設定と COMMENT の材料サイズ式を反映した（SPEC 4.8・TESTPLAN 7.7、テスト106件すべて通過）。反映のため USB を挿す。そのあと NX 実機で確認 ／ https://claude.ai/code/session_01CYJnVsjq9QEQYcbkSFsBNL
@@ -43,7 +43,7 @@
 - [ ] M09実践形式まとめ ／ 11/9 の割り付け案と再造形での補完計画をチェックリスト §6 に追加し、progress §7 に順序変更を記録済み。11/9 に PT などを実施し、終わったら結果をセッションに伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟦 外部待ち
-- [ ] テストネット ／ faucetが混雑していて補充を6回断られた。空きを狙って最長12時間、自動で再試行している ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
+- [ ] テストネット ／ 改善2点を反映済み。倍率が約340倍になるのを待っている ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 - [ ] フォルダ整理 ／ 古い export と vent のフォルダを ~/work/old/ に移し、ダッシュボードの変更（claude_history d950557）と作業リストの更新（nx_electrode_tool efa43c0）をコミットした。毎時の自動更新で push されるのを待つ ／ https://claude.ai/code/session_01CYJnVtdVBJLvpoUqssoSvc
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 
