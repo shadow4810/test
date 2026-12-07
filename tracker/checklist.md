@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-06 23:00 UTC
+最終確認: 2026-12-07 02:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -30,7 +30,7 @@
 - [ ] エージェント構築 ／ 4枚の画像のコーナ部摩耗幅を顕微鏡で測って送る（Copilotでのラジアス構図測定は確認済み） ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
 - [ ] Winroof形状特徴から欠陥分類エージェント構築 ／ 残りの試験1・2・4を実施して結果を貼る。feedback-logger.zipはDrive版を使う ／ https://claude.ai/code/session_01CYJnVq8cHEaQ3Q4DsR56gU
 - [ ] EDU00001実施記録 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）worklog の粉末作業ログに 11/27 ホッパ2簡易清掃を追記して検証済み。SharePoint へのデプロイがまだなので行う ／ https://claude.ai/code/session_01CYJnVrwwPTJTbFP6i3jHZu
-- [ ] EPX_generator開発 ／ v4.8 で変わったテキスト6本が .txt 付きで届いた（pptx 3本は Google ドライブ 02_説明資料 の最新版を使う）。差し替えて、牧野の実機で M-10 を確かめる ／ https://claude.ai/code/session_01CYJnVsKvTzDs3p8Uw2odVA
+- [ ] EPX_generator開発 ／ 配布に必要なのは epx_generator.py と epx_config.json（epx_attribute_names.json は属性名を変えた時だけ、formulas.json は不要）。差し替えて、牧野の実機で M-10 を確かめる ／ https://claude.ai/code/session_01CYJnVsKvTzDs3p8Uw2odVA
 - [ ] 開発ツール作成 ／ 電極を body から読む設定と COMMENT の材料サイズ式を反映した（SPEC 4.8・TESTPLAN 7.7、テスト106件すべて通過）。反映のため USB を挿す。そのあと NX 実機で確認 ／ https://claude.ai/code/session_01CYJnVsjq9QEQYcbkSFsBNL
 - [ ] 入力UIツール作成 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）SPEC 4.7・TESTPLAN 7.6 への改定で入力ツールに影響がないことは確認済み。残っている手作業を確認する ／ https://claude.ai/code/session_01CYJnVtbQRExU3eKpVAsWsm
 - [ ] EPXeditor開発 ／ 最新は v3.8（epx_editor_v3.8.zip）。社内 PC の Chrome での保存と、Hyper i 実機（HOLE03）を確かめる ／ https://claude.ai/code/session_01CYJnVtiw7DdKU1y9Fhiv4U
