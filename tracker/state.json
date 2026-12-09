@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-09T05:00:00Z",
+  "last_checked": "2026-12-09T06:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -135,10 +135,10 @@
       "updated_at": "2026-11-30T12:07:01.228266Z"
     },
     "session_01CYJnVudUiGnto6nDc3dBFY": {
-      "title": "✅ リモートでCopilot操作",
+      "title": "🟧 リモートでCopilot操作",
       "base_title": "リモートでCopilot操作",
-      "group": "✅完了",
-      "updated_at": "2026-12-01T21:41:32.355544Z"
+      "group": "🟧手作業",
+      "updated_at": "2026-12-09T05:58:55.782851Z"
     },
     "session_01CYJnVrwwPTJTbFP6i3jHZu": {
       "title": "🟧 EDU00001実施記録",
