@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-09T10:00:00Z",
+  "last_checked": "2026-12-09T11:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -120,7 +120,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-09T09:06:47.929568Z"
+      "updated_at": "2026-12-09T10:52:04.252024Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
@@ -217,6 +217,12 @@
       "base_title": "DRM付きPDF翻訳方法",
       "group": "🟧手作業",
       "updated_at": "2026-12-08T23:59:28.416313Z"
+    },
+    "session_012fSWKeX93eEYPqMjqC6evx": {
+      "title": "🟧 バイメタル造形CAM自動化",
+      "base_title": "バイメタル造形CAM自動化",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-09T10:08:48.703936Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
