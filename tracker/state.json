@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-08T23:00:00Z",
+  "last_checked": "2026-12-09T01:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -211,6 +211,12 @@
       "base_title": "Winroof形状特徴から欠陥分類エージェント構築",
       "group": "🟧",
       "updated_at": "2026-12-06T08:20:39.820113Z"
+    },
+    "session_01CYJnVtcZ88E9UCnPYEQZGj": {
+      "title": "🟧 DRM付きPDF翻訳方法",
+      "base_title": "DRM付きPDF翻訳方法",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-08T23:59:28.416313Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
