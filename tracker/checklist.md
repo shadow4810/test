@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-10 23:00 UTC
+最終確認: 2026-12-11 00:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -14,7 +14,7 @@
 - [ ] M15教材作成 ／ （アーカイブから戻した）spec・本文・確認テスト10問の v0.1 下書きができた（未コミット）。確認し、未決事項3件に答える ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] 自動電極設計 ／ 既存の資産を調べ、機能を6つに分けて棚卸しした（spec_electrode_design_inventory.md、コミット済み）。入力は形状ソリッドと範囲シートに電極ごとの項目を加える案、言語は Python、形はブーリアン方式がおすすめ。この方針で進めてよいか決める ／ https://claude.ai/code/session_01CYJnVrdtgz4eVw8D5nudK5
 - [ ] 開始高さ自動設定ツール ／ probeの置き場所を選ぶ。おすすめはout_nx_electrode_tool/electrode_start_height/、別案はout_nx_electrode_start_height/を新設。probeは作成済みでモックテストは全件通過 ／ https://claude.ai/code/session_01CYJnVrAqFFo1MkhPYXvBRG
-- [ ] EDU00002実施記録 ／ 送られた台本v0.4（条件違いビード画像を4.3と6.3で見せる構成、M05完了）を確認する。M06の進行ガイドは12/11までに必要なので、まだなら作るよう指示する ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
+- [ ] EDU00002実施記録 ／ 送られたM04・M05のガイドと台本（M04 v0.3、M05 v0.4）の4ファイルを確認する。M05用の条件違いビード画像のつまみ設定メモを事前に用意する。M06の進行ガイドは12/11までに必要なので、まだなら作るよう指示する ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
 - [ ] 放電加工たわみ計算ツール ／ 深さ方向の削りすぎは電極の傾きでは説明できないと分かった（7枚目の「合わない」はそのまま）。pptx（1枚目修正済み）の表示を確認し、原因をどう追うか決める ／ https://claude.ai/code/session_01CYJnVr5dxXHPjrhgdxLwNL
