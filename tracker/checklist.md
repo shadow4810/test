@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-10 02:00 UTC
+最終確認: 2026-12-10 03:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -28,7 +28,7 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 
 ## 🟧 手作業
-- [ ] バイメタル造形CAM自動化 ／ probe_env.py.txt の名前を戻してNXの「ツール → ジャーナル → 実行」で実行し、_bimetal_probe_out/probe_env_report.txt を送る ／ https://claude.ai/code/session_012fSWKeX93eEYPqMjqC6evx
+- [ ] バイメタル造形CAM自動化 ／ bimetal_cam.py と設定jsonをNX 2312で動かす。最初は dry_run:true で予定だけ確認し、結果を送る ／ https://claude.ai/code/session_012fSWKeX93eEYPqMjqC6evx
 - [ ] DRM付きPDF翻訳方法 ／ 推奨のA案（ページ画像を直接読む）を試すため、PDFの5〜10ページ分のスクリーンショットを用意して渡す ／ https://claude.ai/code/session_01CYJnVtcZ88E9UCnPYEQZGj
 - [ ] エージェント構築 ／ 4枚の画像のコーナ部摩耗幅を顕微鏡で測って送る（Copilotでのラジアス構図測定は確認済み） ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
 - [ ] Winroof形状特徴から欠陥分類エージェント構築 ／ 残りの試験1・2・4を実施して結果を貼る。feedback-logger.zipはDrive版を使う ／ https://claude.ai/code/session_01CYJnVq8cHEaQ3Q4DsR56gU
@@ -45,7 +45,7 @@
 - [ ] M09実践形式まとめ ／ 11/9 の割り付け案と再造形での補完計画をチェックリスト §6 に追加し、progress §7 に順序変更を記録済み。11/9 に PT などを実施し、終わったら結果をセッションに伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟦 外部待ち
-- [ ] テストネット ／ 推論1回が成功し、voucherは68.35。div-02が空くのを待って次の測定をする ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
+- [ ] テストネット ／ div-02の空き枠を待つ。12/11 0:06 JST（12/10 15:06 UTC）以降の補充で再判断 ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 - [ ] フォルダ整理 ／ 古い export と vent のフォルダを ~/work/old/ に移し、ダッシュボードの変更（claude_history d950557）と作業リストの更新（nx_electrode_tool efa43c0）をコミットした。毎時の自動更新で push されるのを待つ ／ https://claude.ai/code/session_01CYJnVtdVBJLvpoUqssoSvc
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 
