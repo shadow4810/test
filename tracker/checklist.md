@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-10 13:00 UTC
+最終確認: 2026-12-10 14:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,12 +8,13 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
+- [ ] M05めも ／ notes_m05.md に起票された年次レビュー項目 A-003（v0.1.2、優先度中、未コミット）を確認し、コミットしてよいか決める ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
 - [ ] リモートでCopilot操作 ／ Copilotのタブは閉じられ、aaaa.vbとbbbb.vbは未取得のまま。取得を続けるか打ち切るか決めて伝える ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
 - [ ] M14 学習目標と確認テスト ／ 本文 v0.4（16ページ）と確認テスト v0.3（10問）の PDF が届いた。読んで、本文から削った3か所でよいか答える ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
 - [ ] M15教材作成 ／ （アーカイブから戻した）spec・本文・確認テスト10問の v0.1 下書きができた（未コミット）。確認し、未決事項3件に答える ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] 自動電極設計 ／ 既存の資産を調べ、機能を6つに分けて棚卸しした（spec_electrode_design_inventory.md、コミット済み）。入力は形状ソリッドと範囲シートに電極ごとの項目を加える案、言語は Python、形はブーリアン方式がおすすめ。この方針で進めてよいか決める ／ https://claude.ai/code/session_01CYJnVrdtgz4eVw8D5nudK5
 - [ ] 開始高さ自動設定ツール ／ probeの置き場所を選ぶ。おすすめはout_nx_electrode_tool/electrode_start_height/、別案はout_nx_electrode_start_height/を新設。probeは作成済みでモックテストは全件通過 ／ https://claude.ai/code/session_01CYJnVrAqFFo1MkhPYXvBRG
-- [ ] EDU00002実施記録 ／ 送られたM05のガイドと台本v0.1を確認し、差し込み画像を決め、運用の確認2点に答える（台本v0.3とM04ガイドv0.10の確認も残っていれば合わせて）。M06の進行ガイドは12/11までに必要 ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
+- [ ] EDU00002実施記録 ／ 送られた台本v0.4（条件違いビード画像を4.3と6.3で見せる構成、M05完了）を確認する。M06の進行ガイドは12/11までに必要なので、まだなら作るよう指示する ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
 - [ ] 放電加工たわみ計算ツール ／ 深さ方向の削りすぎは電極の傾きでは説明できないと分かった（7枚目の「合わない」はそのまま）。pptx（1枚目修正済み）の表示を確認し、原因をどう追うか決める ／ https://claude.ai/code/session_01CYJnVr5dxXHPjrhgdxLwNL
@@ -45,7 +46,7 @@
 - [ ] M09実践形式まとめ ／ 11/9 の割り付け案と再造形での補完計画をチェックリスト §6 に追加し、progress §7 に順序変更を記録済み。11/9 に PT などを実施し、終わったら結果をセッションに伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟦 外部待ち
-- [ ] テストネット ／ 補充条件を毎日1回満たしつつ、公式の回答か少額minerの復帰を待つ（推奨の折衷案。違う方針にするなら伝える） ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
+- [ ] テストネット ／ run27（14B）は測定済み。今夜そのまま撃ち、その後に段階的に増やす予定。補充は12/11 0:06 JST以降 ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 - [ ] フォルダ整理 ／ 古い export と vent のフォルダを ~/work/old/ に移し、ダッシュボードの変更（claude_history d950557）と作業リストの更新（nx_electrode_tool efa43c0）をコミットした。毎時の自動更新で push されるのを待つ ／ https://claude.ai/code/session_01CYJnVtdVBJLvpoUqssoSvc
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 
