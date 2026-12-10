@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-10T00:00:00Z",
+  "last_checked": "2026-12-10T01:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -222,7 +222,7 @@
       "title": "🟧 バイメタル造形CAM自動化",
       "base_title": "バイメタル造形CAM自動化",
       "group": "🟧手作業",
-      "updated_at": "2026-12-09T10:08:48.703936Z"
+      "updated_at": "2026-12-10T00:31:52.045920Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
