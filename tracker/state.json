@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-11T10:00:00Z",
+  "last_checked": "2026-12-11T11:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -120,7 +120,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-11T09:33:20.294551Z"
+      "updated_at": "2026-12-11T10:51:09.646628Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
@@ -138,7 +138,7 @@
       "title": "🟧 リモートでCopilot操作",
       "base_title": "リモートでCopilot操作",
       "group": "🟧手作業",
-      "updated_at": "2026-12-11T09:59:38.070035Z"
+      "updated_at": "2026-12-11T10:02:39.865895Z"
     },
     "session_01CYJnVrwwPTJTbFP6i3jHZu": {
       "title": "🟧 EDU00001実施記録",
