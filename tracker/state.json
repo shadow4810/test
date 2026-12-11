@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-11T07:00:00Z",
+  "last_checked": "2026-12-11T10:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -120,7 +120,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-11T06:26:24.830287Z"
+      "updated_at": "2026-12-11T09:33:20.294551Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
@@ -132,13 +132,13 @@
       "title": "🟥 EDU00002実施記録",
       "base_title": "EDU00002実施記録",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-11T05:10:20.687549Z"
+      "updated_at": "2026-12-11T09:41:51.611069Z"
     },
     "session_01CYJnVudUiGnto6nDc3dBFY": {
-      "title": "🟥 リモートでCopilot操作",
+      "title": "🟧 リモートでCopilot操作",
       "base_title": "リモートでCopilot操作",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-12-09T06:03:28.698508Z"
+      "group": "🟧手作業",
+      "updated_at": "2026-12-11T09:59:38.070035Z"
     },
     "session_01CYJnVrwwPTJTbFP6i3jHZu": {
       "title": "🟧 EDU00001実施記録",
@@ -225,10 +225,10 @@
       "updated_at": "2026-12-10T05:19:43.091491Z"
     },
     "session_01CYJnVtviGdF5vdGCZLEoJF": {
-      "title": "🟥 M05めも",
+      "title": "✅ M05めも",
       "base_title": "M05めも",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-12-10T13:38:29.911026Z"
+      "group": "✅完了",
+      "updated_at": "2026-12-11T09:43:11.454500Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
