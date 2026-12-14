@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-14 15:00 UTC
+最終確認: 2026-12-14 16:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,8 +8,8 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
-- [ ] M14 学習目標と確認テスト ／ 本文 v0.5（12ページ）を確認中。§2 出題範囲は Forms に載せず1行の注記にする方針になった。表2・表12も削るかどうか答える ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
-- [ ] M15教材作成 ／ 確認テストを5問（元の Q1・Q3・Q5・Q7・Q10 を番号を振り直して残す）に絞ることで合意した。テスト・spec・§5.2・PDF への反映はまだなので、進めてよいか答える ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
+- [ ] M14 学習目標と確認テスト ／ 学習目標10を直し、v0.14 の PDF をコミットした。残りの提案（出典[1]の削除3か所と表13の確認）を採るかどうか答える ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
+- [ ] M15教材作成 ／ §4.2 の4節を統一し、PDF（7ページ）を作り直している。できた PDF を確認する ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] 自動電極設計 ／ 既存の資産を調べ、機能を6つに分けて棚卸しした（spec_electrode_design_inventory.md、コミット済み）。入力は形状ソリッドと範囲シートに電極ごとの項目を加える案、言語は Python、形はブーリアン方式がおすすめ。この方針で進めてよいか決める ／ https://claude.ai/code/session_01CYJnVrdtgz4eVw8D5nudK5
 - [ ] 開始高さ自動設定ツール ／ probeの置き場所を選ぶ。おすすめはout_nx_electrode_tool/electrode_start_height/、別案はout_nx_electrode_start_height/を新設。probeは作成済みでモックテストは全件通過 ／ https://claude.ai/code/session_01CYJnVrAqFFo1MkhPYXvBRG
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
