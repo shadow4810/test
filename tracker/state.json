@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-15T02:00:00Z",
+  "last_checked": "2026-12-15T03:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -120,7 +120,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-15T01:10:11.158644Z"
+      "updated_at": "2026-12-15T02:53:39.874029Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
@@ -192,7 +192,7 @@
       "title": "🟧 M14 学習目標と確認テスト",
       "base_title": "M14 学習目標と確認テスト",
       "group": "🟧手作業",
-      "updated_at": "2026-12-14T17:13:10.758664Z"
+      "updated_at": "2026-12-14T17:13:11.915801Z"
     },
     "session_01CYJnVt7JjKeDRY242ZM8Q7": {
       "title": "🟧 M15教材作成",
