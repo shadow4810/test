@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-15 21:00 UTC
+最終確認: 2026-12-15 22:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -43,12 +43,12 @@
 - [ ] M09実践形式まとめ ／ 11/9 の割り付け案と再造形での補完計画をチェックリスト §6 に追加し、progress §7 に順序変更を記録済み。11/9 に PT などを実施し、終わったら結果をセッションに伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 - [ ] M14 学習目標と確認テスト ／ 教材 PDF・講義台本・GL 提出文の下書きが届いた。提出文の【】の箇所を埋めて GL に送る ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
 - [ ] M15教材作成 ／ 教材 PDF（v1.0.0）・講義台本・GL 提出文の下書きが届いた。提出文の宛名・署名・SharePoint リンク・期限を埋めて GL に送る ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
-- [ ] LT65レーザ予熱システム構築 ／ 計画書Step 4に速度調整案を追記済み（まず0.75倍で試し、600°C超なら実測方式）。明日、層間冷却サイクルの中身とZ軸のストロークを確認して結果を渡す ／ https://claude.ai/code/session_01CYJnVtgVm7uViwNp4jidDe
+- [ ] LT65レーザ予熱システム構築 ／ 計画書§4.3を判定値を下げる方法1つに絞り、黒体テープ・黒塗装は使わない方針にした。明日、層間冷却サイクルの中身とZ軸のストロークを確認して結果を渡す ／ https://claude.ai/code/session_01CYJnVtgVm7uViwNp4jidDe
 
 ## 🟦 外部待ち
 - [ ] フォルダ整理 ／ 古い export と vent のフォルダを ~/work/old/ に移し、ダッシュボードの変更（claude_history d950557）と作業リストの更新（nx_electrode_tool efa43c0）をコミットした。毎時の自動更新で push されるのを待つ ／ https://claude.ai/code/session_01CYJnVtdVBJLvpoUqssoSvc
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] テストネット ／ 30.65 FLOP は強制決済中で12月26〜28日ごろ解除の見込み。並行して倍率100倍張り付きのため 23:00 UTC の補充請求を待っている（X投稿案は未投稿） ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
+- [ ] テストネット ／ 30.65 FLOP は強制決済中で12月26〜28日ごろ解除の見込み。見張りを再開し 22:59 UTC の補充請求を待っている（X投稿案は未投稿） ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
