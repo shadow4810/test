@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-16 14:00 UTC
+最終確認: 2026-12-16 15:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -49,7 +49,7 @@
 ## 🟦 外部待ち
 - [ ] フォルダ整理 ／ 古い export と vent のフォルダを ~/work/old/ に移し、ダッシュボードの変更（claude_history d950557）と作業リストの更新（nx_electrode_tool efa43c0）をコミットした。毎時の自動更新で push されるのを待つ ／ https://claude.ai/code/session_01CYJnVtdVBJLvpoUqssoSvc
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] テストネット ／ 残高不足で支払いを止め、明日8時以降の補充を待って自動で再開する。上位44アカウントに miner 履歴はなく、入金元は次の定期確認で調べる（ロック中4本40.45 FLOPの解除待ち、X投稿案は未投稿） ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
+- [ ] テストネット ／ G_n効率の比較分析済み。明日の補充後に1発試験の報告待ち（自動監視中） ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 - [ ] SDF-CAM ／ 作業中（約2時間20分）。まだ報告なし。最初の報告を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 
 ## ✅ 完了
