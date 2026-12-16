@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-16 01:00 UTC
+最終確認: 2026-12-16 02:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -48,7 +48,7 @@
 ## 🟦 外部待ち
 - [ ] フォルダ整理 ／ 古い export と vent のフォルダを ~/work/old/ に移し、ダッシュボードの変更（claude_history d950557）と作業リストの更新（nx_electrode_tool efa43c0）をコミットした。毎時の自動更新で push されるのを待つ ／ https://claude.ai/code/session_01CYJnVtdVBJLvpoUqssoSvc
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] テストネット ／ 補充164 FLOPが着金し残高166.05。倍率80倍以下を待って初弾を撃つ（30.65 FLOP は12月26〜28日ごろ解除見込み、X投稿案は未投稿） ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
+- [ ] テストネット ／ 残高166.05 FLOPで見張り中。倍率は100倍のままで、20:08までに下がらなければ初弾を撃つ（30.65 FLOP は12月26〜28日ごろ解除見込み、X投稿案は未投稿） ／ https://claude.ai/code/session_01CYJnVqTjUQjL5MMntpcdRF
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
