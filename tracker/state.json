@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-16T21:45:00Z",
+  "last_checked": "2026-12-16T22:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -192,13 +192,13 @@
       "title": "🟦 SDF-CAM",
       "base_title": "SDF-CAM",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-16T21:16:54.060562Z"
+      "updated_at": "2026-12-16T21:50:32.271270Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
-      "title": "🟥 SDF-CAM御用聞き",
+      "title": "🟦 SDF-CAM御用聞き",
       "base_title": "SDF-CAM御用聞き",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-12-16T21:40:11.414590Z"
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-16T21:46:43.752534Z"
     },
     "session_01CYJnVrqMFWNzRXXdZXyYMz": {
       "title": "🟧 開発ツール作成",
@@ -234,19 +234,25 @@
       "title": "🟧 LT65レーザ予熱システム構築",
       "base_title": "LT65レーザ予熱システム構築",
       "group": "🟧手作業",
-      "updated_at": "2026-12-16T21:23:06.868742Z"
+      "updated_at": "2026-12-16T21:54:07.122720Z"
     },
     "session_01CYJnVt1RWxcQMFz8h3nQjd": {
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-16T21:39:01.873169Z"
+      "updated_at": "2026-12-16T21:55:46.322343Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
       "title": "🟦 SDF-CAMダッシュボード",
       "base_title": "SDF-CAMダッシュボード",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-16T21:29:44.365522Z"
+      "updated_at": "2026-12-16T21:59:08.988709Z"
+    },
+    "session_01CYJnVuUUUYpAXLH4y39do8": {
+      "title": "✅ ライセンス対応検討",
+      "base_title": "ライセンス対応検討",
+      "group": "✅完了",
+      "updated_at": "2026-12-16T21:52:35.916539Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
