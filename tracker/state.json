@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-16T11:00:00Z",
+  "last_checked": "2026-12-16T12:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -120,7 +120,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-16T10:58:52.762799Z"
+      "updated_at": "2026-12-16T11:32:56.370492Z"
     },
     "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
@@ -234,7 +234,7 @@
       "title": "🟧 LT65レーザ予熱システム構築",
       "base_title": "LT65レーザ予熱システム構築",
       "group": "🟧手作業",
-      "updated_at": "2026-12-16T10:40:10.249802Z"
+      "updated_at": "2026-12-16T11:08:54.656385Z"
     },
     "session_01CYJnVsKKzkipJPLEnaJQBT": {
       "title": "🟧 Lasertec65 資料の自動参照",
@@ -246,7 +246,7 @@
       "title": "🟦 SDF-CAM",
       "base_title": "SDF-CAM",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-16T10:37:34.499066Z"
+      "updated_at": "2026-12-16T11:52:11.760614Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
