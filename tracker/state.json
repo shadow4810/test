@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-16T20:00:00Z",
+  "last_checked": "2026-12-16T21:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -246,7 +246,7 @@
       "title": "🟦 SDF-CAM",
       "base_title": "SDF-CAM",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-16T19:51:38.847393Z"
+      "updated_at": "2026-12-16T20:59:09.985600Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
