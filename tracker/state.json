@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-16T21:00:00Z",
+  "last_checked": "2026-12-16T21:45:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -108,109 +108,61 @@
       "title": "🟧 エージェント構築",
       "base_title": "エージェント構築",
       "group": "🟧",
-      "updated_at": "2026-12-06T08:20:01.277688Z"
+      "updated_at": "2026-12-16T21:10:38.960142Z"
     },
     "session_01CYJnVsMhssa41wkKXGWYMN": {
       "title": "🟧 CAMエージェント構築",
       "base_title": "CAMエージェント構築",
       "group": "🟧手作業",
-      "updated_at": "2026-11-28T04:44:28.220440Z"
-    },
-    "session_01CYJnVqTjUQjL5MMntpcdRF": {
-      "title": "🟦 テストネット",
-      "base_title": "テストネット",
-      "group": "🟦外部待ち",
-      "updated_at": "2026-12-16T16:47:42.833866Z"
-    },
-    "session_01CYJnVrqZfCJo69P5GkJ7CJ": {
-      "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
-      "base_title": "Perpdex残高付きウォレットポートフォリオ",
-      "group": "🟧手作業",
-      "updated_at": "2026-11-28T03:47:50.396653Z"
+      "updated_at": "2026-12-16T21:10:38.804313Z"
     },
     "session_01CYJnVr7BDv593UeaZZsLpz": {
       "title": "🟥 EDU00002実施記録",
       "base_title": "EDU00002実施記録",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-11T09:41:51.611069Z"
+      "updated_at": "2026-12-16T21:11:34.615734Z"
     },
     "session_01CYJnVudUiGnto6nDc3dBFY": {
       "title": "🟧 リモートでCopilot操作",
       "base_title": "リモートでCopilot操作",
       "group": "🟧手作業",
-      "updated_at": "2026-12-11T10:02:39.865895Z"
+      "updated_at": "2026-12-16T21:11:36.811081Z"
     },
     "session_01CYJnVrwwPTJTbFP6i3jHZu": {
       "title": "🟧 EDU00001実施記録",
       "base_title": "EDU00001実施記録",
       "group": "🟧手作業",
-      "updated_at": "2026-12-16T10:31:41.785878Z"
+      "updated_at": "2026-12-16T21:11:36.601926Z"
     },
     "session_01CYJnVsKvTzDs3p8Uw2odVA": {
       "title": "🟧 EPX_generator開発",
       "base_title": "EPX_generator開発",
       "group": "🟧手作業",
-      "updated_at": "2026-12-07T01:05:25.363194Z"
-    },
-    "session_01CYJnVsjq9QEQYcbkSFsBNL": {
-      "title": "🟧 開発ツール作成",
-      "base_title": "開発ツール作成",
-      "group": "🟧手作業",
-      "updated_at": "2026-12-04T01:27:22.465846Z"
-    },
-    "session_01CYJnVtbQRExU3eKpVAsWsm": {
-      "title": "🟧 入力UIツール作成",
-      "base_title": "入力UIツール作成",
-      "group": "🟧手作業",
-      "updated_at": "2026-12-02T12:52:46.864878Z"
+      "updated_at": "2026-12-16T21:28:40.184136Z"
     },
     "session_01CYJnVtoPyzhGyXoPg1Ufst": {
       "title": "🟦 EPXgen予備",
       "base_title": "EPXgen予備",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-02T12:52:55.801270Z"
-    },
-    "session_01CYJnVrdtgz4eVw8D5nudK5": {
-      "title": "🟥 自動電極設計",
-      "base_title": "自動電極設計",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-12-02T23:07:09.793658Z"
-    },
-    "session_01CYJnVrAqFFo1MkhPYXvBRG": {
-      "title": "🟥 開始高さ自動設定ツール",
-      "base_title": "開始高さ自動設定ツール",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-12-06T15:20:53.717217Z"
-    },
-    "session_01CYJnVtiw7DdKU1y9Fhiv4U": {
-      "title": "🟧 EPXeditor開発",
-      "base_title": "EPXeditor開発",
-      "group": "🟧手作業",
-      "updated_at": "2026-12-03T23:17:55.813687Z"
+      "updated_at": "2026-12-16T21:11:36.490300Z"
     },
     "session_01CYJnVurHQANEfMxrWC9AZ5": {
       "title": "🟧 M14 学習目標と確認テスト",
       "base_title": "M14 学習目標と確認テスト",
       "group": "🟧手作業",
-      "updated_at": "2026-12-16T02:45:10.484900Z"
+      "updated_at": "2026-12-16T21:11:35.585695Z"
     },
     "session_01CYJnVt7JjKeDRY242ZM8Q7": {
       "title": "🟧 M15教材作成",
       "base_title": "M15教材作成",
       "group": "🟧手作業",
-      "updated_at": "2026-12-14T16:18:03.479994Z"
-    },
-    "session_01CYJnVtdVBJLvpoUqssoSvc": {
-      "title": "🟦 フォルダ整理",
-      "base_title": "フォルダ整理",
-      "group": "🟦",
-      "updated_at": "2026-12-02T20:47:57.318339Z"
+      "updated_at": "2026-12-16T21:11:36.293309Z"
     },
     "session_01CYJnVq8cHEaQ3Q4DsR56gU": {
       "title": "🟧 Winroof形状特徴から欠陥分類エージェント構築",
       "base_title": "Winroof形状特徴から欠陥分類エージェント構築",
       "group": "🟧",
-      "updated_at": "2026-12-06T08:20:39.820113Z"
+      "updated_at": "2026-12-16T21:10:49.393250Z"
     },
     "session_01CYJnVtcZ88E9UCnPYEQZGj": {
       "title": "🟧 DRM付きPDF翻訳方法",
@@ -230,12 +182,6 @@
       "group": "✅完了",
       "updated_at": "2026-12-11T09:43:11.454500Z"
     },
-    "session_01CYJnVtgVm7uViwNp4jidDe": {
-      "title": "🟧 LT65レーザ予熱システム構築",
-      "base_title": "LT65レーザ予熱システム構築",
-      "group": "🟧手作業",
-      "updated_at": "2026-12-16T12:04:34.778397Z"
-    },
     "session_01CYJnVsKKzkipJPLEnaJQBT": {
       "title": "🟧 Lasertec65 資料の自動参照",
       "base_title": "Lasertec65 資料の自動参照",
@@ -246,7 +192,61 @@
       "title": "🟦 SDF-CAM",
       "base_title": "SDF-CAM",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-16T20:59:09.985600Z"
+      "updated_at": "2026-12-16T21:16:54.060562Z"
+    },
+    "session_01CYJnVq7LNs7Eo7kZefpexh": {
+      "title": "🟥 SDF-CAM御用聞き",
+      "base_title": "SDF-CAM御用聞き",
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-16T21:40:11.414590Z"
+    },
+    "session_01CYJnVrqMFWNzRXXdZXyYMz": {
+      "title": "🟧 開発ツール作成",
+      "base_title": "開発ツール作成",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-16T21:27:52.105408Z"
+    },
+    "session_01CYJnVs6ZoCMEziyjKo7JPJ": {
+      "title": "🟧 入力UIツール作成",
+      "base_title": "入力UIツール作成",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-16T21:31:34.516219Z"
+    },
+    "session_01CYJnVsKhpb4yJMhSJB6Les": {
+      "title": "🟦 EPXeditor予備",
+      "base_title": "EPXeditor予備",
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-16T21:29:07.915643Z"
+    },
+    "session_01CYJnVssG8cFhWwBawCj2TH": {
+      "title": "🟧 EPXeditor開発",
+      "base_title": "EPXeditor開発",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-16T21:28:51.859964Z"
+    },
+    "session_01CYJnVq98XHR73EeyT6aS2h": {
+      "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
+      "base_title": "Perpdex残高付きウォレットポートフォリオ",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-16T21:28:44.654290Z"
+    },
+    "session_01CYJnVuGmmyjjyJDcxpbPFU": {
+      "title": "🟧 LT65レーザ予熱システム構築",
+      "base_title": "LT65レーザ予熱システム構築",
+      "group": "🟧手作業",
+      "updated_at": "2026-12-16T21:23:06.868742Z"
+    },
+    "session_01CYJnVt1RWxcQMFz8h3nQjd": {
+      "title": "🟦 テストネット",
+      "base_title": "テストネット",
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-16T21:39:01.873169Z"
+    },
+    "session_01CYJnVunyiRU3KwHC2kdhua": {
+      "title": "🟦 SDF-CAMダッシュボード",
+      "base_title": "SDF-CAMダッシュボード",
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-16T21:29:44.365522Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
