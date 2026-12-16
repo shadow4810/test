@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-16 22:00 UTC
+最終確認: 2026-12-16 23:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -21,6 +21,7 @@
 - [ ] 回転曲げ疲労試験片 ／ 11/8 の 07:26 にも返答があったが、要約がない。前回は回転曲げ（I-6）での開始を推奨し、GLレビュー後に計画v3へ進む段階だった。開いて内容を確認し、次の指示を出す ／ https://claude.ai/code/session_01CYJnVudJnh8hmT4RChEtGa
 - [ ] M10実践形式まとめ（旧 EDU00001 厚膜コーティングテスト） ／ M10 試行（11/4 CAM 約2h、講師立会い）は記録済み。追加の評価項目の提案に対し4点答える：①造形品は実使用品か、断面を採ってよいか ②DED_QMS 報告書の対象か ③ビッカース硬さ計はあるか ④仮のチェックリスト・予測表を今日作ってよいか ／ https://claude.ai/code/session_01CYJnVsNx3SMVoQsxYcdM6m
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
+- [ ] SDF-CAMダッシュボード ／ 完了の基準について質問が残っている。①「報告文を出したら完了（受け入れは待たない）」②「実機での切削は条件に入れない」の2点をこのままでよいか答える ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
 
 ## 🟧 手作業
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
@@ -46,11 +47,11 @@
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] テストネット ／ 残高 0.76 FLOP。「8:09」以降に faucet を自動で再試行する（時刻のタイムゾーンは不明）。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] テストネット ／ ロック4本は据え置き。「8:09」に faucet を自動で再試行する予定（時刻のタイムゾーンは不明）。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM ／ 作業中（12/16 10:35 UTC 開始）。まだ報告なし。最初の報告を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
-- [ ] SDF-CAMダッシュボード ／ 全503件のテストを一時コピーで実行中。claude.ai のダッシュボードは「07:25」ごろ更新予定（時刻のタイムゾーンは不明） ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
 - [ ] SDF-CAM御用聞き ／ FreeImage（FIPL）・LibRaw（LGPL 2.1）・libgomp の承認と certifi の開発用承認、計4件の判断を開発側の SDF-CAM に送った。開発側が読んで反映するのを待つ ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
+- [ ] SDF-CAM予備 ／ 新しい予備セッション。まだ報告なし。使うときに指示を出す ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
