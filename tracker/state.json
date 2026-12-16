@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-16T23:00:00Z",
+  "last_checked": "2026-12-17T00:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -192,7 +192,7 @@
       "title": "🟦 SDF-CAM",
       "base_title": "SDF-CAM",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-16T22:55:06.059848Z"
+      "updated_at": "2026-12-16T23:56:46.607457Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "🟦 SDF-CAM御用聞き",
@@ -240,13 +240,13 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-16T22:52:25.695493Z"
+      "updated_at": "2026-12-16T23:43:16.017382Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
-      "title": "🟥 SDF-CAMダッシュボード",
+      "title": "🟦 SDF-CAMダッシュボード",
       "base_title": "SDF-CAMダッシュボード",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-12-16T22:33:35.597409Z"
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-16T23:56:42.975185Z"
     },
     "session_01CYJnVuUUUYpAXLH4y39do8": {
       "title": "✅ ライセンス対応検討",
@@ -255,10 +255,10 @@
       "updated_at": "2026-12-16T21:52:35.916539Z"
     },
     "session_01CYJnVt8C3p8GL5Sxjppeuu": {
-      "title": "🟦 SDF-CAM予備",
-      "base_title": "SDF-CAM予備",
-      "group": "🟦外部待ち",
-      "updated_at": "2026-12-16T22:02:30.644829Z"
+      "title": "🟥 実装完了報告エリア",
+      "base_title": "実装完了報告エリア",
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-16T23:57:57.293155Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
