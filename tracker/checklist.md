@@ -48,7 +48,7 @@
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] テストネット ／ （新しいセッションに引き継ぎ済み）voucher 計算を訂正して継続中。「8:09」に受け取りを再試行する予定（時刻のタイムゾーンは不明）。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM ／ 作業中（約2時間20分）。まだ報告なし。最初の報告を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM ／ 作業中（12/16 10:35 UTC 開始）。まだ報告なし。最初の報告を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAMダッシュボード ／ 新しいセッション。「06:35」の自動集計、「06:40」のテスト判定、全503件のテスト完了を待っている（時刻のタイムゾーンは不明）。ダッシュボード「SDF-CAM 開発状況」あり ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
 
