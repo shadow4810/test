@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-17 15:00 UTC
+最終確認: 2026-12-17 16:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -23,6 +23,8 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 - [ ] SDF-CAM御用聞き ／ 「判断の任せ方」が指示どおりかの確認を求めている。答える ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
 - [ ] 他社CAM情報収集提案 ／ 調査題目3件の順番案が出た。その順でよければ /model で Sonnet 5.5 に切り替えて「1番から」と伝える（別の題目や順番も可） ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
+- [ ] SDF-CAM ／ ブランチ feat/exact-toolpaths-rest-machining を GitHub にプッシュしてよいか答える ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] 実装完了報告エリア（旧名 SDF-CAM予備） ／ 版 5299815 で716テスト全合格、ED3R・JA1000 の G-code 検査も完了（削り込みは許容差内）。JA1000 の17本目（φ4仕上げ）の前にさらう工程を足すか決める ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 
 ## 🟧 手作業
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
@@ -50,11 +52,9 @@
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] テストネット ／ 1.25 FLOP の返金を受けて支払いを再開。1本目の決済結果を待っている。既存 voucher の再計算は未発表。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM ／ 作業中。ED3R 2部品の PDF は送付済み。JA1000 の最終版を再計算している。完了報告を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] テストネット ／ 7ターン目を決済し、次の7ターンを実行中。次の定期確認は深夜 1:17（時間帯不明）。既存 voucher の再計算は未発表。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAMダッシュボード ／ ダッシュボードの表示変更は保留中。開発側が todo.md を移すのを待つ ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
-- [ ] 実装完了報告エリア（旧名 SDF-CAM予備） ／ 役割分担を CLAUDE.md と照合済み。SDF-CAM 開発からの完了連絡を待ち、届いたらテストと検証をして報告する ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF

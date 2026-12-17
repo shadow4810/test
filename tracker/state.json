@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-17T15:00:00Z",
+  "last_checked": "2026-12-17T16:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -189,10 +189,10 @@
       "updated_at": "2026-12-16T15:15:11.717948Z"
     },
     "session_01CYJnVtzg9QUgJD5jaA3rck": {
-      "title": "🟦 SDF-CAM",
+      "title": "🟥 SDF-CAM",
       "base_title": "SDF-CAM",
-      "group": "🟦外部待ち",
-      "updated_at": "2026-12-17T14:42:59.832703Z"
+      "group": "🟥",
+      "updated_at": "2026-12-17T15:58:28.811332Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "🟥 SDF-CAM御用聞き",
@@ -240,7 +240,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-17T14:39:37.891619Z"
+      "updated_at": "2026-12-17T15:29:37.155302Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
       "title": "🟦 SDF-CAMダッシュボード",
@@ -249,10 +249,10 @@
       "updated_at": "2026-12-17T10:12:35.928691Z"
     },
     "session_01CYJnVt8C3p8GL5Sxjppeuu": {
-      "title": "🟦 実装完了報告エリア",
+      "title": "🟥 実装完了報告エリア",
       "base_title": "実装完了報告エリア",
-      "group": "🟦外部待ち",
-      "updated_at": "2026-12-17T09:52:19.664572Z"
+      "group": "🟥",
+      "updated_at": "2026-12-17T15:58:39.076512Z"
     },
     "session_01CYJnVrhTW4ALmZm1ccocFj": {
       "title": "🟧 セッション編成",
