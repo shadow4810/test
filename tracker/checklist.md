@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-17 09:00 UTC
+最終確認: 2026-12-17 10:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -21,6 +21,8 @@
 - [ ] 回転曲げ疲労試験片 ／ 11/8 の 07:26 にも返答があったが、要約がない。前回は回転曲げ（I-6）での開始を推奨し、GLレビュー後に計画v3へ進む段階だった。開いて内容を確認し、次の指示を出す ／ https://claude.ai/code/session_01CYJnVudJnh8hmT4RChEtGa
 - [ ] M10実践形式まとめ（旧 EDU00001 厚膜コーティングテスト） ／ M10 試行（11/4 CAM 約2h、講師立会い）は記録済み。追加の評価項目の提案に対し4点答える：①造形品は実使用品か、断面を採ってよいか ②DED_QMS 報告書の対象か ③ビッカース硬さ計はあるか ④仮のチェックリスト・予測表を今日作ってよいか ／ https://claude.ai/code/session_01CYJnVsNx3SMVoQsxYcdM6m
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
+- [ ] SDF-CAM御用聞き ／ 「判断の任せ方」が指示どおりかの確認を求めている。答える ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
+- [ ] 他社CAM情報収集提案 ／ 調べたい CAM・機能・課題を伝える。始める前に /model で Sonnet 5.5（high）に切り替えてほしいとのこと（未着手） ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 
 ## 🟧 手作業
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
@@ -43,17 +45,16 @@
 - [ ] M15教材作成 ／ 教材 PDF（v1.0.0）・講義台本・GL 提出文の下書きが届いた。提出文の宛名・署名・SharePoint リンク・期限を埋めて GL に送る ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] LT65レーザ予熱システム構築 ／ 試し計画書 v0.1（spec_laser_preheat_trial.md）を再送してもらった（詳細版 v0.7a も頼めば送ってもらえる）。中身を確認して試しを実施し、試し2〜4の NC は CAM で作る ／ https://claude.ai/code/session_01CYJnVuGmmyjjyJDcxpbPFU
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
+- [ ] セッション編成 ／ CLAUDE.md に「SDF-CAM 企画」の役割を追加済み。新しい端末で ~/work/SDF-CAM に移り、「SDF-CAM 企画」セッションを Opus 5.5（effort high）で起動する（コマンドはセッション内） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] テストネット ／ 推論の支払い1本が実行中。19:17（時間帯不明）の定期確認で報告予定。voucher は計算量 G_n×0.00000002 で算出と確認済み、既存 voucher の再計算は未発表。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM ／ 作業中（12/16 10:35 UTC 開始）。まだ報告なし。最初の報告を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM ／ 作業中。JA1000 の計算は 99.7%、ガイド画像を撮り直している。完了報告を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
-- [ ] SDF-CAM御用聞き ／ FreeImage（FIPL）・LibRaw（LGPL 2.1）・libgomp の承認と certifi の開発用承認、計4件の判断を開発側の SDF-CAM に送った。開発側が読んで反映するのを待つ ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
-- [ ] SDF-CAMダッシュボード ／ 全テストの実行をやめ、テストファイルの読み込みと件数確認（約75秒、負荷ほぼなし）に変更してコミット済み（2306d92）。役割分担も両セッションに伝えた。引き続き開発の進み具合を表示する ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
-- [ ] 実装完了報告エリア（旧名 SDF-CAM予備） ／ 役割は決まった。SDF-CAM セッションからの完了連絡を待ち、届いたらテストと検証をして報告する ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
+- [ ] SDF-CAMダッシュボード ／ 役割は SDF-CAM ダッシュボードの保守と確認。名称変更は名前が変わるまで保留（todo.md に記録）。Sonnet へのモデル切替を案内済み ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
+- [ ] 実装完了報告エリア（旧名 SDF-CAM予備） ／ 役割分担を CLAUDE.md と照合済み。SDF-CAM 開発からの完了連絡を待ち、届いたらテストと検証をして報告する ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
 - [x] キグチの試験結果におけるCu-10Al降伏応力 ／ Cu-10Al の硬さは HV0.5 で A条件 177HV・C条件 173HV と回答済み（HRB は換算の参考値、比較には HV0.5 を使う）。要対応なし ／ https://claude.ai/code/session_01CYJnVu3nutyZjEwgjtWqMW
-- [x] ライセンス対応検討 ／ 運用はホワイトのライブラリだけで動き、STEP を使う時だけ OCP 一式（イエロー承認済み）。開発専用は pytest 系などホワイト10個と certifi（承認済み）。表で整理済み ／ https://claude.ai/code/session_01CYJnVuUUUYpAXLH4y39do8
