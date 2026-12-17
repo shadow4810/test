@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-17 18:00 UTC
+最終確認: 2026-12-17 19:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -52,7 +52,7 @@
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] テストネット ／ 決済済み 22.7/50 FLOP。m03 で1本実行中。次の報告は 7:46 ごろ（時間帯不明）。既存 voucher の再計算は未発表。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] テストネット ／ 主力で7ターン（1.89 FLOP）を実行中。補充は 27.9/50 FLOP。既存 voucher の再計算は未発表。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAMダッシュボード ／ ダッシュボードの表示変更は保留中。開発側が todo.md を移すのを待つ ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
 
