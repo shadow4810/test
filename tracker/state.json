@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-17T14:00:00Z",
+  "last_checked": "2026-12-17T15:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -192,7 +192,7 @@
       "title": "🟦 SDF-CAM",
       "base_title": "SDF-CAM",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-17T13:55:51.274366Z"
+      "updated_at": "2026-12-17T14:42:59.832703Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "🟥 SDF-CAM御用聞き",
@@ -240,7 +240,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-17T13:44:45.787252Z"
+      "updated_at": "2026-12-17T14:39:37.891619Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
       "title": "🟦 SDF-CAMダッシュボード",
@@ -265,6 +265,12 @@
       "base_title": "他社CAM情報収集提案",
       "group": "🟥",
       "updated_at": "2026-12-17T10:09:24.895603Z"
+    },
+    "session_01CYJnVuE4JGbeAMbRTQLfmf": {
+      "title": "🟧 electrode_export",
+      "base_title": "electrode_export",
+      "group": "🟧",
+      "updated_at": "2026-12-17T14:44:45.856704Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
