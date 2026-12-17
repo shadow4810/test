@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-17 13:00 UTC
+最終確認: 2026-12-17 14:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -34,7 +34,7 @@
 - [ ] EPX_generator開発 ／ 配布に必要なのは epx_generator.py と epx_config.json（epx_attribute_names.json は属性名を変えた時だけ、formulas.json は不要）。差し替えて、牧野の実機で M-10 を確かめる ／ https://claude.ai/code/session_01CYJnVsKvTzDs3p8Uw2odVA
 - [ ] 開発ツール作成 ／ （新しいセッションに引き継ぎ済み。指示待ち）前回の残り：USB を挿して反映し、NX 実機で確認する。終わったら次の指示を出す ／ https://claude.ai/code/session_01CYJnVrqMFWNzRXXdZXyYMz
 - [ ] 入力UIツール作成 ／ （新しいセッションに引き継ぎ済み）Point エラーは NX で解決済みと記録。確認シート1〜10を実施して結果を報告する（気になる点は画面を送る） ／ https://claude.ai/code/session_01CYJnVs6ZoCMEziyjKo7JPJ
-- [ ] EPXeditor開発 ／ 質問に回答済み（プロジェクト名は NX 属性 WORK_PIECE_NAME、プログラム名は EDM グループ先頭の電極名）。最新は v3.8。社内 PC の Chrome での保存と、Hyper i 実機（HOLE03）を確かめる ／ https://claude.ai/code/session_01CYJnVssG8cFhWwBawCj2TH
+- [ ] EPXeditor開発 ／ 追加工は EDNC17 で入力し、最終調整値を EPX に書き戻して履歴を残す運用を推奨。EPX 再読込の挙動を牧野さんに確認する。最新は v3.8。社内 PC の Chrome での保存と、Hyper i 実機（HOLE03）も確かめる ／ https://claude.ai/code/session_01CYJnVssG8cFhWwBawCj2TH
 - [ ] CAMエージェント構築 ／ Drive に保存された比較図4枚（COMP・AREA・ED_END・ED_START）を確認する。STL単体では ED_END の隅Rを3.3と過小評価（設計値6.5）、STEP併用なら一致 ／ https://claude.ai/code/session_01CYJnVsMhssa41wkKXGWYMN
 - [ ] Perpdex残高付きウォレットポートフォリオ ／ （新しいセッションに引き継ぎ済み）サーバーを再起動し取得元17件が最新値に。http://localhost:8080/ を F5 で再読み込みして確認する。pf 関連の変更（更新ボタンと pf コマンド）は未コミット ／ https://claude.ai/code/session_01CYJnVq98XHR73EeyT6aS2h
 - [ ] Copilot環境改善 ／ doc-review-kit.zip を作り直した（用語の指摘は Linter の結果だけ、MUST が0件なら「配布可（WANT n件）」と判定）。Copilot で改善ログを登録し、ZIP を差し替えて、もう一度レビューして確かめる ／ https://claude.ai/code/session_01CYJnVt5xMzd8pvaqQEtia4
@@ -49,8 +49,8 @@
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] テストネット ／ 作業中（推論の支払い確認など）。voucher は計算量 G_n×0.00000002 で算出と確認済み、既存 voucher の再計算は未発表。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM ／ 作業中。STEP 実部品の AREA は合格。JA1000 と全715テストを計算中。完了報告を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] テストネット ／ 1.25 FLOP の返金を受けて支払いを再開。1本目の決済結果を待っている。既存 voucher の再計算は未発表。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM ／ 作業中。JA1000 薄リブの不具合を修正し、最終版で再検証している。完了報告を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAMダッシュボード ／ ダッシュボードの表示変更は保留中。開発側が todo.md を移すのを待つ ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
 - [ ] 実装完了報告エリア（旧名 SDF-CAM予備） ／ 役割分担を CLAUDE.md と照合済み。SDF-CAM 開発からの完了連絡を待ち、届いたらテストと検証をして報告する ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu

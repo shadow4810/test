@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-17T13:00:00Z",
+  "last_checked": "2026-12-17T14:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -192,7 +192,7 @@
       "title": "🟦 SDF-CAM",
       "base_title": "SDF-CAM",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-17T12:21:37.255573Z"
+      "updated_at": "2026-12-17T13:55:51.274366Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "🟥 SDF-CAM御用聞き",
@@ -222,7 +222,7 @@
       "title": "🟧 EPXeditor開発",
       "base_title": "EPXeditor開発",
       "group": "🟧手作業",
-      "updated_at": "2026-12-17T12:24:56.415904Z"
+      "updated_at": "2026-12-17T13:24:45.956978Z"
     },
     "session_01CYJnVq98XHR73EeyT6aS2h": {
       "title": "🟧 Perpdex残高付きウォレットポートフォリオ",
@@ -240,7 +240,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-17T12:57:43.947203Z"
+      "updated_at": "2026-12-17T13:44:45.787252Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
       "title": "🟦 SDF-CAMダッシュボード",
