@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-17 02:00 UTC
+最終確認: 2026-12-17 03:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -46,7 +46,7 @@
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] テストネット ／ faucet は停止中（残高 5,002 FLOP）。再開したら自動で申し込む設定で待機中。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] テストネット ／ faucet は停止中（残高 5,002 FLOP）。公式発表を確認し、faucet の補充を待っている。定期確認を続行中（自動監視） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM ／ 作業中（12/16 10:35 UTC 開始）。まだ報告なし。最初の報告を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAM御用聞き ／ FreeImage（FIPL）・LibRaw（LGPL 2.1）・libgomp の承認と certifi の開発用承認、計4件の判断を開発側の SDF-CAM に送った。開発側が読んで反映するのを待つ ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh

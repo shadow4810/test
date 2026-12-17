@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-17T02:00:00Z",
+  "last_checked": "2026-12-17T03:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -192,7 +192,7 @@
       "title": "🟦 SDF-CAM",
       "base_title": "SDF-CAM",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-17T01:35:40.772829Z"
+      "updated_at": "2026-12-17T02:40:22.429030Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "🟦 SDF-CAM御用聞き",
@@ -240,7 +240,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-17T00:43:48.181079Z"
+      "updated_at": "2026-12-17T02:22:04.290755Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
       "title": "🟦 SDF-CAMダッシュボード",
