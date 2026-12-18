@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-18 03:00 UTC
+最終確認: 2026-12-18 04:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -48,7 +48,7 @@
 - [ ] LT65レーザ予熱システム構築 ／ 試し計画書 v0.1（spec_laser_preheat_trial.md）を再送してもらった（詳細版 v0.7a も頼めば送ってもらえる）。中身を確認して試しを実施し、試し2〜4の NC は CAM で作る ／ https://claude.ai/code/session_01CYJnVuGmmyjjyJDcxpbPFU
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 - [ ] セッション編成 ／ 依頼28項目の取り込みと通し計算は完了。新しい端末で ~/work/SDF-CAM に移り、「SDF-CAM 検証」セッションを起動する（コマンドはセッション内） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] electrode_export ／ 出力形式に STEP・Parasolid・STL を追加し、複数選べるようにした（モックテスト79件通過、Drive の 02_本体は更新済み）。NX 実機で確かめ、USB と git に反映する ／ https://claude.ai/code/session_01CYJnVuE4JGbeAMbRTQLfmf
+- [ ] electrode_export ／ 抽出前後のボディ差分を書き出すよう修正（テスト81件通過）。02_本体/electrode_export.py を NX でもう一度実行して結果を送る（設定を ["prt"] だけにした場合の結果も） ／ https://claude.ai/code/session_01CYJnVuE4JGbeAMbRTQLfmf
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
