@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-18 14:00 UTC
+最終確認: 2026-12-18 15:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -21,7 +21,8 @@
 - [ ] 回転曲げ疲労試験片 ／ 11/8 の 07:26 にも返答があったが、要約がない。前回は回転曲げ（I-6）での開始を推奨し、GLレビュー後に計画v3へ進む段階だった。開いて内容を確認し、次の指示を出す ／ https://claude.ai/code/session_01CYJnVudJnh8hmT4RChEtGa
 - [ ] M10実践形式まとめ（旧 EDU00001 厚膜コーティングテスト） ／ M10 試行（11/4 CAM 約2h、講師立会い）は記録済み。追加の評価項目の提案に対し4点答える：①造形品は実使用品か、断面を採ってよいか ②DED_QMS 報告書の対象か ③ビッカース硬さ計はあるか ④仮のチェックリスト・予測表を今日作ってよいか ／ https://claude.ai/code/session_01CYJnVsNx3SMVoQsxYcdM6m
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
-- [ ] SDF-CAM 相談役 ／ 操作の許可を求めて止まっている。画面で許可するか決める ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
+- [ ] SDF-CAM 工具データ作成 ／ V900 の被削材、機種と Z の範囲、荒加工用のボールを答える ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
+- [ ] SDF-CAM 調査 ／ 操作の許可を求めて止まっている。画面で許可するか決める ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 
 ## 🟧 手作業
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
@@ -48,16 +49,15 @@
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
-- [ ] SDF-CAM 検証 ／ P1034検査は完了。3bb33cc の全テスト終了待ち ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] SDF-CAM 工具データ作成 ／ 実行中。機械XML修正 c7ca59a（未push）、工具一覧500エラーは a4731bd で修正済み ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
-- [ ] SDF-CAM Utility ／ 実行中。STEP 23本は 7d374f1 に入った。STL 23組はローカルで未コミット ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
-- [ ] SDF-CAM 調査 ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
+- [ ] SDF-CAM 相談役 ／ ダッシュボード改修（1画面目に主要4項目）を完了。次の連絡待ち ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
+- [ ] SDF-CAM 検証 ／ JA1000（3bb33cc）を先に通し、V56i の P1034 を確認する流れ ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM Utility ／ STEP 37本を b3611b4 で登録（md5一致）、ZIP依頼は完了。STL はローカル保管。次の依頼待ち ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
 - [ ] SDF-CAM 完了報告 ／ 作業なし。相談役からの「開始」連絡待ち ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 御用聞き ／ 23組の測定待ち（約30分）。結果後に STL 依頼を送る予定 ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
-- [ ] SDF-CAM ダッシュボード ／ 自動更新は稼働中（次回集計 22:20、時間帯不明）。three.js 同梱の件は要約に出ていない ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
-- [ ] SDF-CAM 開発 ／ 再開して実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
-- [ ] SDF-CAM 企画 ／ V0 の企画作業は完了（5e86002）。相談役からの「開始」連絡待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
-- [ ] テストネット ／ lecca 1本目は決済済み（+0.139）、2本目の決済待ち ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 御用聞き ／ 今すぐの作業なし。連絡の書き方ルールを確認済み ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
+- [ ] SDF-CAM ダッシュボード ／ ダッシュボードを1画面に収めた。コミットとスクショ送付中 ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
+- [ ] SDF-CAM 開発 ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM 企画 ／ CLAUDE.md に連絡の題名ルールを追加。相談役からの「開始」連絡待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] テストネット ／ tensormesh 1本目決済済み、2本目（4ターン）走行中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
