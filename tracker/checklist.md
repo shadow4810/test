@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-18 20:00 UTC
+最終確認: 2026-12-18 21:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -21,9 +21,6 @@
 - [ ] 回転曲げ疲労試験片 ／ 11/8 の 07:26 にも返答があったが、要約がない。前回は回転曲げ（I-6）での開始を推奨し、GLレビュー後に計画v3へ進む段階だった。開いて内容を確認し、次の指示を出す ／ https://claude.ai/code/session_01CYJnVudJnh8hmT4RChEtGa
 - [ ] M10実践形式まとめ（旧 EDU00001 厚膜コーティングテスト） ／ M10 試行（11/4 CAM 約2h、講師立会い）は記録済み。追加の評価項目の提案に対し4点答える：①造形品は実使用品か、断面を採ってよいか ②DED_QMS 報告書の対象か ③ビッカース硬さ計はあるか ④仮のチェックリスト・予測表を今日作ってよいか ／ https://claude.ai/code/session_01CYJnVsNx3SMVoQsxYcdM6m
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
-- [ ] SDF-CAM 調査 ／ 操作の許可を求めて止まっている。画面で許可するか決める ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
-- [ ] SDF-CAM 相談役 ／ 操作の許可を求めて止まっている。画面で許可するか決める ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] SDF-CAM 工具データ作成 ／ V900 の被削材、機種と Z の範囲、荒加工用のボールを答える ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
 
 ## 🟧 手作業
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
@@ -50,14 +47,17 @@
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
-- [ ] SDF-CAM 完了報告 ／ 作業なし。相談役からの「開始」連絡待ち ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 御用聞き ／ 原点Z0を素材上面に修正（ddade4e）。工程ごとに余りを変えるとZ0がずれる件は v0.1.0 で README に注意書き、v0.2.0 で修正予定 ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
-- [ ] SDF-CAM 企画 ／ CLAUDE.md に連絡の題名ルールを追加。相談役からの「開始」連絡待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
-- [ ] SDF-CAM 検証 ／ JA1000 prog08 の 0.27mm 突き当たりを診断中。その後全件を再チェック ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] SDF-CAM Utility ／ STEP 37本を b3611b4 で登録、ZIP依頼は完了。次の依頼待ち ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
-- [ ] SDF-CAM ダッシュボード ／ ダッシュボードを1画面に収めた。コミットとスクショ送付中 ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
+- [ ] SDF-CAM 相談役 ／ ユーザとの窓口。ダッシュボードを窓口変更に対応させた（claude.ai は 06:25 公開で反映、時間帯不明） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
+- [ ] SDF-CAM 調査 ／ 確認事項なし。今後の確認は相談役経由 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
+- [ ] SDF-CAM 工具データ作成 ／ V900・V56i の結果は相談役が伝達済み。確認依頼なし ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
+- [ ] SDF-CAM 検証 ／ 検証 run 163cc26（依頼28項目）を実行中 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 完了報告 ／ 開発からの「合格」連絡待ち ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
+- [ ] SDF-CAM ダッシュボード ／ ダッシュボード変更をコミット済み。開発側へ完了条件を確認中 ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
+- [ ] SDF-CAM Utility ／ 運用変更2点を反映（確認は相談役経由、ファイルは _raw/in から読取専用）。次の依頼待ち ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
+- [ ] SDF-CAM 企画 ／ 窓口を相談役に集める決まりを CLAUDE.md に追加。未評価の提案なし ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 御用聞き ／ CLI の Z0 ずれの扱い（v0.1.0 注意書き、v0.2.0 修正）を相談役に送付済み ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
 - [ ] SDF-CAM 開発 ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
-- [ ] テストネット ／ 主力6ターン実行中。voucher 407.6枚、目標まで 23.59 FLOP ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] テストネット ／ 打ち切りを120秒に修正し、見張りを張り直して次の機会を待機中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
