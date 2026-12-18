@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-18 08:00 UTC
+最終確認: 2026-12-18 09:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -48,11 +48,11 @@
 - [ ] LT65レーザ予熱システム構築 ／ 試し計画書 v0.1（spec_laser_preheat_trial.md）を再送してもらった（詳細版 v0.7a も頼めば送ってもらえる）。中身を確認して試しを実施し、試し2〜4の NC は CAM で作る ／ https://claude.ai/code/session_01CYJnVuGmmyjjyJDcxpbPFU
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 - [ ] セッション編成 ／ 依頼28項目の取り込みと通し計算は完了。新しい端末で ~/work/SDF-CAM に移り、「SDF-CAM 検証」セッションを起動する（コマンドはセッション内） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] electrode_export ／ レイヤ200の空ボディ問題を修正し Drive の 02_本体 を更新済み。部分読み込みのまま最新版を NX で再実行し、出力された STEP・Parasolid・STL を prt と比べて位置と形を確かめる ／ https://claude.ai/code/session_01CYJnVuE4JGbeAMbRTQLfmf
+- [ ] electrode_export ／ STEP・Parasolid・STL 対応を設定切替つきで main に commit f20d38b（リモートなし）。出力の位置と形を NX で目視確認し、USB に反映する ／ https://claude.ai/code/session_01CYJnVuE4JGbeAMbRTQLfmf
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] テストネット ／ 公式 CLI 0.12.3 は影響なしと確認。監視ループは待機中（ブロック時間を20分おきに確認）。既存 voucher の再計算は未発表。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] テストネット ／ surf で2ターンの1本を送信中、結果待ち。既存 voucher の再計算は未発表。自動監視中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAMダッシュボード ／ ダッシュボードの表示変更は保留中。開発側が todo.md を移すのを待つ ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
 

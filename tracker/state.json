@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T08:00:00Z",
+  "last_checked": "2026-12-18T09:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -240,7 +240,7 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-18T06:08:50.495841Z"
+      "updated_at": "2026-12-18T08:54:54.457643Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
       "title": "🟦 SDF-CAMダッシュボード",
@@ -270,7 +270,7 @@
       "title": "🟧 electrode_export",
       "base_title": "electrode_export",
       "group": "🟧",
-      "updated_at": "2026-12-18T07:57:34.741135Z"
+      "updated_at": "2026-12-18T08:15:07.931386Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
