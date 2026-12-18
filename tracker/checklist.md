@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-18 10:00 UTC
+最終確認: 2026-12-18 11:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -23,8 +23,10 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 - [ ] SDF-CAM御用聞き ／ 「判断の任せ方」が指示どおりかの確認を求めている。答える ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
 - [ ] 他社CAM情報収集提案 ／ 調査題目3件の順番案が出た。その順でよければ /model で Sonnet 5.5 に切り替えて「1番から」と伝える（別の題目や順番も可） ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
-- [ ] SDF-CAM ／ ブランチ feat/exact-toolpaths-rest-machining を GitHub にプッシュしてよいか答える ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM ／ push してよいか答える（ブランチ feat/exact-toolpaths-rest-machining）。ED3R_P1034 の4本目の接触不合格は原因調査中 ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] 実装完了報告エリア（旧名 SDF-CAM予備） ／ 版 5299815 で716テスト全合格、ED3R・JA1000 の G-code 検査も完了（削り込みは許容差内）。JA1000 の17本目（φ4仕上げ）の前にさらう工程を足すか決める ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
+- [ ] テストネット ／ ロックを「1回5 FLOPまで・1日合計10 FLOPまで」許す方針に切り替えてよいか答える ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM Utility ／ STEP 23本とスクリプト・テスト修正だけをコミットし STL はローカルに置く形でよいか答える ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
 
 ## 🟧 手作業
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
@@ -45,17 +47,15 @@
 - [ ] M09実践形式まとめ ／ 11/9 の割り付け案と再造形での補完計画をチェックリスト §6 に追加し、progress §7 に順序変更を記録済み。11/9 に PT などを実施し、終わったら結果をセッションに伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 - [ ] M14 学習目標と確認テスト ／ 1時間版の講義台本が届いた（確認テストとの整合とtodo更新はセッション側で作業中）。台本を確認し、GL提出文の【】を埋めて送る ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
 - [ ] M15教材作成 ／ 教材 PDF（v1.0.0）・講義台本・GL 提出文の下書きが届いた。提出文の宛名・署名・SharePoint リンク・期限を埋めて GL に送る ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
-- [ ] LT65レーザ予熱システム構築 ／ 試し計画書 v0.1（spec_laser_preheat_trial.md）を再送してもらった（詳細版 v0.7a も頼めば送ってもらえる）。中身を確認して試しを実施し、試し2〜4の NC は CAM で作る ／ https://claude.ai/code/session_01CYJnVuGmmyjjyJDcxpbPFU
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 - [ ] セッション編成 ／ 依頼28項目の取り込みと通し計算は完了。新しい端末で ~/work/SDF-CAM に移り、「SDF-CAM 検証」セッションを起動する（コマンドはセッション内） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] electrode_export ／ STEP・Parasolid・STL 対応を設定切替つきで main に commit f20d38b（リモートなし）。出力の位置と形を NX で目視確認し、USB に反映する ／ https://claude.ai/code/session_01CYJnVuE4JGbeAMbRTQLfmf
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] テストネット ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAMダッシュボード ／ ダッシュボードの表示変更は保留中。開発側が todo.md を移すのを待つ ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
-- [ ] SDF-CAM Utility ／ 新規。実行中、結果を待つ ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
+- [ ] SDF-CAM 工具データ作成 ／ φ10仕上げのシャンク干渉の原因調査（開発側）を待つ。コミット05e1c4eは未push ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
