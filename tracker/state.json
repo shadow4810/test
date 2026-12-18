@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T12:00:00Z",
+  "last_checked": "2026-12-18T13:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -189,16 +189,16 @@
       "updated_at": "2026-12-16T15:15:11.717948Z"
     },
     "session_01CYJnVtzg9QUgJD5jaA3rck": {
-      "title": "🟥 SDF-CAM",
-      "base_title": "SDF-CAM",
+      "title": "🟥 SDF-CAM 開発",
+      "base_title": "SDF-CAM 開発",
       "group": "🟥",
-      "updated_at": "2026-12-18T11:23:15.167316Z"
+      "updated_at": "2026-12-18T12:57:20.435342Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
-      "title": "🟥 SDF-CAM御用聞き",
-      "base_title": "SDF-CAM御用聞き",
+      "title": "🟥 SDF-CAM 御用聞き",
+      "base_title": "SDF-CAM 御用聞き",
       "group": "🟥",
-      "updated_at": "2026-12-17T09:53:39.106596Z"
+      "updated_at": "2026-12-18T12:52:35.785344Z"
     },
     "session_01CYJnVrqMFWNzRXXdZXyYMz": {
       "title": "🟧 開発ツール作成",
@@ -234,31 +234,31 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦",
-      "updated_at": "2026-12-18T11:54:15.659867Z"
+      "updated_at": "2026-12-18T12:26:51.634191Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
-      "title": "🟦 SDF-CAMダッシュボード",
-      "base_title": "SDF-CAMダッシュボード",
-      "group": "🟦外部待ち",
-      "updated_at": "2026-12-17T10:12:35.928691Z"
+      "title": "🟥 SDF-CAM ダッシュボード",
+      "base_title": "SDF-CAM ダッシュボード",
+      "group": "🟥",
+      "updated_at": "2026-12-18T12:59:15.518168Z"
     },
     "session_01CYJnVt8C3p8GL5Sxjppeuu": {
-      "title": "🟥 実装完了報告エリア",
-      "base_title": "実装完了報告エリア",
+      "title": "🟥 SDF-CAM 完了報告",
+      "base_title": "SDF-CAM 完了報告",
       "group": "🟥",
-      "updated_at": "2026-12-17T15:58:39.076512Z"
+      "updated_at": "2026-12-18T12:58:28.043682Z"
     },
     "session_01CYJnVrhTW4ALmZm1ccocFj": {
-      "title": "🟧 セッション編成",
-      "base_title": "セッション編成",
-      "group": "🟧",
-      "updated_at": "2026-12-17T10:44:24.519739Z"
+      "title": "🟥 SDF-CAM 相談役",
+      "base_title": "SDF-CAM 相談役",
+      "group": "🟥",
+      "updated_at": "2026-12-18T12:57:51.475314Z"
     },
     "session_01CYJnVumHX85wX1B9uRpjBY": {
-      "title": "🟥 他社CAM情報収集提案",
-      "base_title": "他社CAM情報収集提案",
+      "title": "🟥 SDF-CAM 調査",
+      "base_title": "SDF-CAM 調査",
       "group": "🟥",
-      "updated_at": "2026-12-17T10:09:24.895603Z"
+      "updated_at": "2026-12-18T12:58:58.420528Z"
     },
     "session_01CYJnVuE4JGbeAMbRTQLfmf": {
       "title": "🟧 electrode_export",
@@ -270,13 +270,25 @@
       "title": "🟥 SDF-CAM Utility",
       "base_title": "SDF-CAM Utility",
       "group": "🟥",
-      "updated_at": "2026-12-18T10:52:46.578360Z"
+      "updated_at": "2026-12-18T12:55:42.158693Z"
     },
     "session_01CYJnVtsptPN7iqrBhttunf": {
       "title": "🟥 SDF-CAM 工具データ作成",
       "base_title": "SDF-CAM 工具データ作成",
       "group": "🟥",
-      "updated_at": "2026-12-18T11:23:08.868223Z"
+      "updated_at": "2026-12-18T12:59:31.485358Z"
+    },
+    "session_01CYJnVrWzhrNUtiFD59gx5v": {
+      "title": "🟥 SDF-CAM 検証",
+      "base_title": "SDF-CAM 検証",
+      "group": "🟥",
+      "updated_at": "2026-12-18T12:55:36.872031Z"
+    },
+    "session_01CYJnVujrwXd85uNeyB8nmy": {
+      "title": "🟦 SDF-CAM 企画",
+      "base_title": "SDF-CAM 企画",
+      "group": "🟦",
+      "updated_at": "2026-12-18T12:53:08.806071Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"

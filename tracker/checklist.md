@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-18 12:00 UTC
+最終確認: 2026-12-18 13:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -21,12 +21,15 @@
 - [ ] 回転曲げ疲労試験片 ／ 11/8 の 07:26 にも返答があったが、要約がない。前回は回転曲げ（I-6）での開始を推奨し、GLレビュー後に計画v3へ進む段階だった。開いて内容を確認し、次の指示を出す ／ https://claude.ai/code/session_01CYJnVudJnh8hmT4RChEtGa
 - [ ] M10実践形式まとめ（旧 EDU00001 厚膜コーティングテスト） ／ M10 試行（11/4 CAM 約2h、講師立会い）は記録済み。追加の評価項目の提案に対し4点答える：①造形品は実使用品か、断面を採ってよいか ②DED_QMS 報告書の対象か ③ビッカース硬さ計はあるか ④仮のチェックリスト・予測表を今日作ってよいか ／ https://claude.ai/code/session_01CYJnVsNx3SMVoQsxYcdM6m
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
-- [ ] SDF-CAM御用聞き ／ 「判断の任せ方」が指示どおりかの確認を求めている。答える ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
-- [ ] 他社CAM情報収集提案 ／ 調査題目3件の順番案が出た。その順でよければ /model で Sonnet 5.5 に切り替えて「1番から」と伝える（別の題目や順番も可） ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
-- [ ] SDF-CAM ／ push してよいか答える（ブランチ feat/exact-toolpaths-rest-machining）。V56i機械原点は記録済み、ED3R_P1034 の接触不合格を調査中 ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
-- [ ] 実装完了報告エリア（旧名 SDF-CAM予備） ／ 版 5299815 で716テスト全合格、ED3R・JA1000 の G-code 検査も完了（削り込みは許容差内）。JA1000 の17本目（φ4仕上げ）の前にさらう工程を足すか決める ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM Utility ／ STEP 23本とスクリプト・テスト修正だけをコミットし STL はローカルに置く形でよいか答える ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
-- [ ] SDF-CAM 工具データ作成 ／ 機械原点からテーブル中心までのX・Y距離と、主軸端面からテーブル上面までのZ最小・最大（ハイコラム仕様）を答える ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
+- [ ] SDF-CAM 検証 ／ 4つの確認だけに絞るか、独立検証をやめて全テストを止めるかを答える ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 相談役 ／ 素材はブロックからの削り出しだけか、バイスでつかむ前提でよいかを答える ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
+- [ ] SDF-CAM 調査 ／ 題目の順（1→2→3）でよいか答え、/model で Sonnet 5.5 に切り替える ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
+- [ ] SDF-CAM 完了報告 ／ JA1000 17本目（φ4仕上げ）の前にさらう工程を足すかの質問が未回答のまま。ほかは開発からの完了連絡待ち ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
+- [ ] SDF-CAM 御用聞き ／ CLAUDE.md の「判断の任せ方」が指示どおりか答える ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
+- [ ] SDF-CAM ダッシュボード ／ three.js を同梱するかどうか決める（画面修正はコミット 2873737） ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
+- [ ] SDF-CAM 開発 ／ 一時停止中。再開の指示を出す（再開後は工具一覧 API の不具合修正から。CLAUDE.md 未コミット4回分） ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM 工具データ作成 ／ V56i の主軸端面からテーブル上面までの Z 最小・最大（ハイコラム仕様）を答える ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
+- [ ] SDF-CAM Utility ／ STEP 23本だけコミットし STL 23本はローカルに置く形で開発に依頼してよいか答える ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
 
 ## 🟧 手作業
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
@@ -48,14 +51,13 @@
 - [ ] M14 学習目標と確認テスト ／ 1時間版の講義台本が届いた（確認テストとの整合とtodo更新はセッション側で作業中）。台本を確認し、GL提出文の【】を埋めて送る ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
 - [ ] M15教材作成 ／ 教材 PDF（v1.0.0）・講義台本・GL 提出文の下書きが届いた。提出文の宛名・署名・SharePoint リンク・期限を埋めて GL に送る ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
-- [ ] セッション編成 ／ 依頼28項目の取り込みと通し計算は完了。新しい端末で ~/work/SDF-CAM に移り、「SDF-CAM 検証」セッションを起動する（コマンドはセッション内） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] electrode_export ／ STEP・Parasolid・STL 対応を設定切替つきで main に commit f20d38b（リモートなし）。出力の位置と形を NX で目視確認し、USB に反映する ／ https://claude.ai/code/session_01CYJnVuE4JGbeAMbRTQLfmf
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
-- [ ] SDF-CAMダッシュボード ／ ダッシュボードの表示変更は保留中。開発側が todo.md を移すのを待つ ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
-- [ ] テストネット ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 企画 ／ 新規。まだ作業なし、指示待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] テストネット ／ 返金になった失敗を分析し対策済み。ループ稼働中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
