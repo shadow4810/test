@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T15:00:00Z",
+  "last_checked": "2026-12-18T16:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -192,7 +192,7 @@
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦",
-      "updated_at": "2026-12-18T14:56:10.342951Z"
+      "updated_at": "2026-12-18T15:49:08.368811Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "🟦 SDF-CAM 御用聞き",
@@ -234,13 +234,13 @@
       "title": "🟦 テストネット",
       "base_title": "テストネット",
       "group": "🟦",
-      "updated_at": "2026-12-18T14:51:15.893057Z"
+      "updated_at": "2026-12-18T15:56:31.339190Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
       "title": "🟦 SDF-CAM ダッシュボード",
       "base_title": "SDF-CAM ダッシュボード",
       "group": "🟦",
-      "updated_at": "2026-12-18T14:20:36.362056Z"
+      "updated_at": "2026-12-18T15:15:18.005974Z"
     },
     "session_01CYJnVt8C3p8GL5Sxjppeuu": {
       "title": "🟦 SDF-CAM 完了報告",
@@ -249,10 +249,10 @@
       "updated_at": "2026-12-18T14:17:12.320334Z"
     },
     "session_01CYJnVrhTW4ALmZm1ccocFj": {
-      "title": "🟦 SDF-CAM 相談役",
+      "title": "🟥 SDF-CAM 相談役",
       "base_title": "SDF-CAM 相談役",
-      "group": "🟦",
-      "updated_at": "2026-12-18T14:33:09.988891Z"
+      "group": "🟥",
+      "updated_at": "2026-12-18T15:01:44.317120Z"
     },
     "session_01CYJnVumHX85wX1B9uRpjBY": {
       "title": "🟥 SDF-CAM 調査",
@@ -270,19 +270,19 @@
       "title": "🟦 SDF-CAM Utility",
       "base_title": "SDF-CAM Utility",
       "group": "🟦",
-      "updated_at": "2026-12-18T14:33:47.493958Z"
+      "updated_at": "2026-12-18T15:28:29.378805Z"
     },
     "session_01CYJnVtsptPN7iqrBhttunf": {
       "title": "🟥 SDF-CAM 工具データ作成",
       "base_title": "SDF-CAM 工具データ作成",
       "group": "🟥",
-      "updated_at": "2026-12-18T14:17:14.173382Z"
+      "updated_at": "2026-12-18T15:11:10.809376Z"
     },
     "session_01CYJnVrWzhrNUtiFD59gx5v": {
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
       "group": "🟦",
-      "updated_at": "2026-12-18T14:56:44.825770Z"
+      "updated_at": "2026-12-18T15:57:13.764592Z"
     },
     "session_01CYJnVujrwXd85uNeyB8nmy": {
       "title": "🟦 SDF-CAM 企画",
