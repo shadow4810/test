@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-18 16:00 UTC
+最終確認: 2026-12-18 17:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -51,13 +51,13 @@
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAM 完了報告 ／ 作業なし。相談役からの「開始」連絡待ち ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 御用聞き ／ 今すぐの作業なし。連絡の書き方ルールを確認済み ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
+- [ ] SDF-CAM 御用聞き ／ 原点Zの「Stock Top」は素材上面に決定。v0.1.0 での修正を開発に依頼済み ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
 - [ ] SDF-CAM 企画 ／ CLAUDE.md に連絡の題名ルールを追加。相談役からの「開始」連絡待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
-- [ ] SDF-CAM 検証 ／ ED3R_JA1000（3bb33cc）の自動実行中。依頼28項目はまだ届いていない ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 検証 ／ レビュー結果が戻り、素材底面のチェックが仕様と合わない点をコードで確認中 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM Utility ／ STEP 37本を b3611b4 で登録、ZIP依頼は完了。次の依頼待ち ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
 - [ ] SDF-CAM ダッシュボード ／ ダッシュボードを1画面に収めた。コミットとスクショ送付中 ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
-- [ ] SDF-CAM 開発 ／ 全テスト752件と E007 の計算が走行中、結果待ち ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
-- [ ] テストネット ／ lecca の開通に失敗（手数料1.16 FLOP）。対策を反映してループ再開 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 開発 ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] テストネット ／ lecca 10ターン実行中。終わり次第結果を報告 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
