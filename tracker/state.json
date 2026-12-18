@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T22:00:00Z",
+  "last_checked": "2026-12-18T23:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -192,7 +192,7 @@
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦",
-      "updated_at": "2026-12-18T21:57:31.990542Z"
+      "updated_at": "2026-12-18T22:57:50.090181Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "🟦 SDF-CAM 御用聞き",
@@ -231,10 +231,10 @@
       "updated_at": "2026-12-16T21:28:44.654290Z"
     },
     "session_01CYJnVt1RWxcQMFz8h3nQjd": {
-      "title": "🟦 テストネット",
-      "base_title": "テストネット",
+      "title": "🟦 FLOPテストネット",
+      "base_title": "FLOPテストネット",
       "group": "🟦",
-      "updated_at": "2026-12-18T21:58:37.813915Z"
+      "updated_at": "2026-12-18T22:50:56.070606Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
       "title": "🟦 SDF-CAM ダッシュボード",
@@ -252,19 +252,13 @@
       "title": "🟦 SDF-CAM 相談役",
       "base_title": "SDF-CAM 相談役",
       "group": "🟦",
-      "updated_at": "2026-12-18T21:57:36.653260Z"
+      "updated_at": "2026-12-18T22:55:28.530550Z"
     },
     "session_01CYJnVumHX85wX1B9uRpjBY": {
       "title": "🟦 SDF-CAM 調査",
       "base_title": "SDF-CAM 調査",
       "group": "🟦",
-      "updated_at": "2026-12-18T21:46:20.817206Z"
-    },
-    "session_01CYJnVuE4JGbeAMbRTQLfmf": {
-      "title": "🟧 electrode_export",
-      "base_title": "electrode_export",
-      "group": "🟧",
-      "updated_at": "2026-12-18T08:15:07.931386Z"
+      "updated_at": "2026-12-18T22:42:06.848879Z"
     },
     "session_01CYJnVs7pDAMGWwMgpWAFFM": {
       "title": "🟦 SDF-CAM Utility",
@@ -276,19 +270,25 @@
       "title": "🟦 SDF-CAM 工具データ作成",
       "base_title": "SDF-CAM 工具データ作成",
       "group": "🟦",
-      "updated_at": "2026-12-18T20:52:03.156924Z"
+      "updated_at": "2026-12-18T22:38:40.451901Z"
     },
     "session_01CYJnVrWzhrNUtiFD59gx5v": {
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
       "group": "🟦",
-      "updated_at": "2026-12-18T21:53:25.577837Z"
+      "updated_at": "2026-12-18T22:29:28.680448Z"
     },
     "session_01CYJnVujrwXd85uNeyB8nmy": {
       "title": "🟦 SDF-CAM 企画",
       "base_title": "SDF-CAM 企画",
       "group": "🟦",
-      "updated_at": "2026-12-18T20:52:06.343598Z"
+      "updated_at": "2026-12-18T22:47:49.838720Z"
+    },
+    "session_01CYJnVsaGBkn7M4rkeW46f8": {
+      "title": "🟥 FLOP勉強",
+      "base_title": "FLOP勉強",
+      "group": "🟥",
+      "updated_at": "2026-12-18T22:59:35.581537Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
