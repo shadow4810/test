@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T07:00:00Z",
+  "last_checked": "2026-12-18T08:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -267,10 +267,10 @@
       "updated_at": "2026-12-17T10:09:24.895603Z"
     },
     "session_01CYJnVuE4JGbeAMbRTQLfmf": {
-      "title": "🟥 electrode_export",
+      "title": "🟧 electrode_export",
       "base_title": "electrode_export",
-      "group": "🟥",
-      "updated_at": "2026-12-18T05:04:58.892073Z"
+      "group": "🟧",
+      "updated_at": "2026-12-18T07:57:34.741135Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"

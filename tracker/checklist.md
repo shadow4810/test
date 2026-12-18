@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-18 07:00 UTC
+最終確認: 2026-12-18 08:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -25,7 +25,6 @@
 - [ ] 他社CAM情報収集提案 ／ 調査題目3件の順番案が出た。その順でよければ /model で Sonnet 5.5 に切り替えて「1番から」と伝える（別の題目や順番も可） ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 - [ ] SDF-CAM ／ ブランチ feat/exact-toolpaths-rest-machining を GitHub にプッシュしてよいか答える ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] 実装完了報告エリア（旧名 SDF-CAM予備） ／ 版 5299815 で716テスト全合格、ED3R・JA1000 の G-code 検査も完了（削り込みは許容差内）。JA1000 の17本目（φ4仕上げ）の前にさらう工程を足すか決める ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] electrode_export ／ 電極004 のレイヤ200にある2個のソリッドが別の形か同じ形の重複か、2個目も書き出したいかを答える。あわせて electrode_export.py を再実行し、情報ウィンドウの内容（各ボディの面数・外形、STEP に入った面数）を送る ／ https://claude.ai/code/session_01CYJnVuE4JGbeAMbRTQLfmf
 
 ## 🟧 手作業
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
@@ -49,6 +48,7 @@
 - [ ] LT65レーザ予熱システム構築 ／ 試し計画書 v0.1（spec_laser_preheat_trial.md）を再送してもらった（詳細版 v0.7a も頼めば送ってもらえる）。中身を確認して試しを実施し、試し2〜4の NC は CAM で作る ／ https://claude.ai/code/session_01CYJnVuGmmyjjyJDcxpbPFU
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 - [ ] セッション編成 ／ 依頼28項目の取り込みと通し計算は完了。新しい端末で ~/work/SDF-CAM に移り、「SDF-CAM 検証」セッションを起動する（コマンドはセッション内） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
+- [ ] electrode_export ／ レイヤ200の空ボディ問題を修正し Drive の 02_本体 を更新済み。部分読み込みのまま最新版を NX で再実行し、出力された STEP・Parasolid・STL を prt と比べて位置と形を確かめる ／ https://claude.ai/code/session_01CYJnVuE4JGbeAMbRTQLfmf
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
