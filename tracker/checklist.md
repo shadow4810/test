@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-19 08:00 UTC
+最終確認: 2026-12-19 09:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -51,8 +51,8 @@
 - [ ] SDF-CAM 工具データ作成 ／ 工具条件の材質・用途別の拡張を採用。相談役の開始連絡まで XML とスクリプトは変更しない ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
 - [ ] SDF-CAM 調査 ／ 初回運転と測定の3案を v1.2.0 候補に採用。M01 の効きは V56i で実機確認予定 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 - [ ] SDF-CAM Utility ／ 公開モデルの画像で不足形状を判断、自作部品と追加画像は不要と決定。画像づくりの依頼は完了。次の依頼待ち ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
-- [ ] SDF-CAM 相談役 ／ ユーザとの窓口。重い部品の検証待ち（明日2〜4時頃、時間帯不明）。取り残し荒取りを作り直し中 ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] SDF-CAM 企画 ／ 作業順を確定（開発の試用テスト→検証のバグ修正→見積もり作業）。係数は P1034・E021・合成溝で合わせ、E007・E006 で確認 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 相談役 ／ ユーザとの窓口。試用画面をバッチ処理版に切り替え済み（http://127.0.0.1:8090/app、バッチ部分は未検証）。試して気づいた点があれば相談役へ ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
+- [ ] SDF-CAM 企画 ／ φ4 の取り残し見積もりは 0.55 倍。開発の全工程の結果待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 検証 ／ v0.1.0 のリリース確認を eba517d で実行中。v0.2.0 ブランチは未着手 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM 御用聞き ／ 失敗した計算の前の結果の表示文を作成中。サーバ側は適用済み・未検証 ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
 - [ ] FLOPテストネット ／ 3本目決済済み、4本目（主力）走行中。閾値外のときだけ通知 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
