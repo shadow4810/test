@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-19 09:00 UTC
+最終確認: 2026-12-19 10:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -52,11 +52,11 @@
 - [ ] SDF-CAM 調査 ／ 初回運転と測定の3案を v1.2.0 候補に採用。M01 の効きは V56i で実機確認予定 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 - [ ] SDF-CAM Utility ／ 公開モデルの画像で不足形状を判断、自作部品と追加画像は不要と決定。画像づくりの依頼は完了。次の依頼待ち ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
 - [ ] SDF-CAM 相談役 ／ ユーザとの窓口。試用画面をバッチ処理版に切り替え済み（http://127.0.0.1:8090/app、バッチ部分は未検証）。試して気づいた点があれば相談役へ ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] SDF-CAM 企画 ／ φ4 の取り残し見積もりは 0.55 倍。開発の全工程の結果待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 企画 ／ E007 では取り残し荒取りの効果なし。開発の細かい格子での試験待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 検証 ／ v0.1.0 のリリース確認を eba517d で実行中。v0.2.0 ブランチは未着手 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM 御用聞き ／ 失敗した計算の前の結果の表示文を作成中。サーバ側は適用済み・未検証 ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
-- [ ] FLOPテストネット ／ 3本目決済済み、4本目（主力）走行中。閾値外のときだけ通知 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 開発 ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] FLOPテストネット ／ 支払いループ復旧。lecca を撃ち直し、決済結果待ち ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 開発 ／ E007 の細かい格子での実測の完了待ち ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
