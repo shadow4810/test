@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-19 02:00 UTC
+最終確認: 2026-12-19 03:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -48,14 +48,14 @@
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAM 完了報告 ／ 開発からの「合格」連絡待ち ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 - [ ] SDF-CAM ダッシュボード ／ 集計時刻・公開遅延警告・最終メッセージ時刻の表示を追加（4e8b952、テスト20件通過）。相談役に報告済み ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
-- [ ] SDF-CAM Utility ／ 運用変更2点を反映（確認は相談役経由、ファイルは _raw/in から読取専用）。次の依頼待ち ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
+- [ ] SDF-CAM Utility ／ US 11,176,291 の迂回設計ガイドを読み、3方式と9項目のチェックリストを相談役に報告 ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
 - [ ] SDF-CAM 検証 ／ E007 のビルドごとの確認を実行中。合否は 12:30 ごろ報告予定（時間帯不明） ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM 工具データ作成 ／ 工具条件の材質・用途別の拡張を採用。相談役の開始連絡まで XML とスクリプトは変更しない ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
-- [ ] FLOPテストネット ／ 補充ループ再開、主力の空き待ち（期限 12/19 13:52 JST ＝ 04:52 UTC） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 企画 ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
-- [ ] SDF-CAM 相談役 ／ ユーザとの窓口。実行中 ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] SDF-CAM 調査 ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
-- [ ] SDF-CAM 御用聞き ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
+- [ ] FLOPテストネット ／ 歯止め導入済み。13:52 JST（04:52 UTC）の補充受領後に上限を確認して報告 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 企画 ／ 決まり2件を todo に記録。全テスト実行中、通ったら検証へ ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 相談役 ／ ユーザとの窓口。v0.1.0 の検証計算中、12:30 ごろ合否が出たらプッシュ（時間帯不明） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
+- [ ] SDF-CAM 調査 ／ 初回運転と測定の3案を v1.2.0 候補に採用。M01 の効きは V56i で実機確認予定 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
+- [ ] SDF-CAM 御用聞き ／ 公開 STEP 17点を写し済み。STL は計算枠待ち ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
 - [ ] SDF-CAM 開発 ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 
 ## ✅ 完了
