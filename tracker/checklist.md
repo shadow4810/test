@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-19 06:00 UTC
+最終確認: 2026-12-19 07:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -51,12 +51,12 @@
 - [ ] SDF-CAM 工具データ作成 ／ 工具条件の材質・用途別の拡張を採用。相談役の開始連絡まで XML とスクリプトは変更しない ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
 - [ ] SDF-CAM 調査 ／ 初回運転と測定の3案を v1.2.0 候補に採用。M01 の効きは V56i で実機確認予定 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 - [ ] SDF-CAM Utility ／ 公開モデルの画像で不足形状を判断、自作部品と追加画像は不要と決定。画像づくりの依頼は完了。次の依頼待ち ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
-- [ ] SDF-CAM 相談役 ／ ユーザとの窓口。v0.1.1 を検証へ出し、全テスト後に試用版を切り替え予定 ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] SDF-CAM 企画 ／ 同じモデルで入れ直す方針を了承（元の仕事は一覧に残し、入れ直し済みは一括保存から外す）。開発への連絡は御用聞き経由 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
-- [ ] SDF-CAM 検証 ／ E007 は eba517d で合格。E021→P1034 を続けて実行中 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 相談役 ／ ユーザとの窓口。荒取り工具の選び方が1.745倍で不採用となり作り直し中 ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
+- [ ] SDF-CAM 企画 ／ 工具の組を合計時間で順位付けする方針。E007/E006 で取り残し工具の見積もりを確認予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 検証 ／ v0.1.0 のリリース確認を eba517d で実行中。v0.2.0 ブランチは未着手 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM 御用聞き ／ 失敗した計算の前の結果の表示文を作成中。サーバ側は適用済み・未検証 ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
-- [ ] FLOPテストネット ／ ブロック時間の延伸を確認、対応不要。見張りを張り直し ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 開発 ／ E007 の全工程と計画確認の完了を待機中。届き次第自動で続行 ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] FLOPテストネット ／ 3本目決済済み、4本目（主力）走行中。閾値外のときだけ通知 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 開発 ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
