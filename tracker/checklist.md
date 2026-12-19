@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-19 10:00 UTC
+最終確認: 2026-12-19 11:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -21,6 +21,7 @@
 - [ ] 回転曲げ疲労試験片 ／ 11/8 の 07:26 にも返答があったが、要約がない。前回は回転曲げ（I-6）での開始を推奨し、GLレビュー後に計画v3へ進む段階だった。開いて内容を確認し、次の指示を出す ／ https://claude.ai/code/session_01CYJnVudJnh8hmT4RChEtGa
 - [ ] M10実践形式まとめ（旧 EDU00001 厚膜コーティングテスト） ／ M10 試行（11/4 CAM 約2h、講師立会い）は記録済み。追加の評価項目の提案に対し4点答える：①造形品は実使用品か、断面を採ってよいか ②DED_QMS 報告書の対象か ③ビッカース硬さ計はあるか ④仮のチェックリスト・予測表を今日作ってよいか ／ https://claude.ai/code/session_01CYJnVsNx3SMVoQsxYcdM6m
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
+- [ ] SDF-CAM 相談役 ／ ダッシュボード型の動く見本（http://127.0.0.1:8091/）を見て、見た目・文字量・注意表示の要否を答える ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 
 ## 🟧 手作業
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
@@ -50,13 +51,12 @@
 - [ ] SDF-CAM ダッシュボード ／ 集計時刻・公開遅延警告・最終メッセージ時刻の表示を追加（4e8b952、テスト20件通過）。相談役に報告済み ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
 - [ ] SDF-CAM 工具データ作成 ／ 工具条件の材質・用途別の拡張を採用。相談役の開始連絡まで XML とスクリプトは変更しない ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
 - [ ] SDF-CAM 調査 ／ 初回運転と測定の3案を v1.2.0 候補に採用。M01 の効きは V56i で実機確認予定 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
-- [ ] SDF-CAM Utility ／ 公開モデルの画像で不足形状を判断、自作部品と追加画像は不要と決定。画像づくりの依頼は完了。次の依頼待ち ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
-- [ ] SDF-CAM 相談役 ／ ユーザとの窓口。試用画面をバッチ処理版に切り替え済み（http://127.0.0.1:8090/app、バッチ部分は未検証）。試して気づいた点があれば相談役へ ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] SDF-CAM 企画 ／ E007 では取り残し荒取りの効果なし。開発の細かい格子での試験待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 検証 ／ v0.1.0 のリリース確認を eba517d で実行中。v0.2.0 ブランチは未着手 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] SDF-CAM 御用聞き ／ 失敗した計算の前の結果の表示文を作成中。サーバ側は適用済み・未検証 ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
-- [ ] FLOPテストネット ／ 支払いループ復旧。lecca を撃ち直し、決済結果待ち ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 開発 ／ E007 の細かい格子での実測の完了待ち ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM 企画 ／ 早送り高さの差（最大0.3mm）は安全上問題なしと判断、文書のみ修正。v0.1.1 に残し、他の指摘は v0.1.2 へ ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 御用聞き ／ 安全に関わる表示5点と迷わないための表示2点を相談役へ送付 ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
+- [ ] SDF-CAM Utility ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
+- [ ] FLOPテストネット ／ 公式の誤検知を確認し見張り再設定。次の1本を実行中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 開発 ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF

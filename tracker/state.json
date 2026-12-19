@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-19T10:00:00Z",
+  "last_checked": "2026-12-19T11:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -192,13 +192,13 @@
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦",
-      "updated_at": "2026-12-19T09:55:22.767725Z"
+      "updated_at": "2026-12-19T10:49:03.142922Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "🟦 SDF-CAM 御用聞き",
       "base_title": "SDF-CAM 御用聞き",
       "group": "🟦",
-      "updated_at": "2026-12-19T05:41:06.686124Z"
+      "updated_at": "2026-12-19T10:47:31.978496Z"
     },
     "session_01CYJnVrqMFWNzRXXdZXyYMz": {
       "title": "🟧 開発ツール作成",
@@ -234,7 +234,7 @@
       "title": "🟦 FLOPテストネット",
       "base_title": "FLOPテストネット",
       "group": "🟦",
-      "updated_at": "2026-12-19T09:38:12.386807Z"
+      "updated_at": "2026-12-19T10:51:37.083828Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
       "title": "🟦 SDF-CAM ダッシュボード",
@@ -249,10 +249,10 @@
       "updated_at": "2026-12-18T20:52:01.647163Z"
     },
     "session_01CYJnVrhTW4ALmZm1ccocFj": {
-      "title": "🟦 SDF-CAM 相談役",
+      "title": "🟥 SDF-CAM 相談役",
       "base_title": "SDF-CAM 相談役",
-      "group": "🟦",
-      "updated_at": "2026-12-19T08:00:19.387976Z"
+      "group": "🟥",
+      "updated_at": "2026-12-19T10:51:33.534208Z"
     },
     "session_01CYJnVumHX85wX1B9uRpjBY": {
       "title": "🟦 SDF-CAM 調査",
@@ -264,7 +264,7 @@
       "title": "🟦 SDF-CAM Utility",
       "base_title": "SDF-CAM Utility",
       "group": "🟦",
-      "updated_at": "2026-12-19T03:24:19.307164Z"
+      "updated_at": "2026-12-19T10:36:52.620727Z"
     },
     "session_01CYJnVtsptPN7iqrBhttunf": {
       "title": "🟦 SDF-CAM 工具データ作成",
@@ -282,7 +282,7 @@
       "title": "🟦 SDF-CAM 企画",
       "base_title": "SDF-CAM 企画",
       "group": "🟦",
-      "updated_at": "2026-12-19T09:52:49.257208Z"
+      "updated_at": "2026-12-19T10:40:05.273566Z"
     },
     "session_01CYJnVsaGBkn7M4rkeW46f8": {
       "title": "✅ FLOP勉強",
