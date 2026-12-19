@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-19 12:00 UTC
+最終確認: 2026-12-19 13:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -47,15 +47,15 @@
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAM 完了報告 ／ 開発からの「合格」連絡待ち ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM ダッシュボード ／ 集計時刻・公開遅延警告・最終メッセージ時刻の表示を追加（4e8b952、テスト20件通過）。相談役に報告済み ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
+- [ ] SDF-CAM ダッシュボード ／ テスト収集を 1009 件・エラー 0 に修正済み、次の :25 に公開 ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
 - [ ] SDF-CAM 工具データ作成 ／ 工具条件の材質・用途別の拡張を採用。相談役の開始連絡まで XML とスクリプトは変更しない ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
 - [ ] SDF-CAM 調査 ／ 初回運転と測定の3案を v1.2.0 候補に採用。M01 の効きは V56i で実機確認予定 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
-- [ ] SDF-CAM 御用聞き ／ 安全に関わる表示5点と迷わないための表示2点を相談役へ送付 ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
+- [ ] SDF-CAM 御用聞き ／ 行の操作アイコンを選択時のみ表示に変更済み、相談役経由の次の依頼待ち ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
 - [ ] SDF-CAM 相談役 ／ ユーザとの窓口。見本どおりの画面作り直しを開発に依頼、進行中 ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] SDF-CAM 企画 ／ v0.1.1 は検証中。v0.1.2 で計算前の機械適合チェックを追加予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
-- [ ] SDF-CAM 検証 ／ v0.1.1 のレビューを送付。JA1000 の v0.1.0 確認は実行中 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] SDF-CAM Utility ／ bumper_slide_L・R は5軸加工の段階で扱う（README に記録）。23組の git 取り込みは相談役と相談 ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
-- [ ] FLOPテストネット ／ 成功率の表を修正中。補充の見込みは直後に回答予定 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 企画 ／ 型一式の役割を開発・検証・相談役へ送付済み、次は計算時間の見積り ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 検証 ／ v0.1.0 リリースチェック中、次は E005 の再実行 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM Utility ／ 部品分け a・b・c を確定し README に記録済み、相談役からの次の依頼待ち ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
+- [ ] FLOPテストネット ／ 主力は 22:27 JST まで保留、22:20 JST に内訳を再確認予定 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM 開発 ／ 実行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 
 ## ✅ 完了
