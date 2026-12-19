@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T23:00:00Z",
+  "last_checked": "2026-12-19T00:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -192,13 +192,13 @@
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦",
-      "updated_at": "2026-12-18T22:57:50.090181Z"
+      "updated_at": "2026-12-18T23:31:47.218315Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "🟦 SDF-CAM 御用聞き",
       "base_title": "SDF-CAM 御用聞き",
       "group": "🟦",
-      "updated_at": "2026-12-18T20:55:11.468930Z"
+      "updated_at": "2026-12-18T23:34:04.240664Z"
     },
     "session_01CYJnVrqMFWNzRXXdZXyYMz": {
       "title": "🟧 開発ツール作成",
@@ -234,7 +234,7 @@
       "title": "🟦 FLOPテストネット",
       "base_title": "FLOPテストネット",
       "group": "🟦",
-      "updated_at": "2026-12-18T22:50:56.070606Z"
+      "updated_at": "2026-12-18T23:41:40.778764Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
       "title": "🟦 SDF-CAM ダッシュボード",
@@ -249,10 +249,10 @@
       "updated_at": "2026-12-18T20:52:01.647163Z"
     },
     "session_01CYJnVrhTW4ALmZm1ccocFj": {
-      "title": "🟦 SDF-CAM 相談役",
+      "title": "🟥 SDF-CAM 相談役",
       "base_title": "SDF-CAM 相談役",
-      "group": "🟦",
-      "updated_at": "2026-12-18T22:55:28.530550Z"
+      "group": "🟥",
+      "updated_at": "2026-12-18T23:53:03.036407Z"
     },
     "session_01CYJnVumHX85wX1B9uRpjBY": {
       "title": "🟦 SDF-CAM 調査",
@@ -276,7 +276,7 @@
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
       "group": "🟦",
-      "updated_at": "2026-12-18T22:29:28.680448Z"
+      "updated_at": "2026-12-18T23:24:54.067078Z"
     },
     "session_01CYJnVujrwXd85uNeyB8nmy": {
       "title": "🟦 SDF-CAM 企画",
@@ -288,7 +288,7 @@
       "title": "🟥 FLOP勉強",
       "base_title": "FLOP勉強",
       "group": "🟥",
-      "updated_at": "2026-12-18T22:59:35.581537Z"
+      "updated_at": "2026-12-18T23:10:16.085123Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
