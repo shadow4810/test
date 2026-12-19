@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-19 20:00 UTC
+最終確認: 2026-12-19 21:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -52,11 +52,11 @@
 - [ ] SDF-CAM 完了報告 ／ 第5節を開発の記述で差し替え済み、残り3部品は企画待ち ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 - [ ] SDF-CAM 工具データ作成 ／ 工具条件の材質・用途別の拡張を採用。相談役の開始連絡まで XML とスクリプトは変更しない ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
 - [ ] SDF-CAM 御用聞き ／ install-check の仕様を整理済み、許容差は Windows の結果を見て決め直す ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
-- [ ] SDF-CAM 企画 ／ 検証の E007 実行待ち、そのあと比較 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 企画 ／ 粗取りの修正 4e2bfc9 済み、E007 の比較が約2時間かけて実行中 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 検証 ／ リプレイ3本を実行中、06:00 ごろ（時間帯不明）に判定 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM Utility ／ Windows 版 wheel 23点を取得し御用聞きへ送付済み、抜けと版違い3点は御用聞きが判断 ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
-- [ ] FLOPテストネット ／ 主力は 5:36（時間帯不明）まで休止、休み明けの1本目を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 開発 ／ 机上レビュー2件を取り込み済み、相談役の「2本に戻す」連絡待ち ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] FLOPテストネット ／ 休み明けの1本目は決済済み、残り12本を見張りながら継続 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 開発 ／ 通しテスト2件通過（d913113）、全テストと E007 比較の完了待ち ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] SDF-CAM ダッシュボード ／ ページ版を停止し、表示の修正をコミット 07af252 に入れた。相談役経由の次の依頼待ち ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
 
 ## ✅ 完了
