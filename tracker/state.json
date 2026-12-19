@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-19T21:00:00Z",
+  "last_checked": "2026-12-19T23:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -192,7 +192,7 @@
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦",
-      "updated_at": "2026-12-19T20:58:43.516208Z"
+      "updated_at": "2026-12-19T22:30:47.215730Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "🟦 SDF-CAM 御用聞き",
@@ -234,7 +234,7 @@
       "title": "🟦 FLOPテストネット",
       "base_title": "FLOPテストネット",
       "group": "🟦",
-      "updated_at": "2026-12-19T20:57:00.074422Z"
+      "updated_at": "2026-12-19T22:53:01.822404Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
       "title": "🟦 SDF-CAM ダッシュボード",
@@ -246,19 +246,19 @@
       "title": "🟦 SDF-CAM 完了報告",
       "base_title": "SDF-CAM 完了報告",
       "group": "🟦",
-      "updated_at": "2026-12-19T19:24:16.676334Z"
+      "updated_at": "2026-12-19T22:22:53.374108Z"
     },
     "session_01CYJnVrhTW4ALmZm1ccocFj": {
-      "title": "🟥 SDF-CAM 相談役",
+      "title": "🟦 SDF-CAM 相談役",
       "base_title": "SDF-CAM 相談役",
-      "group": "🟥",
-      "updated_at": "2026-12-19T20:57:43.973602Z"
+      "group": "🟦",
+      "updated_at": "2026-12-19T22:22:42.262616Z"
     },
     "session_01CYJnVumHX85wX1B9uRpjBY": {
-      "title": "🟧 SDF-CAM 調査",
+      "title": "🟦 SDF-CAM 調査",
       "base_title": "SDF-CAM 調査",
-      "group": "🟧",
-      "updated_at": "2026-12-19T15:37:48.238981Z"
+      "group": "🟦",
+      "updated_at": "2026-12-19T22:22:32.713014Z"
     },
     "session_01CYJnVs7pDAMGWwMgpWAFFM": {
       "title": "🟦 SDF-CAM Utility",
@@ -276,13 +276,13 @@
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
       "group": "🟦",
-      "updated_at": "2026-12-19T19:47:48.124043Z"
+      "updated_at": "2026-12-19T22:18:59.972641Z"
     },
     "session_01CYJnVujrwXd85uNeyB8nmy": {
       "title": "🟦 SDF-CAM 企画",
       "base_title": "SDF-CAM 企画",
       "group": "🟦",
-      "updated_at": "2026-12-19T20:28:22.975371Z"
+      "updated_at": "2026-12-19T22:28:38.064654Z"
     },
     "session_01CYJnVsaGBkn7M4rkeW46f8": {
       "title": "✅ FLOP勉強",
