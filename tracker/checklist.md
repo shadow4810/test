@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-20 12:00 UTC
+最終確認: 2026-12-20 13:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -48,7 +48,7 @@
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAM 完了報告 ／ v0.1.2の合否と材料を待機中 ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 - [ ] SDF-CAM 検証 ／ v0.1.2検証中、P1034 V56i実行中、次にE021・E007・全体試験 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] FLOPテストネット ／ 2本目は支払い前に見送り残高は不変。自動で再試行中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ 決済2本で効率0.0413枚/FLOP。打ち切り閾値を過去記録で検証中（外部待ち） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM 開発 ／ 画面班が依頼31→30→32を実装中、20:00頃確認予定（時間帯不明） ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] FLOP進捗ダッシュボード ／ ダッシュボードは自動で稼働中、Sonnet で継続対応 ／ https://claude.ai/code/session_01CYJnVuLhR1YNWHvGzuZAWB
 - [ ] SDF-CAM 窓口 ／ v0.1.2の全テスト実行中（38%）。完了見込み22時半〜23時頃（時間帯不明）の合否待ち ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
