@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-20 16:00 UTC
+最終確認: 2026-12-20 17:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -21,6 +21,8 @@
 - [ ] 回転曲げ疲労試験片 ／ 11/8 の 07:26 にも返答があったが、要約がない。前回は回転曲げ（I-6）での開始を推奨し、GLレビュー後に計画v3へ進む段階だった。開いて内容を確認し、次の指示を出す ／ https://claude.ai/code/session_01CYJnVudJnh8hmT4RChEtGa
 - [ ] M10実践形式まとめ（旧 EDU00001 厚膜コーティングテスト） ／ M10 試行（11/4 CAM 約2h、講師立会い）は記録済み。追加の評価項目の提案に対し4点答える：①造形品は実使用品か、断面を採ってよいか ②DED_QMS 報告書の対象か ③ビッカース硬さ計はあるか ④仮のチェックリスト・予測表を今日作ってよいか ／ https://claude.ai/code/session_01CYJnVsNx3SMVoQsxYcdM6m
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
+- [ ] SDF-CAM 窓口 ／ 窓口で許可待ちの確認に応答する ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
+- [ ] SDF-CAM データ整備 ／ 8モデルが自作か答え、バックアップ範囲を(a)全部(b)_test5モデル(c)なしから選ぶ ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
 
 ## 🟧 手作業
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
@@ -46,14 +48,12 @@
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
-- [ ] SDF-CAM 完了報告 ／ v0.1.2の合否と材料を待機中 ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 検証 ／ 全体テスト後に画面確認（02:30頃 時間帯不明） ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] FLOPテストネット ／ 8本決済済み・効率0.0553枚/FLOP、自動再試行中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 開発 ／ 作業中（窓口経由で進行） ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM 完了報告 ／ v0.1.2の合否と材料の到着待ち ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
+- [ ] SDF-CAM 検証 ／ v0.1.2のE005を検証中 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] FLOPテストネット ／ 1ターン目時間切れは対策済み、次の本番を待機 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 開発 ／ 依頼33をサブエージェントで作成中 ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] FLOP進捗ダッシュボード ／ ダッシュボードは自動で稼働中、Sonnet で継続対応 ／ https://claude.ai/code/session_01CYJnVuLhR1YNWHvGzuZAWB
-- [ ] SDF-CAM 窓口 ／ データ整備の向き確認・整理待ち、その後開発コミット ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
-- [ ] SDF-CAM データ整備 ／ STEP→STL変換中（窓口経由で進行） ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
-- [ ] SDF-CAM 判断 ／ 検証のv0.1.2判定待ち→窓口へ報告 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 判断 ／ 検証のv0.1.2合否待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 相談役 ／ 再開を全員に連絡済み。窓口の見回り待ち ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] SDF-CAM 調査 ／ 切削調整機能は範囲外として記録。次の依頼待ち ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 
