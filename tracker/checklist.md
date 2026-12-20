@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-20 10:00 UTC
+最終確認: 2026-12-20 11:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -41,13 +41,14 @@
 - [ ] M14 学習目標と確認テスト ／ 1時間版の講義台本が届いた（確認テストとの整合とtodo更新はセッション側で作業中）。台本を確認し、GL提出文の【】を埋めて送る ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
 - [ ] M15教材作成 ／ 教材 PDF（v1.0.0）・講義台本・GL 提出文の下書きが届いた。提出文の宛名・署名・SharePoint リンク・期限を埋めて GL に送る ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
+- [ ] 富士高周波工業LC講座まとめ ／ セミナー全8回のまとめドキュメントを確認し修正があれば依頼 ／ https://claude.ai/code/session_01CYJnVtrJrrUKRzL5vF3fWS
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAM 完了報告 ／ v0.1.2の合否と材料を待機中 ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 - [ ] SDF-CAM 検証 ／ v0.1.2検証中、P1034 V56i実行中、次にE021・E007・全体試験 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] FLOPテストネット ／ 目標0.06枚/FLOP設定済み。補充後の撃ち時期待ち ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ #482の運営返信は影響なし。見張り継続中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM 開発 ／ 画面班が依頼31→30→32を実装中、20:00頃確認予定（時間帯不明） ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] FLOP進捗ダッシュボード ／ ダッシュボードは自動で稼働中、Sonnet で継続対応 ／ https://claude.ai/code/session_01CYJnVuLhR1YNWHvGzuZAWB
 - [ ] SDF-CAM 窓口 ／ v0.1.2検証後にpython-multipart/starletteを修正版へ上げる予定 ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc

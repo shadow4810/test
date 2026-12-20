@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-20T10:00:00Z",
+  "last_checked": "2026-12-20T11:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -234,7 +234,7 @@
       "title": "🟦 FLOPテストネット",
       "base_title": "FLOPテストネット",
       "group": "🟦",
-      "updated_at": "2026-12-20T09:46:53Z"
+      "updated_at": "2026-12-20T10:41:34.260753Z"
     },
     "session_01CYJnVt8C3p8GL5Sxjppeuu": {
       "title": "🟦 SDF-CAM 完了報告",
@@ -289,6 +289,12 @@
       "base_title": "SDF-CAM データ整備",
       "group": "🟦",
       "updated_at": "2026-12-20T08:17:34.700643Z"
+    },
+    "session_01CYJnVtrJrrUKRzL5vF3fWS": {
+      "title": "🟧 富士高周波工業LC講座まとめ",
+      "base_title": "富士高周波工業LC講座まとめ",
+      "group": "🟧",
+      "updated_at": "2026-12-20T10:43:59.189260Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
