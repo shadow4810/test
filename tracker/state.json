@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-20T08:00:00Z",
+  "last_checked": "2026-12-20T09:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -192,13 +192,13 @@
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦",
-      "updated_at": "2026-12-20T07:38:52.854798Z"
+      "updated_at": "2026-12-20T08:46:49.877306Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
-      "title": "🟦 SDF-CAM 御用聞き",
-      "base_title": "SDF-CAM 御用聞き",
-      "group": "🟦",
-      "updated_at": "2026-12-20T07:50:41.245019Z"
+      "title": "✅ SDF-CAM 御用聞き（終了）",
+      "base_title": "SDF-CAM 御用聞き（終了）",
+      "group": "✅",
+      "updated_at": "2026-12-20T08:07:36.750170Z"
     },
     "session_01CYJnVrqMFWNzRXXdZXyYMz": {
       "title": "🟧 開発ツール作成",
@@ -234,67 +234,61 @@
       "title": "🟦 FLOPテストネット",
       "base_title": "FLOPテストネット",
       "group": "🟦",
-      "updated_at": "2026-12-20T06:58:28.542175Z"
-    },
-    "session_01CYJnVunyiRU3KwHC2kdhua": {
-      "title": "🟦 SDF-CAM ダッシュボード",
-      "base_title": "SDF-CAM ダッシュボード",
-      "group": "🟦",
-      "updated_at": "2026-12-20T07:50:12.731736Z"
+      "updated_at": "2026-12-20T08:57:08.219237Z"
     },
     "session_01CYJnVt8C3p8GL5Sxjppeuu": {
       "title": "🟦 SDF-CAM 完了報告",
       "base_title": "SDF-CAM 完了報告",
       "group": "🟦",
-      "updated_at": "2026-12-20T07:46:30.408680Z"
+      "updated_at": "2026-12-20T08:06:54.242878Z"
     },
     "session_01CYJnVrhTW4ALmZm1ccocFj": {
-      "title": "🟧 SDF-CAM 相談役",
+      "title": "🟦 SDF-CAM 相談役",
       "base_title": "SDF-CAM 相談役",
-      "group": "🟧",
-      "updated_at": "2026-12-20T07:54:22.492913Z"
+      "group": "🟦",
+      "updated_at": "2026-12-20T08:12:24.440555Z"
     },
     "session_01CYJnVumHX85wX1B9uRpjBY": {
-      "title": "🟥 SDF-CAM 調査",
+      "title": "🟦 SDF-CAM 調査",
       "base_title": "SDF-CAM 調査",
-      "group": "🟥",
-      "updated_at": "2026-12-20T07:46:32.841128Z"
-    },
-    "session_01CYJnVs7pDAMGWwMgpWAFFM": {
-      "title": "🟦 SDF-CAM Utility",
-      "base_title": "SDF-CAM Utility",
       "group": "🟦",
-      "updated_at": "2026-12-20T07:46:39.392265Z"
-    },
-    "session_01CYJnVtsptPN7iqrBhttunf": {
-      "title": "🟦 SDF-CAM 工具データ作成",
-      "base_title": "SDF-CAM 工具データ作成",
-      "group": "🟦",
-      "updated_at": "2026-12-20T07:49:51.835937Z"
+      "updated_at": "2026-12-20T08:19:45.425075Z"
     },
     "session_01CYJnVrWzhrNUtiFD59gx5v": {
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
       "group": "🟦",
-      "updated_at": "2026-12-20T07:49:52.312174Z"
+      "updated_at": "2026-12-20T08:30:56.195331Z"
     },
     "session_01CYJnVujrwXd85uNeyB8nmy": {
-      "title": "🟦 SDF-CAM 企画",
-      "base_title": "SDF-CAM 企画",
+      "title": "🟦 SDF-CAM 判断",
+      "base_title": "SDF-CAM 判断",
       "group": "🟦",
-      "updated_at": "2026-12-20T07:47:45.494677Z"
+      "updated_at": "2026-12-20T08:26:38.510053Z"
     },
     "session_01CYJnVsaGBkn7M4rkeW46f8": {
       "title": "✅ FLOP勉強",
       "base_title": "FLOP勉強",
       "group": "✅",
-      "updated_at": "2026-12-19T13:29:43.905758Z"
+      "updated_at": "2026-12-20T08:55:27.915485Z"
     },
     "session_01CYJnVuLhR1YNWHvGzuZAWB": {
       "title": "🟦 FLOP進捗ダッシュボード",
       "base_title": "FLOP進捗ダッシュボード",
       "group": "🟦",
       "updated_at": "2026-12-20T02:16:03.561880Z"
+    },
+    "session_01CYJnVs5bFbjXA7kbU5Babc": {
+      "title": "🟦 SDF-CAM 窓口",
+      "base_title": "SDF-CAM 窓口",
+      "group": "🟦",
+      "updated_at": "2026-12-20T08:17:39.914836Z"
+    },
+    "session_01CYJnVrMD5qc85ghGbPCDKW": {
+      "title": "🟦 SDF-CAM データ整備",
+      "base_title": "SDF-CAM データ整備",
+      "group": "🟦",
+      "updated_at": "2026-12-20T08:17:34.700643Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
