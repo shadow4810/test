@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-20T05:00:00Z",
+  "last_checked": "2026-12-20T06:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -192,7 +192,7 @@
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦",
-      "updated_at": "2026-12-20T04:46:07.323834Z"
+      "updated_at": "2026-12-20T05:57:23.563228Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "🟦 SDF-CAM 御用聞き",
@@ -234,7 +234,7 @@
       "title": "🟦 FLOPテストネット",
       "base_title": "FLOPテストネット",
       "group": "🟦",
-      "updated_at": "2026-12-20T04:33:06.024278Z"
+      "updated_at": "2026-12-20T05:22:37.906756Z"
     },
     "session_01CYJnVunyiRU3KwHC2kdhua": {
       "title": "🟦 SDF-CAM ダッシュボード",
@@ -246,13 +246,13 @@
       "title": "🟦 SDF-CAM 完了報告",
       "base_title": "SDF-CAM 完了報告",
       "group": "🟦",
-      "updated_at": "2026-12-20T02:43:38.687064Z"
+      "updated_at": "2026-12-20T05:16:58.279281Z"
     },
     "session_01CYJnVrhTW4ALmZm1ccocFj": {
-      "title": "🟦 SDF-CAM 相談役",
+      "title": "🟥 SDF-CAM 相談役",
       "base_title": "SDF-CAM 相談役",
-      "group": "🟦",
-      "updated_at": "2026-12-20T04:45:41.075137Z"
+      "group": "🟥",
+      "updated_at": "2026-12-20T05:52:28.273696Z"
     },
     "session_01CYJnVumHX85wX1B9uRpjBY": {
       "title": "🟦 SDF-CAM 調査",
@@ -276,13 +276,13 @@
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
       "group": "🟦",
-      "updated_at": "2026-12-20T04:45:43.562598Z"
+      "updated_at": "2026-12-20T05:58:20.040051Z"
     },
     "session_01CYJnVujrwXd85uNeyB8nmy": {
       "title": "🟦 SDF-CAM 企画",
       "base_title": "SDF-CAM 企画",
       "group": "🟦",
-      "updated_at": "2026-12-20T03:32:23.667213Z"
+      "updated_at": "2026-12-20T05:55:03.158327Z"
     },
     "session_01CYJnVsaGBkn7M4rkeW46f8": {
       "title": "✅ FLOP勉強",
@@ -295,6 +295,12 @@
       "base_title": "FLOP進捗ダッシュボード",
       "group": "🟦",
       "updated_at": "2026-12-20T02:16:03.561880Z"
+    },
+    "session_01CYJnVucyCt3vy74Rpqnh3E": {
+      "title": "🟥 Claude使用量節約のセッション編成",
+      "base_title": "Claude使用量節約のセッション編成",
+      "group": "🟥",
+      "updated_at": "2026-12-20T05:59:19.711402Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
