@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-20T13:00:00Z",
+  "last_checked": "2026-12-20T14:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -258,13 +258,13 @@
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
       "group": "🟦",
-      "updated_at": "2026-12-20T08:30:56.195331Z"
+      "updated_at": "2026-12-20T13:54:55Z"
     },
     "session_01CYJnVujrwXd85uNeyB8nmy": {
       "title": "🟦 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
       "group": "🟦",
-      "updated_at": "2026-12-20T11:54:32Z"
+      "updated_at": "2026-12-20T13:57:43Z"
     },
     "session_01CYJnVsaGBkn7M4rkeW46f8": {
       "title": "✅ FLOP勉強",
@@ -282,7 +282,7 @@
       "title": "🟦 SDF-CAM 窓口",
       "base_title": "SDF-CAM 窓口",
       "group": "🟦",
-      "updated_at": "2026-12-20T11:49:51Z"
+      "updated_at": "2026-12-20T13:58:06Z"
     },
     "session_01CYJnVrMD5qc85ghGbPCDKW": {
       "title": "🟦 SDF-CAM データ整備",
@@ -294,7 +294,7 @@
       "title": "🟧 富士高周波工業LC講座まとめ",
       "base_title": "富士高周波工業LC講座まとめ",
       "group": "🟧",
-      "updated_at": "2026-12-20T10:43:59.189260Z"
+      "updated_at": "2026-12-20T13:16:11Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
