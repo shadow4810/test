@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-20 06:00 UTC
+最終確認: 2026-12-20 07:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -21,7 +21,6 @@
 - [ ] 回転曲げ疲労試験片 ／ 11/8 の 07:26 にも返答があったが、要約がない。前回は回転曲げ（I-6）での開始を推奨し、GLレビュー後に計画v3へ進む段階だった。開いて内容を確認し、次の指示を出す ／ https://claude.ai/code/session_01CYJnVudJnh8hmT4RChEtGa
 - [ ] M10実践形式まとめ（旧 EDU00001 厚膜コーティングテスト） ／ M10 試行（11/4 CAM 約2h、講師立会い）は記録済み。追加の評価項目の提案に対し4点答える：①造形品は実使用品か、断面を採ってよいか ②DED_QMS 報告書の対象か ③ビッカース硬さ計はあるか ④仮のチェックリスト・予測表を今日作ってよいか ／ https://claude.ai/code/session_01CYJnVsNx3SMVoQsxYcdM6m
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
-- [ ] Claude使用量節約のセッション編成 ／ 許可の確認が出ているので開いて答える ／ https://claude.ai/code/session_01CYJnVucyCt3vy74Rpqnh3E
 - [ ] SDF-CAM 相談役 ／ 許可の確認が出ているので開いて答える ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 
 ## 🟧 手作業
@@ -50,13 +49,13 @@
 - [ ] SDF-CAM 完了報告 ／ v0.1.1 の説明を決定版に更新済み、「見込みが大きすぎる」は v0.2.0 で修正 ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 - [ ] SDF-CAM 工具データ作成 ／ 工具条件の材質・用途別の拡張を採用。相談役の開始連絡まで XML とスクリプトは変更しない ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
 - [ ] SDF-CAM 御用聞き ／ install-check の仕様を整理済み、許容差は Windows の結果を見て決め直す ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
-- [ ] SDF-CAM 企画 ／ v0.1.2 のコミットは 16:15 ごろ（時間帯不明）、E007 と head4 の実行待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
-- [ ] SDF-CAM 検証 ／ 開発の v0.1.2 コミット（16:15 ごろ、時間帯不明）を待って確認を始める ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 企画 ／ 穴ふたの設計は完了。出す版（v0.2.0 か v1.2.0）と特許の進め方（知財確認の有無）の決定待ち（相談役経由） ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 検証 ／ 開発の v0.1.2 コミット連絡を待って確認を始める ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM Utility ／ Windows 版 wheel 23点を取得し御用聞きへ送付済み、抜けと版違い3点は御用聞きが判断 ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
-- [ ] FLOPテストネット ／ 補充待ち、faucet が混雑を返すので90秒おきに再試行中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 開発 ／ 全テストと E007 確認の完了待ち、16時15分ごろ（時間帯不明）コミット予定 ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] FLOPテストネット ／ faucet 停止で補充待ち、90秒ごとに再試行中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 開発 ／ 依頼33を記録済み、入れ先の版（v0.2.0 か v1.2.0）の決定待ち ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] SDF-CAM ダッシュボード ／ ページ版を停止し、表示の修正をコミット 07af252 に入れた。相談役経由の次の依頼待ち ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
-- [ ] SDF-CAM 調査 ／ 衝突判定の先行文献調査を終え、相談役と企画に共有済み ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
+- [ ] SDF-CAM 調査 ／ 穴の自動検出・平らな蓋・表示の方針を確定、待機中 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 - [ ] FLOP進捗ダッシュボード ／ ダッシュボードは自動で稼働中、Sonnet で継続対応 ／ https://claude.ai/code/session_01CYJnVuLhR1YNWHvGzuZAWB
 
 ## ✅ 完了
