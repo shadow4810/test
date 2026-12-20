@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-20 03:00 UTC
+最終確認: 2026-12-20 04:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -48,13 +48,13 @@
 - [ ] SDF-CAM 完了報告 ／ v0.1.0 の説明に不具合2件を追加して3か所に配置済み、E007 の数値は企画待ち ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 - [ ] SDF-CAM 工具データ作成 ／ 工具条件の材質・用途別の拡張を採用。相談役の開始連絡まで XML とスクリプトは変更しない ／ https://claude.ai/code/session_01CYJnVtsptPN7iqrBhttunf
 - [ ] SDF-CAM 御用聞き ／ install-check の仕様を整理済み、許容差は Windows の結果を見て決め直す ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh
-- [ ] SDF-CAM 企画 ／ v0.1.2 の内容は確定、時間比較は 13:00 ごろ（時間帯不明） ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
-- [ ] SDF-CAM 検証 ／ レビュー結果を送付済み、JA1000 と E007 の実行待ち ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 企画 ／ メモリの見張りで比較の実行が止まった、開発の再実行待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 検証 ／ v0.1.1 の JA1000 は全23件 OK、フルテストなどを実行中 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM Utility ／ Windows 版 wheel 23点を取得し御用聞きへ送付済み、抜けと版違い3点は御用聞きが判断 ／ https://claude.ai/code/session_01CYJnVs7pDAMGWwMgpWAFFM
 - [ ] FLOPテストネット ／ 作業中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 開発 ／ 作業中 ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM 開発 ／ 時間比較2本を実行中、14時すぎ（時間帯不明）に完了見込み ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] SDF-CAM ダッシュボード ／ ページ版を停止し、表示の修正をコミット 07af252 に入れた。相談役経由の次の依頼待ち ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
-- [ ] SDF-CAM 相談役 ／ 試用 8090 を修正版に切り替え済み、13時すぎ（時間帯不明）に結果報告 ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
+- [ ] SDF-CAM 相談役 ／ メモリ空きの意味を説明済み（空き 3GB／2.5GB で計算を止める決まり）、次の連絡待ち ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] SDF-CAM 調査 ／ 衝突判定の先行文献調査を終え、相談役と企画に共有済み ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 - [ ] FLOP進捗ダッシュボード ／ ダッシュボードは自動で稼働中、Sonnet で継続対応 ／ https://claude.ai/code/session_01CYJnVuLhR1YNWHvGzuZAWB
 
