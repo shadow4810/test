@@ -41,8 +41,6 @@
 - [ ] M14 学習目標と確認テスト ／ 1時間版の講義台本が届いた（確認テストとの整合とtodo更新はセッション側で作業中）。台本を確認し、GL提出文の【】を埋めて送る ／ https://claude.ai/code/session_01CYJnVurHQANEfMxrWC9AZ5
 - [ ] M15教材作成 ／ 教材 PDF（v1.0.0）・講義台本・GL 提出文の下書きが届いた。提出文の宛名・署名・SharePoint リンク・期限を埋めて GL に送る ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
-- [ ] FLOP進捗ダッシュボード ／ ダッシュボードは自動で稼働中、Sonnet で継続。直したい点があれば指示を出す ／ https://claude.ai/code/session_01CYJnVuLhR1YNWHvGzuZAWB
-- [ ] Perpdex残高付きウォレットポートフォリオ ／ 全変更をコミット済み（未プッシュ）、残りは見送った項目のみ。pf で画面を開いて確かめ、必要なら push ／ https://claude.ai/code/session_01CYJnVq98XHR73EeyT6aS2h
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
@@ -58,8 +56,10 @@
 - [ ] SDF-CAM ダッシュボード ／ ページ版を停止し、表示の修正をコミット 07af252 に入れた。相談役経由の次の依頼待ち ／ https://claude.ai/code/session_01CYJnVunyiRU3KwHC2kdhua
 - [ ] SDF-CAM 相談役 ／ 試用 8090 を修正版に切り替え済み、13時すぎ（時間帯不明）に結果報告 ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] SDF-CAM 調査 ／ 衝突判定の先行文献調査を終え、相談役と企画に共有済み ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
+- [ ] FLOP進捗ダッシュボード ／ ダッシュボードは自動で稼働中、Sonnet で継続対応 ／ https://claude.ai/code/session_01CYJnVuLhR1YNWHvGzuZAWB
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
 - [x] キグチの試験結果におけるCu-10Al降伏応力 ／ Cu-10Al の硬さは HV0.5 で A条件 177HV・C条件 173HV と回答済み（HRB は換算の参考値、比較には HV0.5 を使う）。要対応なし ／ https://claude.ai/code/session_01CYJnVu3nutyZjEwgjtWqMW
 - [x] FLOP勉強 ／ FLOPの概要説明が完了（本番は2027年1〜3月予定、報酬・stakeの詳細は仕様未確定）。続きを聞くなら新たに質問 ／ https://claude.ai/code/session_01CYJnVsaGBkn7M4rkeW46f8
+- [x] Perpdex残高付きウォレットポートフォリオ ／ 完了（ユーザー判断。変更はコミット済み・未プッシュ、見送り項目は見送りのまま） ／ https://claude.ai/code/session_01CYJnVq98XHR73EeyT6aS2h
