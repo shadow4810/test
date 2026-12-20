@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-20 15:00 UTC
+最終確認: 2026-12-20 16:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -47,13 +47,13 @@
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAM 完了報告 ／ v0.1.2の合否と材料を待機中 ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 検証 ／ 判定は維持（計測時間は負荷の影響と注記）。窓口の巡回待ち ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] FLOPテストネット ／ #3149は影響なし。見張りを絞って継続中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 開発 ／ 画面班が依頼31→30→32を実装中、20:00頃確認予定（時間帯不明） ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM 検証 ／ 全体テスト後に画面確認（02:30頃 時間帯不明） ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] FLOPテストネット ／ 8本決済済み・効率0.0553枚/FLOP、自動再試行中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 開発 ／ 作業中（窓口経由で進行） ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] FLOP進捗ダッシュボード ／ ダッシュボードは自動で稼働中、Sonnet で継続対応 ／ https://claude.ai/code/session_01CYJnVuLhR1YNWHvGzuZAWB
-- [ ] SDF-CAM 窓口 ／ v0.1.2検証は通過。リリース検証待ち（約27h後・12/22未明 時間帯不明） ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
-- [ ] SDF-CAM データ整備 ／ python-multipart/starlette上げを決定、開発からの知らせ待ち ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
-- [ ] SDF-CAM 判断 ／ v0.1.2リリース（6cfe9f0）は検証の判定待ち ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 窓口 ／ データ整備の向き確認・整理待ち、その後開発コミット ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
+- [ ] SDF-CAM データ整備 ／ STEP→STL変換中（窓口経由で進行） ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
+- [ ] SDF-CAM 判断 ／ 検証のv0.1.2判定待ち→窓口へ報告 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 相談役 ／ 再開を全員に連絡済み。窓口の見回り待ち ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] SDF-CAM 調査 ／ 切削調整機能は範囲外として記録。次の依頼待ち ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 
