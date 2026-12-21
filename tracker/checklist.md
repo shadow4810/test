@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-21 03:00 UTC
+最終確認: 2026-12-21 04:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -43,6 +43,7 @@
 - [ ] M15教材作成 ／ 教材 PDF（v1.0.0）・講義台本・GL 提出文の下書きが届いた。提出文の宛名・署名・SharePoint リンク・期限を埋めて GL に送る ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 - [ ] 富士高周波工業LC講座まとめ ／ ローカルコミット2559a6d済み（push なし運用）。まとめ内容を確認する ／ https://claude.ai/code/session_01CYJnVtrJrrUKRzL5vF3fWS
+- [ ] SDF-CAM 窓口 ／ V56i制御機で項目1〜7（銘板・No.1401 bit1・No.5114・No.5115・No.1404 bit2・No.3401 bit0・M01スイッチ）を読み、番号と項目名が写る写真を窓口へ送る ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
@@ -55,7 +56,6 @@
 - [ ] SDF-CAM 相談役 ／ 再開を全員に連絡済み。窓口の見回り待ち ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] SDF-CAM 調査 ／ Chrome未起動のため開発完了の連絡までWeb検索で調査継続 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 - [ ] SDF-CAM データ整備 ／ README 記載済み、開発の次コミット待ち ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
-- [ ] SDF-CAM 窓口 ／ 1本流しでメモリ急増の原因を調査中。判明次第報告 ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
