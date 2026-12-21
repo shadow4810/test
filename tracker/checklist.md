@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-21 14:00 UTC
+最終確認: 2026-12-21 15:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -49,13 +49,13 @@
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAM 完了報告 ／ 他社CAM比較の資料を窓口へ送付済み。残り6通の材料が届いたら追記 ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 - [ ] SDF-CAM 検証 ／ 33-D両本の結果が出た、面21の縁は判断セッション待ち ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] SDF-CAM 開発 ／ 中止機能S9の報告を待つ（QDC図は本体に取り込み済み） ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM 開発 ／ 中止機能S9の計算完了報告を待って取り込む ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] FLOP進捗ダッシュボード ／ ダッシュボードは自動で稼働中、Sonnet で継続対応 ／ https://claude.ai/code/session_01CYJnVuLhR1YNWHvGzuZAWB
 - [ ] SDF-CAM 判断 ／ 送った2通の返事待ち・取り残し粗加工を作業中 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 相談役 ／ 取り残し粗加工をv1.2.0に含める合格基準変更案を窓口経由で判断へ渡した。判断の決定待ち ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] SDF-CAM 調査 ／ 他社CAM比較材料を完了報告へ送付済み ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 - [ ] SDF-CAM データ整備 ／ README 記載済み、開発の次コミット待ち ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
-- [ ] FLOPテストネット ／ 決済増で補充待ち。23:37（時間帯不明）に打ち切り、届いたら報告 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ 補充の82FLOPは届いた・使える額が0の原因を調査中 ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
