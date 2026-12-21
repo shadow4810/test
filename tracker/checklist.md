@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-21 05:00 UTC
+最終確認: 2026-12-21 06:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -55,7 +55,7 @@
 - [ ] SDF-CAM 相談役 ／ 再開を全員に連絡済み。窓口の見回り待ち ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] SDF-CAM 調査 ／ Chrome未起動のため開発完了の連絡までWeb検索で調査継続 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 - [ ] SDF-CAM データ整備 ／ README 記載済み、開発の次コミット待ち ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
-- [ ] FLOPテストネット ／ A案のまま継続と回答済み。FLOPScan 復旧待ち ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ A案のまま継続と回答済み。公式接続先の安定待ち（16:20 JSTに報告予定） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
