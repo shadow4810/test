@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-21 11:00 UTC
+最終確認: 2026-12-21 12:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -49,13 +49,13 @@
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAM 完了報告 ／ 他社CAM比較の資料を窓口へ送付済み。残り6通の材料が届いたら追記 ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 - [ ] SDF-CAM 検証 ／ 33-D両本の結果が出た、面21の縁は判断セッション待ち ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] SDF-CAM 開発 ／ 実装・テスト進行中（0167ff0コミット済み、テスト44%）を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM 開発 ／ QDC集計スクリプトと1枚目の作成待ち（画面テスト結果待ち） ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] FLOP進捗ダッシュボード ／ ダッシュボードは自動で稼働中、Sonnet で継続対応 ／ https://claude.ai/code/session_01CYJnVuLhR1YNWHvGzuZAWB
-- [ ] SDF-CAM 判断 ／ EDM gap保留中（アンダーサイズの基準と方法が未回答、窓口経由） ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
-- [ ] SDF-CAM 相談役 ／ EPXとモデル一括渡しの自動判別をroadmap候補に登録済み。次の指示待ち ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] SDF-CAM 調査 ／ 他社CAM比較の材料12製品を完了報告へ送付済み。窓口への返信は未送信 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
+- [ ] SDF-CAM 判断 ／ Z0警告の修正を窓口へ送付済み（窓口の確認待ち） ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 相談役 ／ 窓口の集計スクリプトと1枚目の完成待ち ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
+- [ ] SDF-CAM 調査 ／ 他社CAM比較材料を完了報告へ送付済み ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 - [ ] SDF-CAM データ整備 ／ README 記載済み、開発の次コミット待ち ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
-- [ ] FLOPテストネット ／ 接続失敗で4回とも支払い前に終了（損なし）。20:41（時間帯不明）まで補充待ち ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ 補充申込の自動再試行中（見込み約60 FLOP） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
