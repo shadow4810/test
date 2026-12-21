@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-21 01:00 UTC
+最終確認: 2026-12-21 02:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -48,14 +48,14 @@
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAM 完了報告 ／ v0.1.2 説明配置済み、特許対照文書は判断の許可待ち ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 検証 ／ 判断の決定（既知の不具合扱い・v1.2.0で修正）の反映待ち ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] SDF-CAM 開発 ／ 受入2の穴蓋あり計算の終了待ち（10:40頃見込み、時間帯不明） ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM 検証 ／ 依頼33-Dがメモリ6.1GBで停止し開発の連絡待ち（面21は判断で既知の問題・v1.2.0送り） ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 開発 ／ 33-D（caps-on）が6.1GBで停止、メモリログ付きで単独再実行中 ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] FLOP進捗ダッシュボード ／ ダッシュボードは自動で稼働中、Sonnet で継続対応 ／ https://claude.ai/code/session_01CYJnVuLhR1YNWHvGzuZAWB
 - [ ] SDF-CAM 判断 ／ 面21は既知の不具合としてリリースノートへ、修正は v1.2.0 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 相談役 ／ 再開を全員に連絡済み。窓口の見回り待ち ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] SDF-CAM 調査 ／ JA1000の再計測待ち、次の課題候補を選定中 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
+- [ ] SDF-CAM 調査 ／ Chrome未起動のため開発完了の連絡までWeb検索で調査継続 ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 - [ ] SDF-CAM データ整備 ／ README 記載済み、開発の次コミット待ち ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
-- [ ] SDF-CAM 窓口 ／ v0.1.2 説明書配置済み・実機確認待ち ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
+- [ ] SDF-CAM 窓口 ／ 1本流しでメモリ急増の原因を調査中。判明次第報告 ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
