@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-22 23:00 UTC
+最終確認: 2026-12-23 00:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,6 +8,7 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
+- [ ] SDF-CAM 判断 ／ 問い2：1-a（細い工具のプログラムだけ始めから細かく測る）で進めてよいか回答。問い1も未回答なら一緒に答える（問い1の内容は要約になし） ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 窓口 ／ 22:39 UTC から応答待ちで止まっている（質問か許可の確認。内容は要約になし）。開いて答える ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
 - [ ] SDF-CAM 相談役 ／ V2で最初に削る部品と段取り替えの持ち方を回答 ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
@@ -47,7 +48,6 @@
 - [ ] SDF-CAM 完了報告 ／ 他社CAM比較の資料を窓口へ送付済み。残り6通の材料が届いたら追記 ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 - [ ] SDF-CAM 検証 ／ 33-D両本の結果が出た、面21の縁は判断セッション待ち ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM 開発 ／ 検証の6組目の結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
-- [ ] SDF-CAM 判断 ／ 送った2通の返事待ち・取り残し粗加工を作業中 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 調査 ／ 他社CAM比較材料を完了報告へ送付済み ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 
 ## ✅ 完了
