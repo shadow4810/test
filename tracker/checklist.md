@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-22 21:00 UTC
+最終確認: 2026-12-22 22:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,6 +8,7 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
+- [ ] SDF-CAM データ整備 ／ 空き容量は25GBに増えた。残るB（約9.2GB）を削除してよいか回答 ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
 - [ ] SDF-CAM 相談役 ／ V2で最初に削る部品と段取り替えの持ち方を回答 ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
@@ -40,15 +41,14 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] SDF-CAM 窓口 ／ お試しサーバ(8090)は停止してよいと回答済み。停止とメモリ測定の結果を待つ ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
-- [ ] FLOPテストネット ／ 回答済み。m51の安いオファーを見張り中なので結果を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 窓口 ／ 判断待ちなし。S17の一部を起動済みで、v0.2.0に間に合うか結果を待つ ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
+- [ ] FLOPテストネット ／ 回答済み。ループ2本が動いているので結果を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] SDF-CAM 完了報告 ／ 他社CAM比較の資料を窓口へ送付済み。残り6通の材料が届いたら追記 ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 - [ ] SDF-CAM 検証 ／ 33-D両本の結果が出た、面21の縁は判断セッション待ち ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM 開発 ／ 検証の6組目の結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] SDF-CAM 判断 ／ 送った2通の返事待ち・取り残し粗加工を作業中 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 調査 ／ 他社CAM比較材料を完了報告へ送付済み ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
-- [ ] SDF-CAM データ整備 ／ README 記載済み、開発の次コミット待ち ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
