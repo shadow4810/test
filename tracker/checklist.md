@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-22 08:00 UTC
+最終確認: 2026-12-22 09:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -29,10 +29,6 @@
 - [ ] エージェント構築 ／ 4枚の画像のコーナ部摩耗幅を顕微鏡で測って送る（Copilotでのラジアス構図測定は確認済み） ／ https://claude.ai/code/session_01CYJnVs7GTusDmomLm1YC2v
 - [ ] Winroof形状特徴から欠陥分類エージェント構築 ／ 残りの試験1・2・4を実施して結果を貼る。feedback-logger.zipはDrive版を使う ／ https://claude.ai/code/session_01CYJnVq8cHEaQ3Q4DsR56gU
 - [ ] EDU00001実施記録 ／ 点数を M14 90点・M15 100点に直し、進捗ファイル3か所を修正中。修正が終わったら内容を確認し、11/27 追記分の SharePoint デプロイも行う ／ https://claude.ai/code/session_01CYJnVrwwPTJTbFP6i3jHZu
-- [ ] EPX_generator開発 ／ 配布に必要なのは epx_generator.py と epx_config.json（epx_attribute_names.json は属性名を変えた時だけ、formulas.json は不要）。差し替えて、牧野の実機で M-10 を確かめる ／ https://claude.ai/code/session_01CYJnVsKvTzDs3p8Uw2odVA
-- [ ] 開発ツール作成 ／ （新しいセッションに引き継ぎ済み。指示待ち）前回の残り：USB を挿して反映し、NX 実機で確認する。終わったら次の指示を出す ／ https://claude.ai/code/session_01CYJnVrqMFWNzRXXdZXyYMz
-- [ ] 入力UIツール作成 ／ （新しいセッションに引き継ぎ済み）Point エラーは NX で解決済みと記録。確認シート1〜10を実施して結果を報告する（気になる点は画面を送る） ／ https://claude.ai/code/session_01CYJnVs6ZoCMEziyjKo7JPJ
-- [ ] EPXeditor開発 ／ 追加工は EDNC17 で入力し、最終調整値を EPX に書き戻して履歴を残す運用を推奨。EPX 再読込の挙動を牧野さんに確認する。最新は v3.8。社内 PC の Chrome での保存と、Hyper i 実機（HOLE03）も確かめる ／ https://claude.ai/code/session_01CYJnVssG8cFhWwBawCj2TH
 - [ ] CAMエージェント構築 ／ Drive に保存された比較図4枚（COMP・AREA・ED_END・ED_START）を確認する。STL単体では ED_END の隅Rを3.3と過小評価（設計値6.5）、STEP併用なら一致 ／ https://claude.ai/code/session_01CYJnVsMhssa41wkKXGWYMN
 - [ ] Copilot環境改善 ／ doc-review-kit.zip を作り直した（用語の指摘は Linter の結果だけ、MUST が0件なら「配布可（WANT n件）」と判定）。Copilot で改善ログを登録し、ZIP を差し替えて、もう一度レビューして確かめる ／ https://claude.ai/code/session_01CYJnVt5xMzd8pvaqQEtia4
 - [ ] FLOP20260930 ／ セッションが以前のメッセージで示したコマンドを実行する ／ https://claude.ai/code/session_01CYJnVsHcZh7y7pvtFkyFbJ
@@ -42,11 +38,9 @@
 - [ ] M15教材作成 ／ 教材 PDF（v1.0.0）・講義台本・GL 提出文の下書きが届いた。提出文の宛名・署名・SharePoint リンク・期限を埋めて GL に送る ／ https://claude.ai/code/session_01CYJnVt7JjKeDRY242ZM8Q7
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 - [ ] SDF-CAM 窓口 ／ お試し画面(版25f130c)を確認 ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
-- [ ] 富士高周波工業LC講座まとめ ／ コミット f081f9e は未push、push するか確認 ／ https://claude.ai/code/session_01CYJnVtrJrrUKRzL5vF3fWS
 
 ## 🟦 外部待ち
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] EPXeditor予備 ／ 新しい予備セッション。作業は未着手。使うときに役割（Opus は設計・レビュー、Sonnet は実装・調査）を伝えて指示を出す ／ https://claude.ai/code/session_01CYJnVsKhpb4yJMhSJB6Les
 - [ ] SDF-CAM 完了報告 ／ 他社CAM比較の資料を窓口へ送付済み。残り6通の材料が届いたら追記 ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
 - [ ] SDF-CAM 検証 ／ 33-D両本の結果が出た、面21の縁は判断セッション待ち ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM 開発 ／ 検証の6組目の結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
@@ -60,6 +54,4 @@
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
 - [x] キグチの試験結果におけるCu-10Al降伏応力 ／ Cu-10Al の硬さは HV0.5 で A条件 177HV・C条件 173HV と回答済み（HRB は換算の参考値、比較には HV0.5 を使う）。要対応なし ／ https://claude.ai/code/session_01CYJnVu3nutyZjEwgjtWqMW
-- [x] FLOP勉強 ／ FLOPの概要説明が完了（本番は2027年1〜3月予定、報酬・stakeの詳細は仕様未確定）。続きを聞くなら新たに質問 ／ https://claude.ai/code/session_01CYJnVsaGBkn7M4rkeW46f8
-- [x] Perpdex残高付きウォレットポートフォリオ ／ 完了（ユーザー判断。変更はコミット済み・未プッシュ、見送り項目は見送りのまま） ／ https://claude.ai/code/session_01CYJnVq98XHR73EeyT6aS2h
 - [x] SDF-CAM 御用聞き（終了） ／ 9件を判断へ引き継ぎ済み、自身の仕事は完了 ／ https://claude.ai/code/session_01CYJnVq7LNs7Eo7kZefpexh

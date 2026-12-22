@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-22T08:00:00Z",
+  "last_checked": "2026-12-22T09:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -134,12 +134,6 @@
       "group": "🟧手作業",
       "updated_at": "2026-12-16T21:11:36.601926Z"
     },
-    "session_01CYJnVsKvTzDs3p8Uw2odVA": {
-      "title": "🟧 EPX_generator開発",
-      "base_title": "EPX_generator開発",
-      "group": "🟧手作業",
-      "updated_at": "2026-12-16T21:28:40.184136Z"
-    },
     "session_01CYJnVtoPyzhGyXoPg1Ufst": {
       "title": "🟦 EPXgen予備",
       "base_title": "EPXgen予備",
@@ -192,7 +186,7 @@
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦",
-      "updated_at": "2026-12-22T07:59:32.637029Z"
+      "updated_at": "2026-12-22T08:42:11.050170Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "✅ SDF-CAM 御用聞き（終了）",
@@ -200,41 +194,11 @@
       "group": "✅",
       "updated_at": "2026-12-20T08:07:36.750170Z"
     },
-    "session_01CYJnVrqMFWNzRXXdZXyYMz": {
-      "title": "🟧 開発ツール作成",
-      "base_title": "開発ツール作成",
-      "group": "🟧手作業",
-      "updated_at": "2026-12-16T21:27:52.105408Z"
-    },
-    "session_01CYJnVs6ZoCMEziyjKo7JPJ": {
-      "title": "🟧 入力UIツール作成",
-      "base_title": "入力UIツール作成",
-      "group": "🟧手作業",
-      "updated_at": "2026-12-16T21:31:34.516219Z"
-    },
-    "session_01CYJnVsKhpb4yJMhSJB6Les": {
-      "title": "🟦 EPXeditor予備",
-      "base_title": "EPXeditor予備",
-      "group": "🟦外部待ち",
-      "updated_at": "2026-12-16T21:29:07.915643Z"
-    },
-    "session_01CYJnVssG8cFhWwBawCj2TH": {
-      "title": "🟧 EPXeditor開発",
-      "base_title": "EPXeditor開発",
-      "group": "🟧手作業",
-      "updated_at": "2026-12-17T13:24:45.956978Z"
-    },
-    "session_01CYJnVq98XHR73EeyT6aS2h": {
-      "title": "✅ Perpdex残高付きウォレットポートフォリオ",
-      "base_title": "Perpdex残高付きウォレットポートフォリオ",
-      "group": "✅",
-      "updated_at": "2026-12-20T02:16:12.246843Z"
-    },
     "session_01CYJnVt1RWxcQMFz8h3nQjd": {
       "title": "🟦 FLOPテストネット",
       "base_title": "FLOPテストネット",
       "group": "🟦",
-      "updated_at": "2026-12-22T04:49:29.600820Z"
+      "updated_at": "2026-12-22T08:32:35.357002Z"
     },
     "session_01CYJnVt8C3p8GL5Sxjppeuu": {
       "title": "🟦 SDF-CAM 完了報告",
@@ -246,7 +210,7 @@
       "title": "🟦 SDF-CAM 相談役",
       "base_title": "SDF-CAM 相談役",
       "group": "🟦",
-      "updated_at": "2026-12-21T22:31:29.441855Z"
+      "updated_at": "2026-12-22T08:58:36.503085Z"
     },
     "session_01CYJnVumHX85wX1B9uRpjBY": {
       "title": "🟦 SDF-CAM 調査",
@@ -258,19 +222,13 @@
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
       "group": "🟦",
-      "updated_at": "2026-12-22T07:46:08.517013Z"
+      "updated_at": "2026-12-22T08:45:55.375372Z"
     },
     "session_01CYJnVujrwXd85uNeyB8nmy": {
       "title": "🟦 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
       "group": "🟦",
-      "updated_at": "2026-12-22T07:54:58.044221Z"
-    },
-    "session_01CYJnVsaGBkn7M4rkeW46f8": {
-      "title": "✅ FLOP勉強",
-      "base_title": "FLOP勉強",
-      "group": "✅",
-      "updated_at": "2026-12-20T08:55:27.915485Z"
+      "updated_at": "2026-12-22T08:42:08.219365Z"
     },
     "session_01CYJnVuLhR1YNWHvGzuZAWB": {
       "title": "🟦 FLOP進捗ダッシュボード",
@@ -282,19 +240,13 @@
       "title": "🟧 SDF-CAM 窓口",
       "base_title": "SDF-CAM 窓口",
       "group": "🟧",
-      "updated_at": "2026-12-22T07:58:33.576556Z"
+      "updated_at": "2026-12-22T08:59:33.373553Z"
     },
     "session_01CYJnVrMD5qc85ghGbPCDKW": {
       "title": "🟦 SDF-CAM データ整備",
       "base_title": "SDF-CAM データ整備",
       "group": "🟦",
       "updated_at": "2026-12-21T21:34:40.819720Z"
-    },
-    "session_01CYJnVtrJrrUKRzL5vF3fWS": {
-      "title": "🟧 富士高周波工業LC講座まとめ",
-      "base_title": "富士高周波工業LC講座まとめ",
-      "group": "🟧",
-      "updated_at": "2026-12-21T21:23:11.805441Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
