@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-22 09:00 UTC
+最終確認: 2026-12-22 10:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,6 +8,7 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
+- [ ] SDF-CAM 相談役 ／ V2で最初に削る部品と段取り替えの持ち方を回答 ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
@@ -48,7 +49,6 @@
 - [ ] SDF-CAM 判断 ／ 送った2通の返事待ち・取り残し粗加工を作業中 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 調査 ／ 他社CAM比較材料を完了報告へ送付済み ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 - [ ] SDF-CAM データ整備 ／ README 記載済み、開発の次コミット待ち ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
-- [ ] SDF-CAM 相談役 ／ 12/27再集計後の通知待ち（窓口へ引き継ぎ済み） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] FLOPテストネット ／ 監視を張り直し、変化時の報告を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 
 ## ✅ 完了
