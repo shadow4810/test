@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-23 18:00 UTC
+最終確認: 2026-12-23 19:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,6 +8,8 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
+- [ ] SDF-CAM 判断 ／ v0.2.0 で、部品DとAの首のすれすれを案1と案2のどちらで数えるか回答（案の中身は要約になし。開いて確認する） ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 窓口 ／ 18:45 UTC から応答待ちで止まっている（質問か許可の確認。内容は要約になし）。開いて答える ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
 - [ ] NXCAMオペレーションについて ／ NX の CAM 経路に外部から書き込む試験ジャーナルを作ってよいか、試すのは NX 2312 と 2412 のどちらかを回答 ／ https://claude.ai/code/session_01CYJnVr1JG7yzGT5SHMtDxB
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
@@ -41,14 +43,12 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] SDF-CAM 窓口 ／ お願いごとなし。v0.2.0 の検証と、v1.1.0 の直し・特許比較の結果を待つ ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
 - [ ] SDF-CAM 相談役 ／ 配布方式・V2の段取り・VERICUT出力・横MCの4点を整理して窓口へ渡した。判断は v0.2.0 の合格後（12/31見込み）なので、それまで待つ ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] FLOPテストネット ／ 補充の受け取りを再試行中。結果と12/25朝からの報告を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 判断 ／ 大型モデル2点が停止し、原因をクラウドで調査中（15時頃に結果、時間帯不明）。v0.2.0 は12/31見込み。荒取りの質問は12/28頃の予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM データ整備 ／ 図20枚中11枚に部品Aの形状を確認。直しは v0.2.0 の後まで保留なので、それまで待つ ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] SDF-CAM 完了報告 ／ v0.2.0 の下書きに3点反映済み。合否と数字の材料を待つ ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 検証 ／ 部品Dの首の結果（04:00頃、時間帯不明）を待つ ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 検証 ／ 部品Aの首検査と部品Dの計算の完了を待つ ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM 開発 ／ 検証の6組目の結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] SDF-CAM 調査 ／ v1.1.0 の特許の引き直しは終了（新たに作り変えが必要な特許なし）。次の依頼を待つ ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 
