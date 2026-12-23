@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-23 00:00 UTC
+最終確認: 2026-12-23 01:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,7 +8,7 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
-- [ ] SDF-CAM 判断 ／ 問い2：1-a（細い工具のプログラムだけ始めから細かく測る）で進めてよいか回答。問い1も未回答なら一緒に答える（問い1の内容は要約になし） ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 判断 ／ 問い3：v1.1.0 の導入の確かめのときに、64GB以上の Windows PC で測る案で進めてよいか回答。問い1と問い2も未回答なら一緒に答える ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 窓口 ／ 22:39 UTC から応答待ちで止まっている（質問か許可の確認。内容は要約になし）。開いて答える ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
 - [ ] SDF-CAM 相談役 ／ V2で最初に削る部品と段取り替えの持ち方を回答 ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
