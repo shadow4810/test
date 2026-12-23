@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-23T02:00:00Z",
+  "last_checked": "2026-12-23T03:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -65,19 +65,19 @@
     "session_01CYJnVqPAd7uoRJW45Ew8gi": {
       "title": "🟥 不具合考察",
       "base_title": "不具合考察",
-      "group": "🟥",
+      "group": "🟥判断待ち",
       "updated_at": "2026-11-21T04:04:55.617927Z"
     },
     "session_01CYJnVsMuHRz5kc29K37fiX": {
       "title": "🟥 実運用時のルールぎめ",
       "base_title": "実運用時のルールぎめ",
-      "group": "🟥",
+      "group": "🟥判断待ち",
       "updated_at": "2026-11-21T04:04:55.599884Z"
     },
     "session_01CYJnVtRFE2RnHY7YmwuT2p": {
       "title": "🟥 Zジャンプの時のたわみについて理解を深める",
       "base_title": "Zジャンプの時のたわみについて理解を深める",
-      "group": "🟥",
+      "group": "🟥判断待ち",
       "updated_at": "2026-11-21T04:04:55.570578Z"
     },
     "session_01CYJnVsVKGNyMEDywm8se3j": {
@@ -107,7 +107,7 @@
     "session_01CYJnVs7GTusDmomLm1YC2v": {
       "title": "🟧 エージェント構築",
       "base_title": "エージェント構築",
-      "group": "🟧",
+      "group": "🟧手作業",
       "updated_at": "2026-12-16T21:10:38.960142Z"
     },
     "session_01CYJnVsMhssa41wkKXGWYMN": {
@@ -155,7 +155,7 @@
     "session_01CYJnVq8cHEaQ3Q4DsR56gU": {
       "title": "🟧 Winroof形状特徴から欠陥分類エージェント構築",
       "base_title": "Winroof形状特徴から欠陥分類エージェント構築",
-      "group": "🟧",
+      "group": "🟧手作業",
       "updated_at": "2026-12-16T21:10:49.393250Z"
     },
     "session_01CYJnVtcZ88E9UCnPYEQZGj": {
@@ -185,61 +185,61 @@
     "session_01CYJnVtzg9QUgJD5jaA3rck": {
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
-      "group": "🟦",
-      "updated_at": "2026-12-23T01:52:29.952659Z"
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-23T02:49:42.028806Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "✅ SDF-CAM 御用聞き（終了）",
       "base_title": "SDF-CAM 御用聞き（終了）",
-      "group": "✅",
+      "group": "✅完了",
       "updated_at": "2026-12-20T08:07:36.750170Z"
     },
     "session_01CYJnVt1RWxcQMFz8h3nQjd": {
       "title": "🟦 FLOPテストネット",
       "base_title": "FLOPテストネット",
-      "group": "🟦",
-      "updated_at": "2026-12-23T01:42:48.849872Z"
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-23T02:36:01.279664Z"
     },
     "session_01CYJnVt8C3p8GL5Sxjppeuu": {
       "title": "🟦 SDF-CAM 完了報告",
       "base_title": "SDF-CAM 完了報告",
-      "group": "🟦",
+      "group": "🟦外部待ち",
       "updated_at": "2026-12-22T07:58:32.149780Z"
     },
     "session_01CYJnVrhTW4ALmZm1ccocFj": {
       "title": "🟥 SDF-CAM 相談役",
       "base_title": "SDF-CAM 相談役",
-      "group": "🟥",
+      "group": "🟥判断待ち",
       "updated_at": "2026-12-22T20:17:02.714634Z"
     },
     "session_01CYJnVumHX85wX1B9uRpjBY": {
       "title": "🟦 SDF-CAM 調査",
       "base_title": "SDF-CAM 調査",
-      "group": "🟦",
-      "updated_at": "2026-12-23T01:36:06.086694Z"
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-23T02:54:20.453796Z"
     },
     "session_01CYJnVrWzhrNUtiFD59gx5v": {
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
-      "group": "🟦",
-      "updated_at": "2026-12-23T01:39:19.025877Z"
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-23T02:39:40.704981Z"
     },
     "session_01CYJnVujrwXd85uNeyB8nmy": {
       "title": "🟦 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
-      "group": "🟦",
-      "updated_at": "2026-12-23T01:39:08.636210Z"
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-23T02:53:49.197919Z"
     },
     "session_01CYJnVs5bFbjXA7kbU5Babc": {
       "title": "🟦 SDF-CAM 窓口",
       "base_title": "SDF-CAM 窓口",
-      "group": "🟦",
-      "updated_at": "2026-12-23T01:35:31.104555Z"
+      "group": "🟦外部待ち",
+      "updated_at": "2026-12-23T02:53:53.277818Z"
     },
     "session_01CYJnVrMD5qc85ghGbPCDKW": {
       "title": "🟦 SDF-CAM データ整備",
       "base_title": "SDF-CAM データ整備",
-      "group": "🟦",
+      "group": "🟦外部待ち",
       "updated_at": "2026-12-22T21:09:52.694758Z"
     }
   },
