@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-23 20:00 UTC
+最終確認: 2026-12-23 21:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,9 +8,6 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
-- [ ] SDF-CAM 判断 ／ v0.2.0 で、部品DとAの首のすれすれを案1と案2のどちらで数えるか回答（案の中身は要約になし。開いて確認する） ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
-- [ ] SDF-CAM 窓口 ／ 18:45 UTC から応答待ちで止まっている（質問か許可の確認。内容は要約になし）。開いて答える ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
-- [ ] NXCAMオペレーションについて ／ NX の CAM 経路に外部から書き込む試験ジャーナルを作ってよいか、試すのは NX 2312 と 2412 のどちらかを回答 ／ https://claude.ai/code/session_01CYJnVr1JG7yzGT5SHMtDxB
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
@@ -26,7 +23,8 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 
 ## 🟧 手作業
-- [ ] 作業1 開始準備 ／ （ded-cam）F-11とF-12も実装済み（ブランチ claude/youthful-pasteur-2kjmhw）。ブラウザ版CAM画面が Windows か Mac で起動するか確認し、結果を伝える ／ https://claude.ai/code/session_01CYJnVuTaQRvtJEHxbci2Tk
+- [ ] NXCAMオペレーションについて ／ M08_setup_1.prt を、名前に probe を入れて複製する。probe_write_path.py を2回実行し、_toolpath_probe_out フォルダを送る ／ https://claude.ai/code/session_01CYJnVr1JG7yzGT5SHMtDxB
+- [ ] 作業1 開始準備 ／ （ded-cam）案内された手順で、ローカルで起動し、設定を埋め、試験片で測って結果を伝える ／ https://claude.ai/code/session_01CYJnVuTaQRvtJEHxbci2Tk
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
 - [ ] バイメタル造形CAM自動化 ／ NX実機で dry_run のまま1回実行し、LAY03〜LAY16 と Cu 14個になるか確かめる。合っていれば dry_run を false にして本実行 ／ https://claude.ai/code/session_012fSWKeX93eEYPqMjqC6evx
 - [ ] DRM付きPDF翻訳方法 ／ 推奨のA案（ページ画像を直接読む）を試すため、PDFの5〜10ページ分のスクリーンショットを用意して渡す ／ https://claude.ai/code/session_01CYJnVtcZ88E9UCnPYEQZGj
@@ -43,12 +41,14 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
+- [ ] SDF-CAM 窓口 ／ 削り残しの方針を補足し、作業を継続中。v0.2.0 の検証結果を待つ ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
+- [ ] SDF-CAM 判断 ／ 削り残しの原因を計算中。結果（12/24夕方の見込み）を待つ。荒取りの質問は12/28頃の予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 相談役 ／ 配布方式・V2の段取り・VERICUT出力・横MCの4点を整理して窓口へ渡した。判断は v0.2.0 の合格後（12/31見込み）なので、それまで待つ ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] FLOPテストネット ／ 補充の100 FLOP を受け取り、ループ継続中。次の確認（12/24 09:20 JST）と12/25朝からの報告を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ チェーンの混雑で支払いが未成立。12/24 09:20 JST の再確認を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM データ整備 ／ 図20枚中11枚に部品Aの形状を確認。直しは v0.2.0 の後まで保留なので、それまで待つ ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] SDF-CAM 完了報告 ／ v0.2.0 の下書きに3点反映済み。合否と数字の材料を待つ ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 検証 ／ E006 の1段目の検査は合格。首の当たり検査の結果を待つ ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 検証 ／ 部品Eの検査が進行中、部品Bはこれから。結果を待つ ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM 開発 ／ 検証の6組目の結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] SDF-CAM 調査 ／ v1.1.0 の特許の引き直しは終了（新たに作り変えが必要な特許なし）。次の依頼を待つ ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 
