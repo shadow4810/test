@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-23 19:00 UTC
+最終確認: 2026-12-23 20:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -44,11 +44,11 @@
 
 ## 🟦 外部待ち
 - [ ] SDF-CAM 相談役 ／ 配布方式・V2の段取り・VERICUT出力・横MCの4点を整理して窓口へ渡した。判断は v0.2.0 の合格後（12/31見込み）なので、それまで待つ ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] FLOPテストネット ／ 補充の受け取りを再試行中。結果と12/25朝からの報告を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ 補充の100 FLOP を受け取り、ループ継続中。次の確認（12/24 09:20 JST）と12/25朝からの報告を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM データ整備 ／ 図20枚中11枚に部品Aの形状を確認。直しは v0.2.0 の後まで保留なので、それまで待つ ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] SDF-CAM 完了報告 ／ v0.2.0 の下書きに3点反映済み。合否と数字の材料を待つ ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 検証 ／ 部品Aの首検査と部品Dの計算の完了を待つ ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 検証 ／ E006 の1段目の検査は合格。首の当たり検査の結果を待つ ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM 開発 ／ 検証の6組目の結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] SDF-CAM 調査 ／ v1.1.0 の特許の引き直しは終了（新たに作り変えが必要な特許なし）。次の依頼を待つ ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 
