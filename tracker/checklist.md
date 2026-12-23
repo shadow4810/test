@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-23 14:00 UTC
+最終確認: 2026-12-23 15:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,6 +8,7 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
+- [ ] NXCAMオペレーションについて ／ NX の CAM 経路に外部から書き込む試験ジャーナルを作ってよいか、試すのは NX 2312 と 2412 のどちらかを回答 ／ https://claude.ai/code/session_01CYJnVr1JG7yzGT5SHMtDxB
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
@@ -40,8 +41,7 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] NX関係のプロジェクト整理 ／ epx_generator を ~/work/NX-Journal へ移転済み。SDF-CAM 側の todo.md の古いパスが直るのを待つ（急ぎなし） ／ https://claude.ai/code/session_01CYJnVr1JG7yzGT5SHMtDxB
-- [ ] SDF-CAM 窓口 ／ STEP 3点を投入済み。クラウドの試験2件の結果を待つ ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
+- [ ] SDF-CAM 窓口 ／ お願いごとなし。v0.2.0 向け部品Bの計算結果（夜0〜1時頃の見込み、時間帯不明）を待つ ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
 - [ ] SDF-CAM 相談役 ／ 配布方式・V2の段取り・VERICUT出力・横MCの4点を整理して窓口へ渡した。判断は v0.2.0 の合格後（12/31見込み）なので、それまで待つ ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] FLOPテストネット ／ 4台を6時間休止し、見張りを再設定済み。再開と12/25朝からの報告を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM 判断 ／ 12/24に特許の調べ直しを開始。その結果で v1.1.0 を判断するので待つ。荒取りの質問は12/28頃の予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy

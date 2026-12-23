@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-23T14:00:00Z",
+  "last_checked": "2026-12-23T15:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -186,7 +186,7 @@
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-23T13:34:42.465949Z"
+      "updated_at": "2026-12-23T14:05:14.544271Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "✅ SDF-CAM 御用聞き（終了）",
@@ -216,7 +216,7 @@
       "title": "🟦 SDF-CAM 調査",
       "base_title": "SDF-CAM 調査",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-23T13:34:43.472309Z"
+      "updated_at": "2026-12-23T14:29:28.707674Z"
     },
     "session_01CYJnVrWzhrNUtiFD59gx5v": {
       "title": "🟦 SDF-CAM 検証",
@@ -228,13 +228,13 @@
       "title": "🟦 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-23T13:35:03.585676Z"
+      "updated_at": "2026-12-23T14:29:58.015152Z"
     },
     "session_01CYJnVs5bFbjXA7kbU5Babc": {
       "title": "🟦 SDF-CAM 窓口",
       "base_title": "SDF-CAM 窓口",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-23T13:58:57.149932Z"
+      "updated_at": "2026-12-23T14:05:01.949521Z"
     },
     "session_01CYJnVrMD5qc85ghGbPCDKW": {
       "title": "🟦 SDF-CAM データ整備",
@@ -249,10 +249,10 @@
       "updated_at": "2026-12-23T13:49:25.629832Z"
     },
     "session_01CYJnVr1JG7yzGT5SHMtDxB": {
-      "title": "🟦 NX関係のプロジェクト整理",
-      "base_title": "NX関係のプロジェクト整理",
-      "group": "🟦外部待ち",
-      "updated_at": "2026-12-23T13:58:51.566567Z"
+      "title": "🟥 NXCAMオペレーションについて",
+      "base_title": "NXCAMオペレーションについて",
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-23T14:09:08.613479Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
