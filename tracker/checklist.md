@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-23 06:00 UTC
+最終確認: 2026-12-23 07:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -40,7 +40,7 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] FLOPテストネット ／ 新しい台を6台追加。1本目の決済と voucher 付与額の確認結果を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ Miner の定期評価を設定済み。新しい台は本数が足りず、6時間ごとの再判定を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM 窓口 ／ 荒取りアダプティブを残すかは保留。クラウドの実測と比較の結果を待つ ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
 - [ ] SDF-CAM 判断 ／ 今は対応不要。荒取りの質問が12/28頃に来る予定、v0.2.0は12/31見込み ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM データ整備 ／ 頼まれた仕事は終わり、次の依頼を待機中。残り約3GBは検証の合否が出たら窓口が削除可否を聞いてくる ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
