@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-24 22:00 UTC
+最終確認: 2026-12-24 23:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,6 +8,7 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
+- [ ] FLOP 相談役 ／ 改善案の反映をこの形で進めてよいか答える（案の中身はセッションを開いて確認する） ／ https://claude.ai/code/session_01CYJnVqQuojcRw5VYqMyZGz
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
@@ -43,11 +44,10 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] FLOPテストネット ／ ループは稼働中。faucetの補充を待つ（常駐サービス登録と非公開リポジトリの2つの質問は報告から消えたが、回答済みかは未確認） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ 作業を実行中。終わるのを待つ（常駐サービス登録と非公開リポジトリの2つの質問は、回答済みかを確認できていない） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM 開発 ／ まだ内容の報告がない。次の報告を待つ ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
-- [ ] FLOP 相談役 ／ クラウドへ移せるかを公式情報で確認中（支払いは移さない方向）。結果を待つ ／ https://claude.ai/code/session_01CYJnVqQuojcRw5VYqMyZGz
-- [ ] SDF-CAM データ整備 ／ 作業を実行中。終わるのを待つ ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
-- [ ] SDF-CAM 検証 ／ 部品Bの計算（16時頃終了見込み、時間帯不明）と画面・バッチのテストを並行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
+- [ ] SDF-CAM データ整備 ／ ユニオンツールの45シリーズは照合済み。残り17シリーズの照合が終わるのを待つ ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
+- [ ] SDF-CAM 検証 ／ テストは604件中573件が完了。残り31件はメモリが空くと自動で再開する。結果を待つ ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
 - [ ] SDF-CAM 判断 ／ v0.2.0は12/31の予定のまま。1/5までにv0.2.0の合格とv0.2.1を進める計画。進むのを待つ ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
 - [ ] SDF-CAM 調査 ／ 段1は採用、段2は保留。部品B完了の連絡を待ち、次は特許の再検索 ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
 - [ ] SDF-CAM 完了報告 ／ VERICUT結果用紙にオートディフ設定の表を追加済み。v0.2.0の合格後に材料が届くのを待つ ／ https://claude.ai/code/session_01CYJnVqonxXmYUoDvZEDn9m
