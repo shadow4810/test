@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-24 01:00 UTC
+最終確認: 2026-12-24 02:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,7 +8,6 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
-- [ ] FLOPテストネット ／ B案（公式SDKの署名・送信部分を自作部品に差し替え、1本0.2 FLOPまでのtipを付ける）で進めてよいか答える ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
@@ -42,15 +41,16 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] SDF-CAM 窓口 ／ 部品Bの最大削り残しが10.8mmから15.7mmに増加。開発の原因確認と判断の連絡を待つ（今は対応不要） ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
+- [ ] FLOPテストネット ／ 主力の台へ1本発射済み。結果と次の節目の報告を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 窓口 ／ クラウド作業5本が稼働中（FC3・LS1は取込済み、NG1・MS1を開始）。結果を待つ ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
 - [ ] SDF-CAM 判断 ／ 作業を実行中。終わるのを待つ。荒取りの質問は12/28頃の予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 相談役 ／ S15・S16は条件付き合格。リリース検証と権利調査の結果を待つ ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] SDF-CAM データ整備 ／ 図20枚中11枚に部品Aの形状を確認。直しは v0.2.0 の後まで保留なので、それまで待つ ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] SDF-CAM 完了報告 ／ v0.2.0 の下書きに3点反映済み。合否と数字の材料を待つ ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 検証 ／ 部品Eの検査は21件中3件目のまま進行中。結果を待つ ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] SDF-CAM 開発 ／ 作業を実行中。終わるのを待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
-- [ ] SDF-CAM 調査 ／ 3題目の調査は完了し、結果を判断へ送付済み。次の依頼を待つ ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
+- [ ] SDF-CAM 検証 ／ 部品Eは不合格のまま（接触7件）。部品Bの検査が10:28（時間帯不明）から進行中なので結果を待つ ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 開発 ／ 部品Eの20番は開発側の修正なし。検証・RP1・LB1・クラウド作業5本の結果を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM 調査 ／ 3題目の調査と特許確認2件を送付済み。次の依頼を待つ ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
