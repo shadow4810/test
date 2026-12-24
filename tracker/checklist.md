@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-24 09:00 UTC
+最終確認: 2026-12-24 10:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -41,15 +41,15 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] FLOPテストネット ／ 払い待ちを20分から5分に短縮して再開。満額まで約29 FLOP。進むのを待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 窓口 ／ 修正版2件が12/26夜に検証へ渡るのを待つ。12/23版の試用画面は案内済み（NCは実機では使えない） ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
-- [ ] SDF-CAM 判断 ／ v0.2.0を検証中。部品Eの数字の報告（18時頃、時間帯不明）を待つ。修正版の検証は12/26 21時、荒取りの質問は12/28頃の予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] FLOPテストネット ／ 詰まったチャネルを返金扱いに直し、ループ再開済み。進むのを待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 窓口 ／ 自作モデル5点の名前とTEST04Bの向きの修正を確認済み（対応不要）。修正版2件が12/26夜に検証へ渡るのを待つ ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
+- [ ] SDF-CAM 判断 ／ 自作モデル5点の準備完了、実時間は未計測。修正版の検証（12/26 21時）を待つ。荒取りの質問は12/28頃の予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM 相談役 ／ S15・S16は条件付き合格。リリース検証と権利調査の結果を待つ ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] SDF-CAM データ整備 ／ 図20枚中11枚に部品Aの形状を確認。直しは v0.2.0 の後まで保留なので、それまで待つ ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
+- [ ] SDF-CAM データ整備 ／ TEST01〜04BのSTEPを用意済み（TEST01のアンダーカットは未確認）。開発がコミットするのを待つ ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] SDF-CAM 完了報告 ／ v0.2.0 の下書きに3点反映済み。合否と数字の材料を待つ ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 検証 ／ 部品BをV56iの工具で計算中（17:30頃完了見込み、時間帯不明）。結果を待つ。部品Eは最後の報告で不合格 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] SDF-CAM 開発 ／ SM4を監視中。LM2の計算終了を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM 検証 ／ 部品BのV56i検査が途中。結果を待つ。部品Eは最後の報告で不合格 ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 開発 ／ 作業を実行中。終わるのを待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] SDF-CAM 調査 ／ 5方法の方針を確定（v1.1.0は部品を順に1か所ずつ外す）。特許確認の連絡を待つ ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 
 ## ✅ 完了
