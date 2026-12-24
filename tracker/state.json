@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-24T10:00:00Z",
+  "last_checked": "2026-12-24T11:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -183,10 +183,10 @@
       "updated_at": "2026-12-16T15:15:11.717948Z"
     },
     "session_01CYJnVtzg9QUgJD5jaA3rck": {
-      "title": "🟦 SDF-CAM 開発",
+      "title": "🟥 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
-      "group": "🟦外部待ち",
-      "updated_at": "2026-12-24T09:44:10.045227Z"
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-24T10:56:08.501141Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "✅ SDF-CAM 御用聞き（終了）",
@@ -198,7 +198,7 @@
       "title": "🟦 FLOPテストネット",
       "base_title": "FLOPテストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-24T09:05:59.060815Z"
+      "updated_at": "2026-12-24T10:34:53.039617Z"
     },
     "session_01CYJnVt8C3p8GL5Sxjppeuu": {
       "title": "🟦 SDF-CAM 完了報告",
@@ -207,10 +207,10 @@
       "updated_at": "2026-12-23T13:12:54.829053Z"
     },
     "session_01CYJnVrhTW4ALmZm1ccocFj": {
-      "title": "🟦 SDF-CAM 相談役",
+      "title": "🟥 SDF-CAM 相談役",
       "base_title": "SDF-CAM 相談役",
-      "group": "🟦外部待ち",
-      "updated_at": "2026-12-23T21:28:36.821073Z"
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-24T10:54:21.312029Z"
     },
     "session_01CYJnVumHX85wX1B9uRpjBY": {
       "title": "🟦 SDF-CAM 調査",
@@ -228,19 +228,19 @@
       "title": "🟦 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-24T09:58:51.079502Z"
+      "updated_at": "2026-12-24T10:50:08.729060Z"
     },
     "session_01CYJnVs5bFbjXA7kbU5Babc": {
       "title": "🟦 SDF-CAM 窓口",
       "base_title": "SDF-CAM 窓口",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-24T09:58:55.068867Z"
+      "updated_at": "2026-12-24T10:57:49.826569Z"
     },
     "session_01CYJnVrMD5qc85ghGbPCDKW": {
       "title": "🟦 SDF-CAM データ整備",
       "base_title": "SDF-CAM データ整備",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-24T09:58:57.268831Z"
+      "updated_at": "2026-12-24T10:55:59.103917Z"
     },
     "session_01CYJnVuTaQRvtJEHxbci2Tk": {
       "title": "🟧 作業1 開始準備",
