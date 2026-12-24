@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-24 16:00 UTC
+最終確認: 2026-12-24 17:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -23,7 +23,6 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 
 ## 🟧 手作業
-- [ ] NXCAMオペレーションについて ／ NX 2312 で試験する（M08_setup_1.prt を probe 入りの名前で複製し、probe_write_path.py を2回実行）。_toolpath_probe_out を MyDrive の claudecode/in_nx_custom_toolpath に置いて知らせる ／ https://claude.ai/code/session_01CYJnVr1JG7yzGT5SHMtDxB
 - [ ] 作業1 開始準備 ／ （ded-cam）案内された手順で、ローカルで起動し、設定を埋め、試験片で測って結果を伝える ／ https://claude.ai/code/session_01CYJnVuTaQRvtJEHxbci2Tk
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
 - [ ] バイメタル造形CAM自動化 ／ NX実機で dry_run のまま1回実行し、LAY03〜LAY16 と Cu 14個になるか確かめる。合っていれば dry_run を false にして本実行 ／ https://claude.ai/code/session_012fSWKeX93eEYPqMjqC6evx
@@ -41,16 +40,7 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] SDF-CAM 開発 ／ 作業を実行中。全テストと縦の測定が終わるのを待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
-- [ ] SDF-CAM 相談役 ／ 削り残しの直しはv0.2.1に入れると確定。その対応を待つ。先のv1.2.0ではVERICUTでの検証があなたの作業になる ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] FLOPテストネット ／ cbb12の1回目を実行中。結果の報告を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 窓口 ／ クラウド作業を同時5本に戻し、明朝に稼働を確認する予定。12/26頃に選択画面の試作、12/27昼すぎにv0.2.0の合否、12/31にリリースの予定 ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
-- [ ] SDF-CAM 判断 ／ 作業を実行中。12/27昼頃の検証結果を待つ。荒取りの質問は12/28頃の予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
-- [ ] SDF-CAM データ整備 ／ メーカーの工具データを作成中（MOLDINO EHHBE-TH3は306行で完了、次はEPSB-H/N-TH）。終わるのを待つ ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
-- [ ] SDF-CAM 完了報告 ／ v0.2.0 の下書きに3点反映済み。合否と数字の材料を待つ ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 検証 ／ TEST04A・Bは衝突と食い込み0件。12/25朝に判断から修正版を受け取って検証するのを待つ ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
-- [ ] SDF-CAM 調査 ／ 削り残し量の調査を終え、方針を判断へ送付、文書2件をDriveに保存。次の依頼を待つ ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 
 ## ✅ 完了
 - [x] M05めも ／ A-003はコミット127dd60に含まれ済みで、残りの作業なし ／ https://claude.ai/code/session_01CYJnVtviGdF5vdGCZLEoJF
