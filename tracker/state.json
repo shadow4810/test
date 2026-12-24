@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-24T02:00:00Z",
+  "last_checked": "2026-12-24T03:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -186,7 +186,7 @@
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-24T01:40:16.427155Z"
+      "updated_at": "2026-12-24T02:54:37.460349Z"
     },
     "session_01CYJnVq7LNs7Eo7kZefpexh": {
       "title": "✅ SDF-CAM 御用聞き（終了）",
@@ -222,19 +222,19 @@
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-24T01:40:12.898843Z"
+      "updated_at": "2026-12-24T02:31:00.159251Z"
     },
     "session_01CYJnVujrwXd85uNeyB8nmy": {
       "title": "🟦 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-24T01:40:06.913051Z"
+      "updated_at": "2026-12-24T02:54:26.197131Z"
     },
     "session_01CYJnVs5bFbjXA7kbU5Babc": {
       "title": "🟦 SDF-CAM 窓口",
       "base_title": "SDF-CAM 窓口",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-24T01:31:30.133401Z"
+      "updated_at": "2026-12-24T02:58:58.069737Z"
     },
     "session_01CYJnVrMD5qc85ghGbPCDKW": {
       "title": "🟦 SDF-CAM データ整備",
