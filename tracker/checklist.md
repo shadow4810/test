@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-24 13:00 UTC
+最終確認: 2026-12-24 14:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -42,14 +42,14 @@
 
 ## 🟦 外部待ち
 - [ ] SDF-CAM 開発 ／ 作業を実行中。v0.2.0の修正（12/26 21時まで）を待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
-- [ ] SDF-CAM 相談役 ／ 削り残しの塊ごとの一覧を提案済み。VERICUT・他社CAM・論文の調査結果を待つ ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
+- [ ] SDF-CAM 相談役 ／ 削り残しの直しはv0.2.1に入れると確定。その対応を待つ。先のv1.2.0ではVERICUTでの検証があなたの作業になる ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] FLOPテストネット ／ cbb12の1回目を実行中。結果の報告を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 窓口 ／ 今は対応不要。12/26頃に工具とホルダの選択画面の試作、12/27昼すぎにv0.2.0の合否、12/31にリリースの予定 ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
-- [ ] SDF-CAM 判断 ／ v0.2.0の合格線を決定。開発（12/26 21時まで）と検証（12/27昼頃）を待つ。荒取りの質問は12/28頃の予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
-- [ ] SDF-CAM データ整備 ／ 作業を実行中。終わるのを待つ ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
+- [ ] SDF-CAM 窓口 ／ クラウド作業を同時5本に戻し、明朝に稼働を確認する予定。12/26頃に選択画面の試作、12/27昼すぎにv0.2.0の合否、12/31にリリースの予定 ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
+- [ ] SDF-CAM 判断 ／ クラウドで準備作業5件を追加し、進行中。12/27昼頃の検証結果を待つ。荒取りの質問は12/28頃の予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM データ整備 ／ メーカーの工具データを作成中（MOLDINO EHHBE-TH3は306行で完了、次はEPSB-H/N-TH）。終わるのを待つ ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] SDF-CAM 完了報告 ／ v0.2.0 の下書きに3点反映済み。合否と数字の材料を待つ ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
-- [ ] SDF-CAM 検証 ／ TEST04の練習実行中。修正版の確認は12/25の予定。結果を待つ ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
+- [ ] SDF-CAM 検証 ／ TEST04A・Bは衝突と食い込み0件。12/25朝に判断から修正版を受け取って検証するのを待つ ／ https://claude.ai/code/session_01CYJnVrWzhrNUtiFD59gx5v
 - [ ] SDF-CAM 調査 ／ 削り残し量の調査を終え、方針を判断へ送付、文書2件をDriveに保存。次の依頼を待つ ／ https://claude.ai/code/session_01CYJnVumHX85wX1B9uRpjBY
 
 ## ✅ 完了
