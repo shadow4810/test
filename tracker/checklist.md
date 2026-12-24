@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-24 15:00 UTC
+最終確認: 2026-12-24 16:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -41,11 +41,11 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] SDF-CAM 開発 ／ 部品Bの検査は完了。残りの全テストと縦の測定が終わるのを待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
+- [ ] SDF-CAM 開発 ／ 作業を実行中。全テストと縦の測定が終わるのを待つ ／ https://claude.ai/code/session_01CYJnVtzg9QUgJD5jaA3rck
 - [ ] SDF-CAM 相談役 ／ 削り残しの直しはv0.2.1に入れると確定。その対応を待つ。先のv1.2.0ではVERICUTでの検証があなたの作業になる ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] FLOPテストネット ／ cbb12の1回目を実行中。結果の報告を待つ ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM 窓口 ／ クラウド作業を同時5本に戻し、明朝に稼働を確認する予定。12/26頃に選択画面の試作、12/27昼すぎにv0.2.0の合否、12/31にリリースの予定 ／ https://claude.ai/code/session_01CYJnVs5bFbjXA7kbU5Babc
-- [ ] SDF-CAM 判断 ／ 会社部品を使うテスト6件を自作モデルへ置き換え中。12/27昼頃の検証結果を待つ。荒取りの質問は12/28頃の予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
+- [ ] SDF-CAM 判断 ／ 作業を実行中。12/27昼頃の検証結果を待つ。荒取りの質問は12/28頃の予定 ／ https://claude.ai/code/session_01CYJnVujrwXd85uNeyB8nmy
 - [ ] SDF-CAM データ整備 ／ メーカーの工具データを作成中（MOLDINO EHHBE-TH3は306行で完了、次はEPSB-H/N-TH）。終わるのを待つ ／ https://claude.ai/code/session_01CYJnVrMD5qc85ghGbPCDKW
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 - [ ] SDF-CAM 完了報告 ／ v0.2.0 の下書きに3点反映済み。合否と数字の材料を待つ ／ https://claude.ai/code/session_01CYJnVt8C3p8GL5Sxjppeuu
