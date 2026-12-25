@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-25 11:00 UTC
+最終確認: 2026-12-25 12:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -43,12 +43,12 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] FLOP 相談役 ／ faucet の補充待ち。支払いは停止中で、断られた原因を調査中（最初の1週間の進め方の質問は、回答済みか未確認） ／ https://claude.ai/code/session_01CYJnVqQuojcRw5VYqMyZGz
-- [ ] FLOPテストネット ／ faucet の補充待ち。boarders の空き席を測定中。週次まとめの次回は12/27 10:07 JST ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOP 相談役 ／ faucet の補充（入金）待ち。受け取り処理は修正済みで再試行中。最初の1週間の質問は回答済みか未確認 ／ https://claude.ai/code/session_01CYJnVqQuojcRw5VYqMyZGz
+- [ ] FLOPテストネット ／ faucet の補充待ち（未着）。見張りを張り直し、次の入口通過を追跡中。週次まとめ次回 12/27 10:07 JST ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM 開発 ／ 作業を実行中。内容の報告がまだないので、次の報告を待つ ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
-- [ ] SDF-CAM データ整備 ／ ダイジェットの調査は Chrome の使用が終わるのを待っている。窓口からの通知で再開する ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
+- [ ] SDF-CAM データ整備 ／ 作業を実行中（前回はダイジェット調査が Chrome の使用終了待ち） ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
 - [ ] SDF-CAM 検証 ／ 部品Eの計算は約51%。部品Aの検査も継続中 ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
-- [ ] SDF-CAM 判断 ／ クラウドで計算5本を実行中。12/26朝の検証結果を待つ。v0.2.0は12/31の予定 ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
+- [ ] SDF-CAM 判断 ／ 特許確認は終了。試作3件を順番に進行中。12/26朝の検証結果待ち。v0.2.0は12/31予定 ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
 - [ ] SDF-CAM 調査 ／ 調査を実行中。次の報告を待つ（前回の報告は、SQ1・VL1 の下書き済みと J-PlatPat の検索を続行中） ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
 - [ ] SDF-CAM 完了報告 ／ VERICUT結果用紙にオートディフ設定の表を追加済み。v0.2.0の合格後に材料が届くのを待つ ／ https://claude.ai/code/session_01CYJnVqonxXmYUoDvZEDn9m
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
