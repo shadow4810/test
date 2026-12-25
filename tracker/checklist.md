@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-25 07:00 UTC
+最終確認: 2026-12-25 08:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -44,11 +44,11 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] FLOPテストネット ／ 投稿の手法との比較は完了。15:08（時間帯不明）の lecca 再開後にセッションが残り1本を発射する予定（常駐サービス登録と非公開リポジトリの2つの質問は、回答済みかを確認できていない） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ 作業を実行中。前回の報告では lecca 再開後に残り1本を発射する予定だったので、その結果を待つ（常駐サービス登録と非公開リポジトリの2つの質問は、回答済みかを確認できていない） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM 開発 ／ 作業を実行中。内容の報告がまだないので、次の報告を待つ ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
 - [ ] SDF-CAM データ整備 ／ 工具データの大半は完了。ダイジェットは部品B計算の完了連絡待ち ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
 - [ ] SDF-CAM 検証 ／ 部品Bの計算は完了し干渉0。テストの失敗1件を流し直して原因を確認中なので、結果を待つ ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
-- [ ] SDF-CAM 判断 ／ v0.2.0 の当たり確認はすべて合格。残りの部品と全テストが終わるのを待つ（v0.2.0は12/31の予定） ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
+- [ ] SDF-CAM 判断 ／ 部品Bの2番は計算完了で当たり0件。TEST04B の時間再計測と仮想Rの確認結果を待つ（返信は不要。v0.2.0は12/31の予定） ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
 - [ ] SDF-CAM 調査 ／ J-PlatPat の検索は Chrome が空くのを待っている（16時ごろの予定、時間帯不明） ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
 - [ ] SDF-CAM 完了報告 ／ VERICUT結果用紙にオートディフ設定の表を追加済み。v0.2.0の合格後に材料が届くのを待つ ／ https://claude.ai/code/session_01CYJnVqonxXmYUoDvZEDn9m
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
