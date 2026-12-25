@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-25T18:00:00Z",
+  "last_checked": "2026-12-25T19:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -204,19 +204,19 @@
       "title": "🟦 SDF-CAM 調査",
       "base_title": "SDF-CAM 調査",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-25T17:32:23.997790Z"
+      "updated_at": "2026-12-25T18:26:57.532862Z"
     },
     "session_01CYJnVu7wT8XBki8nH4mvD9": {
       "title": "🟦 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-25T17:50:28.298017Z"
+      "updated_at": "2026-12-25T18:56:13.638164Z"
     },
     "session_01CYJnVuWdxapvEGny3EuhhJ": {
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-25T17:15:18.085686Z"
+      "updated_at": "2026-12-25T18:56:51.628656Z"
     },
     "session_01CYJnVqLRvK78oHoWG35RGt": {
       "title": "🟦 SDF-CAM データ整備",
@@ -228,7 +228,7 @@
       "title": "🟧 SDF-CAM 窓口",
       "base_title": "SDF-CAM 窓口",
       "group": "🟧手作業",
-      "updated_at": "2026-12-25T17:50:42.098246Z"
+      "updated_at": "2026-12-25T18:56:20.016361Z"
     },
     "session_01CYJnVu6VeK3E7afrJAkjWz": {
       "title": "🟧 nx_custom_toolpath",
@@ -237,16 +237,16 @@
       "updated_at": "2026-12-24T20:23:47.709142Z"
     },
     "session_01CYJnVrhTW4ALmZm1ccocFj": {
-      "title": "🟧 SDF-CAM 相談役",
+      "title": "🟥 SDF-CAM 相談役",
       "base_title": "SDF-CAM 相談役",
-      "group": "🟧手作業",
-      "updated_at": "2026-12-25T10:41:16.877551Z"
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-25T18:12:33.391077Z"
     },
     "session_01CYJnVt1RWxcQMFz8h3nQjd": {
       "title": "🟦 FLOPテストネット",
       "base_title": "FLOPテストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-25T17:59:36.455429Z"
+      "updated_at": "2026-12-25T18:24:14.753643Z"
     },
     "session_01CYJnVqQuojcRw5VYqMyZGz": {
       "title": "🟦 FLOP 相談役",
