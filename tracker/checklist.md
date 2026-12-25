@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-25 17:00 UTC
+最終確認: 2026-12-25 18:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -43,13 +43,13 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] SDF-CAM 判断 ／ 2工程の統合で4割短縮。φ2延長など3点をクラウドで測定へ ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
-- [ ] FLOP 相談役 ／ 試し撃ち1本目（6pale・1.26 FLOP）の支払い中。結果を確認予定。最初の1週間の質問は回答済みか未確認 ／ https://claude.ai/code/session_01CYJnVqQuojcRw5VYqMyZGz
-- [ ] FLOPテストネット ／ 作業中。週次まとめ次回 12/27 10:07 JST ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 判断 ／ v0.2.2（シャンク修正）を開発へ依頼済み。v0.2.0の合格後に着手 ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
+- [ ] FLOP 相談役 ／ 試し撃ち1本目は失敗（1.28 FLOPの損）。ループは継続中。最初の1週間の質問は回答済みか未確認 ／ https://claude.ai/code/session_01CYJnVqQuojcRw5VYqMyZGz
+- [ ] FLOPテストネット ／ 兄弟15台の読み取りを再実行中。終わり次第報告。週次まとめ次回 12/27 10:07 JST ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM 開発 ／ 作業中（14:55 UTC時点）。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
 - [ ] SDF-CAM データ整備 ／ 9社目の工具データは完了。V56i・V900の上限XMLはv0.2.0の合否待ち ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
-- [ ] SDF-CAM 検証 ／ 部品Eの時間を測り直し中。終わり次第、合否を出す ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
-- [ ] SDF-CAM 調査 ／ 大きいファイルの読込で計算が停止した件を報告済み。流し直しは検証側の作業 ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
+- [ ] SDF-CAM 検証 ／ 部品Eの比較を継続中。終わり次第、合否を出す ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
+- [ ] SDF-CAM 調査 ／ SH1は線を壁から少し離す案に決定、記録済み。次の調査依頼待ち ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
 - [ ] SDF-CAM 完了報告 ／ VERICUT結果用紙にオートディフ設定の表を追加済み。v0.2.0の合格後に材料が届くのを待つ ／ https://claude.ai/code/session_01CYJnVqonxXmYUoDvZEDn9m
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 
