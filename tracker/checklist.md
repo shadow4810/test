@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-25 04:00 UTC
+最終確認: 2026-12-25 05:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -44,11 +44,11 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] FLOPテストネット ／ lecca の公開オファーが0件で待機中。セッションが再確認と原因調査をする予定（常駐サービス登録と非公開リポジトリの2つの質問は、回答済みかを確認できていない） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ lecca の閉じ直しを15秒おきに再試行中（期限は12/25 14:08 JST）。結果の報告を待つ（常駐サービス登録と非公開リポジトリの2つの質問は、回答済みかを確認できていない） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM 開発 ／ 作業が一区切りついた状態。内容の報告がまだないので、次の報告を待つ ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
 - [ ] SDF-CAM データ整備 ／ 工具データの大半は完了。ダイジェットは部品B計算の完了連絡待ち ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
 - [ ] SDF-CAM 検証 ／ 部品Bの細かい検査を実行中。15:30ごろ（時間帯不明）に終わる見込みで、合否はその後 ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
-- [ ] SDF-CAM 判断 ／ 部品BのNC計算待ち。15:30ごろ（時間帯不明）から首・ホルダの確かめに進む予定。v0.2.0は12/31の予定 ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
+- [ ] SDF-CAM 判断 ／ 谷の削り残し対策で、縦壁の計算時間の増加が2%以内かを確認中。部品BのNC計算後に首・ホルダの確かめへ進む予定。v0.2.0は12/31の予定 ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
 - [ ] SDF-CAM 調査 ／ SQ1のWeb検索は完了。J-PlatPat（特許）の検索は部品B待ち（16時頃、時間帯不明） ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
 - [ ] SDF-CAM 完了報告 ／ VERICUT結果用紙にオートディフ設定の表を追加済み。v0.2.0の合格後に材料が届くのを待つ ／ https://claude.ai/code/session_01CYJnVqonxXmYUoDvZEDn9m
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
