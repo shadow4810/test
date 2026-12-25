@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-25 05:00 UTC
+最終確認: 2026-12-25 06:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -24,7 +24,7 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 
 ## 🟧 手作業
-- [ ] SDF-CAM 窓口 ／ 保留中の2社分のPDFを置いて窓口に声をかける（最新の報告では触れられておらず、置いたかは確認できていない。どの2社か、置き場所は窓口のチャットで確認）。リブ電極と穴のある形の自作モデルも _raw/in/own_models_rib_hole/ に置く（これも置いたかは確認できていない。残り2件は1/5以降）。窓口側では食い込み検査の見落としが見つかり、残りのボール工程を今夕測定する予定 ／ https://claude.ai/code/session_01CYJnVtwPhU118zZsjAZthf
+- [ ] SDF-CAM 窓口 ／ 保留中の2社分のPDFを置いて窓口に声をかける（最新の報告では触れられておらず、置いたかは確認できていない。どの2社か、置き場所は窓口のチャットで確認）。リブ電極と穴のある形の自作モデルも _raw/in/own_models_rib_hole/ に置く（これも置いたかは確認できていない。残り2件は1/5以降）。窓口側では部品Bの検証が食い込み0件で、残りの部品と全テストが進行中 ／ https://claude.ai/code/session_01CYJnVtwPhU118zZsjAZthf
 - [ ] SDF-CAM 相談役 ／ 1/5以降にVERICUT設定とV56iパラメータの確認を行う（窓口に引き渡し済み。自作モデルの配置は窓口の行を参照）。今は窓口へ渡した案について判断の返答待ち ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] nx_custom_toolpath ／ NXで手順1〜4を実行し、_toolpath_probe_out フォルダを送る（旧 NXCAMオペレーションについて の続きとみられる） ／ https://claude.ai/code/session_01CYJnVu6VeK3E7afrJAkjWz
 - [ ] 作業1 開始準備 ／ （ded-cam）案内された手順で、ローカルで起動し、設定を埋め、試験片で測って結果を伝える ／ https://claude.ai/code/session_01CYJnVuTaQRvtJEHxbci2Tk
@@ -44,12 +44,12 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] FLOPテストネット ／ lecca の閉じ直しを15秒おきに再試行中（期限は12/25 14:08 JST）。結果の報告を待つ（常駐サービス登録と非公開リポジトリの2つの質問は、回答済みかを確認できていない） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 開発 ／ 作業が一区切りついた状態。内容の報告がまだないので、次の報告を待つ ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
+- [ ] FLOPテストネット ／ 投稿の手法との比較は完了。15:08（時間帯不明）の lecca 再開後にセッションが残り1本を発射する予定（常駐サービス登録と非公開リポジトリの2つの質問は、回答済みかを確認できていない） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 開発 ／ 作業を実行中。内容の報告がまだないので、次の報告を待つ ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
 - [ ] SDF-CAM データ整備 ／ 工具データの大半は完了。ダイジェットは部品B計算の完了連絡待ち ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
-- [ ] SDF-CAM 検証 ／ 部品Bの細かい検査を実行中。15:30ごろ（時間帯不明）に終わる見込みで、合否はその後 ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
-- [ ] SDF-CAM 判断 ／ 谷の削り残し対策で、縦壁の計算時間の増加が2%以内かを確認中。部品BのNC計算後に首・ホルダの確かめへ進む予定。v0.2.0は12/31の予定 ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
-- [ ] SDF-CAM 調査 ／ SQ1のWeb検索は完了。J-PlatPat（特許）の検索は部品B待ち（16時頃、時間帯不明） ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
+- [ ] SDF-CAM 検証 ／ TEST04A の初回検査は食い込み0・当たり0。全テストが終わるのを待つ ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
+- [ ] SDF-CAM 判断 ／ 工具経路の早期打ち切りを試作中。v0.2.0 の確かめも継続（v0.2.0は12/31の予定） ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
+- [ ] SDF-CAM 調査 ／ J-PlatPat の検索は Chrome が空くのを待っている（16時ごろの予定、時間帯不明） ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
 - [ ] SDF-CAM 完了報告 ／ VERICUT結果用紙にオートディフ設定の表を追加済み。v0.2.0の合格後に材料が届くのを待つ ／ https://claude.ai/code/session_01CYJnVqonxXmYUoDvZEDn9m
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 
