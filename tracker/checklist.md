@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-26 10:00 UTC
+最終確認: 2026-12-26 11:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,6 +8,7 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
+- [ ] FLOPテストネット ／ 質問に答える：「補充が届くまで、6pale に限って残高 15 FLOP まで使ってよいですか？」（週次まとめ次回 12/27 10:07 JST） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
@@ -23,7 +24,7 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 
 ## 🟧 手作業
-- [ ] SDF-CAM 窓口 ／ 削り残り部加工のNC、工具の径とR、設定画面のスクショを SampleSTL/_raw/in/hypermill_corner_nc/ に入れ、TEST04B の確認結果とあわせて伝える（実施済みか未確認）。三叉路の修正は今夜進め、12/29朝に絵が届く予定 ／ https://claude.ai/code/session_01CYJnVtwPhU118zZsjAZthf
+- [ ] SDF-CAM 窓口 ／ 削り残り部加工のNC、工具の径とR、設定画面のスクショを SampleSTL/_raw/in/hypermill_corner_nc/ に入れ、TEST04B の確認結果とあわせて伝える（実施済みか未確認）。12/27に使用量の集計報告、12/29朝に三叉路の絵が届く予定 ／ https://claude.ai/code/session_01CYJnVtwPhU118zZsjAZthf
 - [ ] SDF-CAM 相談役 ／ 1/5以降、VERICUT設定とV56iパラメータを確認する。それまでの作業なし（試作CR2-dをクラウドで計算中、13時半ごろ見込み、時間帯不明。小さい工具の扱いの相談は済んだか未確認） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] SDF-CAM 完了報告 ／ 実機で使う前に、02_説明/v0.2.0 を見てNCの始まりの行を確認する。v0.2.0は治具への当たりを見落とすことがある（「検証」の報告、v0.2.3で修正予定）ので、治具との当たりは別の方法でも確かめる。試用の結果があれば伝える。v0.2.1の説明とv1.1.0のリリースノートは下書き済み（v1.1.0は連絡先・配布物・VERICUT設定の材料待ち） ／ https://claude.ai/code/session_01CYJnVqonxXmYUoDvZEDn9m
 - [ ] nx_custom_toolpath ／ NXで手順1〜4を実行し、_toolpath_probe_out フォルダを送る（旧 NXCAMオペレーションについて の続きとみられる） ／ https://claude.ai/code/session_01CYJnVu6VeK3E7afrJAkjWz
@@ -44,13 +45,12 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] FLOPテストネット ／ 6paleの試し撃ちが+0.66枚で決済。次は23ターンで再挑戦。あなたの作業なし。週次まとめ次回 12/27 10:07 JST ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 判断 ／ 特許文書と指示の整合を確認済み。20:30以降（時間帯不明）の測定結果待ち。あなたの作業なし（φ2の工具で約2mmを一度に削る行がv0.2.0からあるとの報告あり。実機で使う前は注意） ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
+- [ ] SDF-CAM 判断 ／ 隅は等高線で削る方針に決定。今夜試作し、朝に図が出る予定。あなたの作業なし（φ2の工具で約2mmを一度に削る行がv0.2.0からあるとの報告あり。実機で使う前は注意） ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
 - [ ] FLOP 相談役 ／ 6paleの1本が決済済みで、次の1本が稼働中（01:04 UTC時点）。見張りの確認を継続。最初の1週間の質問は回答済みか未確認 ／ https://claude.ai/code/session_01CYJnVqQuojcRw5VYqMyZGz
-- [ ] SDF-CAM 開発 ／ 作業中（09:59 UTC時点）。あなたの作業は確認できていない ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
+- [ ] SDF-CAM 開発 ／ 作業中（10:59 UTC時点）。あなたの作業は確認できていない ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
 - [ ] SDF-CAM データ整備 ／ ライセンス照合11件を報告済み。v0.2.1の検証後に形状を追記する。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
-- [ ] SDF-CAM 検証 ／ v0.2.1の検証を継続中（計算枠は12/27昼まで使用、時間帯不明）。v0.2.0は治具8組で治具への当たりを検出できず、v0.2.3で修正予定。実機での再起動確認は未実施。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
-- [ ] SDF-CAM 調査 ／ 作業中（09:59 UTC時点）。あなたの作業は確認できていない ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
+- [ ] SDF-CAM 検証 ／ v0.2.1は画面の通し試験を全て通過し、TEST04Aを計算中（計算枠は12/27昼まで、時間帯不明）。v0.2.0は治具8組で治具への当たりを検出できず、v0.2.3で修正予定。実機での再起動確認は未実施。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
+- [ ] SDF-CAM 調査 ／ 調査(b)は完了。(c)の特許検索は、開発からのChrome使用許可待ち。あなたへの依頼は出ていない ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 
 ## ✅ 完了
