@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-26T14:00:00Z",
+  "last_checked": "2026-12-26T15:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -210,13 +210,13 @@
       "title": "🟦 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-26T13:09:53.454853Z"
+      "updated_at": "2026-12-26T14:40:46.942369Z"
     },
     "session_01CYJnVuWdxapvEGny3EuhhJ": {
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-26T13:50:29.653468Z"
+      "updated_at": "2026-12-26T14:45:30.357608Z"
     },
     "session_01CYJnVqLRvK78oHoWG35RGt": {
       "title": "🟦 SDF-CAM データ整備",
@@ -228,7 +228,7 @@
       "title": "🟧 SDF-CAM 窓口",
       "base_title": "SDF-CAM 窓口",
       "group": "🟧手作業",
-      "updated_at": "2026-12-26T13:45:06.541825Z"
+      "updated_at": "2026-12-26T14:36:18.984980Z"
     },
     "session_01CYJnVu6VeK3E7afrJAkjWz": {
       "title": "🟧 nx_custom_toolpath",
