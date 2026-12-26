@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-26T17:00:00Z",
+  "last_checked": "2026-12-26T18:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -210,7 +210,7 @@
       "title": "🟦 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-26T16:51:02.118605Z"
+      "updated_at": "2026-12-26T17:57:02.130693Z"
     },
     "session_01CYJnVuWdxapvEGny3EuhhJ": {
       "title": "🟦 SDF-CAM 検証",
@@ -246,7 +246,7 @@
       "title": "🟥 FLOPテストネット",
       "base_title": "FLOPテストネット",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-26T16:53:39.872197Z"
+      "updated_at": "2026-12-26T17:41:50.185923Z"
     },
     "session_01CYJnVqQuojcRw5VYqMyZGz": {
       "title": "🟥 FLOP 相談役",
