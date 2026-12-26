@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-26 15:00 UTC
+最終確認: 2026-12-26 16:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,7 +8,7 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
-- [ ] FLOPテストネット ／ 閉じ直しの試験をしてよいか、systemd へ切り替えてよいかに答える。週次まとめ次回 12/27 10:07 JST ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ 閉じ直しの試験をしてよいか、systemd へ切り替えてよいかに答える。週次まとめ次回 12/27 10:07 JST （15:59 UTC時点で作業中。質問に回答済みかは未確認のため判断待ちのまま） ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] FLOP 相談役 ／ (1) 「FLOPテストネット」の画面で、閉じ直し試験をしてよいか答える（3silverで試してよいかも）。(2) 端末停止の通知をGoogleで設定し、メールが届いたら知らせる ／ https://claude.ai/code/session_01CYJnVqQuojcRw5VYqMyZGz
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
@@ -46,10 +46,10 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] SDF-CAM 判断 ／ 版を入れ替えた後に古い計算が残る不具合を確認し、v0.2.3の冒頭で修正予定。シャンク干渉の重なり0を確認。隅取りの試作は12/27朝に報告予定（時間帯不明）。あなたの作業なし（φ2の工具で約2mmを一度に削る行がv0.2.0からあるとの報告あり。実機で使う前は注意） ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
-- [ ] SDF-CAM 開発 ／ 作業中（14:59 UTC時点）。報告の要約がなく、内容は未確認。あなたの作業は確認できていない ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
+- [ ] SDF-CAM 判断 ／ 版を入れ替えた後に古い計算が残る不具合を確認し、v0.2.3の冒頭で修正予定。シャンク干渉の重なり0を確認。STLの面の分け方の違いで隅取りが1本増えるため、判定規則を自作モデルで測定中。隅取りの試作は12/27朝に報告予定（時間帯不明）。あなたの作業なし（φ2の工具で約2mmを一度に削る行がv0.2.0からあるとの報告あり。実機で使う前は注意） ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
+- [ ] SDF-CAM 開発 ／ 15:58 UTCに更新あり、いまは停止中。報告の要約がなく、内容は未確認。あなたの作業は確認できていない ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
 - [ ] SDF-CAM データ整備 ／ 導入手順書の点検結果30件を窓口へ送付済み。v0.2.1の合格待ち。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
-- [ ] SDF-CAM 検証 ／ v0.2.1の検証を継続中で、部品Fを計算中。TEST02の検査はメモリ不足で止まり、流し直し中（計算枠は12/27昼まで、時間帯不明）。v0.2.0は治具8組で治具への当たりを検出できず、v0.2.3で修正予定。実機での再起動確認は未実施。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
+- [ ] SDF-CAM 検証 ／ v0.2.1の検証を継続中で、部品Fを計算中。TEST02はメモリ不足で止まったため再検査中（計算枠は12/27昼まで、時間帯不明）。v0.2.0は治具8組で治具への当たりを検出できず、v0.2.3で修正予定。実機での再起動確認は未実施。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
 - [ ] SDF-CAM 調査 ／ 傾いた溝は一方向で削る方針に決定し、特許資料に2件追記済み。次はv1.1.0配布前の特許比較で、時期は「判断」が知らせる。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 
