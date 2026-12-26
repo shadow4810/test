@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-26 03:00 UTC
+最終確認: 2026-12-26 04:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -23,7 +23,7 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 
 ## 🟧 手作業
-- [ ] SDF-CAM 窓口 ／ 削り残り部加工のNC、工具の径とR、設定画面のスクショを SampleSTL/_raw/in/hypermill_corner_nc/ に入れ、TEST04B の確認結果とあわせて伝える（実施済みか未確認）。窓口側はv0.2.1の全テスト中（12:40頃まで、時間帯不明）で、シャンクの直しも最終テスト中 ／ https://claude.ai/code/session_01CYJnVtwPhU118zZsjAZthf
+- [ ] SDF-CAM 窓口 ／ 削り残り部加工のNC、工具の径とR、設定画面のスクショを SampleSTL/_raw/in/hypermill_corner_nc/ に入れ、TEST04B の確認結果とあわせて伝える（実施済みか未確認）。窓口側の計算は、TEST02が34分・当たり0で条件を満たし、TEST01は3時間で終わらず試作中、TEST03は未計測 ／ https://claude.ai/code/session_01CYJnVtwPhU118zZsjAZthf
 - [ ] SDF-CAM 相談役 ／ 1/5以降、VERICUT設定とV56iパラメータを確認する。それまでの作業なし（試作CR2-dをクラウドで計算中、13時半ごろ見込み、時間帯不明。小さい工具の扱いの相談は済んだか未確認） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] SDF-CAM 完了報告 ／ v0.2.0の説明書は完了版（12/26完了と記載）に修正済み。実機で使う前に、02_説明/v0.2.0 を見てNCの始まりの行を確認する。v0.2.0は治具への当たりを見落とすことがある（「検証」の報告、v0.2.3で修正予定）ので、治具との当たりは別の方法でも確かめる。試用の結果があれば伝える ／ https://claude.ai/code/session_01CYJnVqonxXmYUoDvZEDn9m
 - [ ] nx_custom_toolpath ／ NXで手順1〜4を実行し、_toolpath_probe_out フォルダを送る（旧 NXCAMオペレーションについて の続きとみられる） ／ https://claude.ai/code/session_01CYJnVu6VeK3E7afrJAkjWz
@@ -44,10 +44,10 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] FLOPテストネット ／ faucetの渋滞で入金待ち。同じ申込番号で継続中（02:53 UTC時点）。6paleの枠を合計16 FLOPにする質問は、回答済みか未確認。週次まとめ次回 12/27 10:07 JST ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] FLOPテストネット ／ 6paleとleccaで効率を検証中。ターンを1段ずつ上げている（03:31 UTC時点で19）。6paleの枠を合計16 FLOPにする質問は、回答済みか未確認。週次まとめ次回 12/27 10:07 JST ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
 - [ ] SDF-CAM 判断 ／ シャンクの当たりは解消。隙間0.1mmでの加工時間を計測中（14時頃まで、時間帯不明）。v1.1.0の前に、仕上げ工具を残る厚さで選ぶ直しを入れる。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
 - [ ] FLOP 相談役 ／ 6paleの1本が決済済みで、次の1本が稼働中（01:04 UTC時点）。見張りの確認を継続。最初の1週間の質問は回答済みか未確認 ／ https://claude.ai/code/session_01CYJnVqQuojcRw5VYqMyZGz
-- [ ] SDF-CAM 開発 ／ 作業中（02:59 UTC時点）。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
+- [ ] SDF-CAM 開発 ／ 作業中（03:59 UTC時点）。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
 - [ ] SDF-CAM データ整備 ／ V56iとV900の回転・送り上限をXMLに記入済み。開発のコミットと読み込み実装（TS1）待ち ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
 - [ ] SDF-CAM 検証 ／ v0.2.0は治具8組で治具への当たりを検出できず、製品の検査も一部を見落とすと確認。v0.2.3で修正予定で、次の候補版待ち。実機での再起動確認は未実施。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
 - [ ] SDF-CAM 調査 ／ SQ1の特許確認は12/25の判断（記録を残して進める）で終了。v1.1.0の権利の引き直しは「判断」から連絡が来たら始める。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
