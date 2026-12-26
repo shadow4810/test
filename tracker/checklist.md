@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-26 00:00 UTC
+最終確認: 2026-12-26 01:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,7 +8,6 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
-- [ ] SDF-CAM 窓口 ／ 確認か許可を待って停止中（内容は外から読めない）。開いて答える。別件: 削り残り部加工のNC、工具の径とR、設定画面のスクショを SampleSTL/_raw/in/hypermill_corner_nc/ に入れ、TEST04B の確認結果とあわせて伝える（実施済みか未確認） ／ https://claude.ai/code/session_01CYJnVtwPhU118zZsjAZthf
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
@@ -24,8 +23,9 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 
 ## 🟧 手作業
+- [ ] SDF-CAM 窓口 ／ 削り残り部加工のNC、工具の径とR、設定画面のスクショを SampleSTL/_raw/in/hypermill_corner_nc/ に入れ、TEST04B の確認結果とあわせて伝える（実施済みか未確認）。ディスクの空きは19GBに回復 ／ https://claude.ai/code/session_01CYJnVtwPhU118zZsjAZthf
 - [ ] SDF-CAM 相談役 ／ 1/5以降、VERICUT設定とV56iパラメータを確認する。それまでの作業なし（シャンクと隅取りの方針は窓口へ渡し済み。小さい工具の扱いの相談は済んだか未確認） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
-- [ ] SDF-CAM 完了報告 ／ v0.2.0の説明書は完了版（12/26完了と記載）に修正済み。実機で使う前に、02_説明/v0.2.0 を見てNCの始まりの行を確認する。試用の結果があれば伝える ／ https://claude.ai/code/session_01CYJnVqonxXmYUoDvZEDn9m
+- [ ] SDF-CAM 完了報告 ／ v0.2.0の説明書は完了版（12/26完了と記載）に修正済み。実機で使う前に、02_説明/v0.2.0 を見てNCの始まりの行を確認する。v0.2.0は治具への当たりを見落とすことがある（「検証」の報告、v0.2.3で修正予定）ので、治具との当たりは別の方法でも確かめる。試用の結果があれば伝える ／ https://claude.ai/code/session_01CYJnVqonxXmYUoDvZEDn9m
 - [ ] nx_custom_toolpath ／ NXで手順1〜4を実行し、_toolpath_probe_out フォルダを送る（旧 NXCAMオペレーションについて の続きとみられる） ／ https://claude.ai/code/session_01CYJnVu6VeK3E7afrJAkjWz
 - [ ] 作業1 開始準備 ／ （ded-cam）案内された手順で、ローカルで起動し、設定を埋め、試験片で測って結果を伝える ／ https://claude.ai/code/session_01CYJnVuTaQRvtJEHxbci2Tk
 - [ ] リモートでCopilot操作 ／ チャットの読み取りと要約は完了。aaaa.vbとbbbb.vbはMicrosoftのサインインで止まったので、Copilotの画面から自分でダウンロードする ／ https://claude.ai/code/session_01CYJnVudUiGnto6nDc3dBFY
@@ -44,13 +44,13 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] FLOPテストネット ／ 作業中（23:59 UTC時点）。6paleの枠を合計16 FLOPにする質問は、回答済みか未確認。週次まとめ次回 12/27 10:07 JST ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 判断 ／ 隅取りの新しい並びの試作で、クラウド計算待ち（23:46 UTC時点で約4時間）。v1.1.0の配布前に古い計算部品を使わない仕組みも入れる。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
+- [ ] FLOPテストネット ／ 作業中（00:59 UTC時点）。6paleの枠を合計16 FLOPにする質問は、回答済みか未確認。週次まとめ次回 12/27 10:07 JST ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
+- [ ] SDF-CAM 判断 ／ 仕上げ工具を残る厚さで自動選択する直しを、v1.1.0の前に入れると決定（付属工具は幅3mm未満の溝に入らなくなる）。隅取りの試作のクラウド計算は、終わったか未確認。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
 - [ ] FLOP 相談役 ／ 新版で6paleの席待ち（07:24〜、時間帯不明）。今夜も再確認の予定。最初の1週間の質問は回答済みか未確認 ／ https://claude.ai/code/session_01CYJnVqQuojcRw5VYqMyZGz
-- [ ] SDF-CAM 開発 ／ 作業中（23:59 UTC時点）。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
+- [ ] SDF-CAM 開発 ／ 00:58 UTCに作業が一区切り。内容の要約がまだ出ておらず、結果は未確認（次回読み直す） ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
 - [ ] SDF-CAM データ整備 ／ V56iとV900の回転・送り上限をXMLに記入済み。開発のコミットと読み込み実装（TS1）待ち ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
-- [ ] SDF-CAM 検証 ／ 作業中（23:59 UTC時点）。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
-- [ ] SDF-CAM 調査 ／ 隅取りの新しい並び（CR2-d）を試作中。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
+- [ ] SDF-CAM 検証 ／ v0.2.0は治具8組で治具への当たりを検出できず、製品の検査も一部を見落とすと確認。v0.2.3で修正予定で、次の候補版待ち。実機での再起動確認は未実施。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
+- [ ] SDF-CAM 調査 ／ SQ1の特許確認は12/25の判断（記録を残して進める）で終了。v1.1.0の権利の引き直しは「判断」から連絡が来たら始める。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 
 ## ✅ 完了
