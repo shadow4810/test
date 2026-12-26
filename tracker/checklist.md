@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-26 12:00 UTC
+最終確認: 2026-12-26 13:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -46,11 +46,11 @@
 
 ## 🟦 外部待ち
 - [ ] FLOPテストネット ／ 6paleの上限を導入済み。公式APIの不調で残高の確認待ち、再試行予定。あなたの作業なし。週次まとめ次回 12/27 10:07 JST ／ https://claude.ai/code/session_01CYJnVt1RWxcQMFz8h3nQjd
-- [ ] SDF-CAM 判断 ／ 突き仕上げの床の浮きは40mmまで修正し、v1.1.0へ回す。朝に図が出る予定。あなたの作業なし（φ2の工具で約2mmを一度に削る行がv0.2.0からあるとの報告あり。実機で使う前は注意） ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
-- [ ] SDF-CAM 開発 ／ 11:42 UTCに一区切り。報告の要約がなく、内容は未確認。あなたの作業は確認できていない ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
+- [ ] SDF-CAM 判断 ／ 特許確認は完了予定（12/26夜）、溝の試作を12/27午前に開始予定（時間帯不明）。あなたの作業なし（φ2の工具で約2mmを一度に削る行がv0.2.0からあるとの報告あり。実機で使う前は注意） ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
+- [ ] SDF-CAM 開発 ／ 12:59 UTCに一区切り。報告の要約がなく、内容は未確認。あなたの作業は確認できていない ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
 - [ ] SDF-CAM データ整備 ／ 導入手順書の点検結果30件を窓口へ送付済み。v0.2.1の合格待ち。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
-- [ ] SDF-CAM 検証 ／ v0.2.1の検証を継続中で、部品Aを工具データで計算中（計算枠は12/27昼まで、時間帯不明）。v0.2.0は治具8組で治具への当たりを検出できず、v0.2.3で修正予定。実機での再起動確認は未実施。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
-- [ ] SDF-CAM 調査 ／ 作業中（11:59 UTC時点）。あなたの作業は確認できていない ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
+- [ ] SDF-CAM 検証 ／ v0.2.1の検証を継続中で、TEST02を計算中。残りは部品F・E・B（計算枠は12/27昼まで、時間帯不明）。v0.2.0は治具8組で治具への当たりを検出できず、v0.2.3で修正予定。実機での再起動確認は未実施。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
+- [ ] SDF-CAM 調査 ／ 傾いた溝は一方向で削る方針に決定し、特許資料に2件追記済み。次はv1.1.0配布前の特許比較で、時期は「判断」が知らせる。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
 - [ ] EPXgen予備 ／ （アーカイブ済みの同名セッションを引き継いだ新しいセッション）以前は外部待ちに分類していた。まだ新しい報告はない。相手からの回答を待つ ／ https://claude.ai/code/session_01CYJnVtoPyzhGyXoPg1Ufst
 
 ## ✅ 完了
