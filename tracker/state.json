@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-26T21:00:00Z",
+  "last_checked": "2026-12-26T22:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -198,19 +198,19 @@
       "title": "🟧 SDF-CAM 完了報告",
       "base_title": "SDF-CAM 完了報告",
       "group": "🟧手作業",
-      "updated_at": "2026-12-26T12:18:59.259625Z"
+      "updated_at": "2026-12-26T21:54:13.357543Z"
     },
     "session_01CYJnVsZfxmoZyHPV49YADs": {
       "title": "🟦 SDF-CAM 調査",
       "base_title": "SDF-CAM 調査",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-26T13:47:10.455446Z"
+      "updated_at": "2026-12-26T21:48:42.719448Z"
     },
     "session_01CYJnVu7wT8XBki8nH4mvD9": {
       "title": "🟦 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-26T20:58:07.296146Z"
+      "updated_at": "2026-12-26T21:53:45.993939Z"
     },
     "session_01CYJnVuWdxapvEGny3EuhhJ": {
       "title": "🟦 SDF-CAM 検証",
@@ -222,13 +222,13 @@
       "title": "🟦 SDF-CAM データ整備",
       "base_title": "SDF-CAM データ整備",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-26T12:18:35.447318Z"
+      "updated_at": "2026-12-26T21:55:03.807240Z"
     },
     "session_01CYJnVtwPhU118zZsjAZthf": {
-      "title": "🟥 SDF-CAM 窓口",
+      "title": "🟧 SDF-CAM 窓口",
       "base_title": "SDF-CAM 窓口",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-12-26T20:18:20.741933Z"
+      "group": "🟧手作業",
+      "updated_at": "2026-12-26T21:54:13.073668Z"
     },
     "session_01CYJnVu6VeK3E7afrJAkjWz": {
       "title": "🟧 nx_custom_toolpath",
@@ -246,13 +246,13 @@
       "title": "🟥 FLOPテストネット",
       "base_title": "FLOPテストネット",
       "group": "🟥判断待ち",
-      "updated_at": "2026-12-26T20:19:22.341248Z"
+      "updated_at": "2026-12-26T21:47:04.721707Z"
     },
     "session_01CYJnVqQuojcRw5VYqMyZGz": {
-      "title": "🟥 FLOP 相談役",
+      "title": "🟧 FLOP 相談役",
       "base_title": "FLOP 相談役",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-12-26T18:44:35.772750Z"
+      "group": "🟧手作業",
+      "updated_at": "2026-12-26T21:56:59.167317Z"
     },
     "session_01CYJnVt3SZWP8K6VmwWecwF": {
       "title": "🟦 SDF-CAM 開発",
