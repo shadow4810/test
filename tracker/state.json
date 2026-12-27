@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-26T23:00:00Z",
+  "last_checked": "2026-12-27T00:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -198,25 +198,25 @@
       "title": "🟧 SDF-CAM 完了報告",
       "base_title": "SDF-CAM 完了報告",
       "group": "🟧手作業",
-      "updated_at": "2026-12-26T22:48:39.050446Z"
+      "updated_at": "2026-12-26T23:59:34.712843Z"
     },
     "session_01CYJnVsZfxmoZyHPV49YADs": {
       "title": "🟦 SDF-CAM 調査",
       "base_title": "SDF-CAM 調査",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-26T22:55:10.841816Z"
+      "updated_at": "2026-12-26T23:55:18.047534Z"
     },
     "session_01CYJnVu7wT8XBki8nH4mvD9": {
       "title": "🟦 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-26T22:22:28.798444Z"
+      "updated_at": "2026-12-26T23:57:37.432956Z"
     },
     "session_01CYJnVuWdxapvEGny3EuhhJ": {
       "title": "🟦 SDF-CAM 検証",
       "base_title": "SDF-CAM 検証",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-26T19:45:38.249447Z"
+      "updated_at": "2026-12-26T23:36:47.265827Z"
     },
     "session_01CYJnVqLRvK78oHoWG35RGt": {
       "title": "🟦 SDF-CAM データ整備",
@@ -228,7 +228,7 @@
       "title": "🟧 SDF-CAM 窓口",
       "base_title": "SDF-CAM 窓口",
       "group": "🟧手作業",
-      "updated_at": "2026-12-26T22:22:18.559164Z"
+      "updated_at": "2026-12-26T23:59:34.820280Z"
     },
     "session_01CYJnVu6VeK3E7afrJAkjWz": {
       "title": "🟧 nx_custom_toolpath",
@@ -240,13 +240,13 @@
       "title": "🟧 SDF-CAM 相談役",
       "base_title": "SDF-CAM 相談役",
       "group": "🟧手作業",
-      "updated_at": "2026-12-26T02:52:01.955722Z"
+      "updated_at": "2026-12-26T23:48:10.224794Z"
     },
     "session_01CYJnVt1RWxcQMFz8h3nQjd": {
       "title": "🟦 FLOPテストネット",
       "base_title": "FLOPテストネット",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-26T22:36:29.087978Z"
+      "updated_at": "2026-12-26T23:51:03.541236Z"
     },
     "session_01CYJnVqQuojcRw5VYqMyZGz": {
       "title": "🟧 FLOP 相談役",
