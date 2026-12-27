@@ -1,6 +1,6 @@
 # Claude セッション進捗チェックリスト
 
-最終確認: 2026-12-27 22:00 UTC
+最終確認: 2026-12-27 23:00 UTC
 区分はセッション名の頭の絵文字で表示（🟥 / 🟧 / 🟦 / ✅）。✅ は仕事全体が終わったものだけ
 
 ## ⏰ 期限が近いもの
@@ -8,7 +8,6 @@
 - [ ] 11/9 EDU00001 の M09 実践（PT など）／ 割り付け案はチェックリストに反映済み。当日実施し、終わったら結果を「M09実践形式まとめ」に伝える ／ https://claude.ai/code/session_01CYJnVugiBUHase4M39htmJ
 
 ## 🟥 判断待ち
-- [ ] SDF-CAM 完了報告 ／ 開いて、狭い深い溝の粗加工が消える不具合の直しをv0.2.2に入れるかに答える（「SDF-CAM 判断」が決める話の可能性あり）。ほかに実機の前のv0.2.1の確認が残る ／ https://claude.ai/code/session_01CYJnVqonxXmYUoDvZEDn9m
 - [ ] EDU00002実施記録 ／ overview §7.4への追記と台本などのコミット（127dd60）は済んだ。OJT2026への申し送りが要るか決め、M06とM07をどう進めるか伝える ／ https://claude.ai/code/session_01CYJnVr7BDv593UeaZZsLpz
 - [ ] EDU00002準備 ／ M00〜M05 の抜粋時間割を1ファイルで受け取った（リポジトリには未保存）。内容を確認し、旧一体版 script_short_course_m00_m07.md をどうするか決める（M06〜M07 は未着手） ／ https://claude.ai/code/session_01CYJnVuo7eUV5paETemqMBq
 - [ ] DED造形のスパッタ過多不具合 ／ 提示された条件案（1.6mm: LPC 1000→550W、目標面積2500、IPTC (250,900,300) 毎層／薄壁は 3mm・1.6mm 案）と試し手順を見て、試すか決める（調査メモ §5.1/5.2 は未コミット） ／ https://claude.ai/code/session_01CYJnVrhM3Z3WA1AiuVJei2
@@ -24,8 +23,9 @@
 - [ ] M08実践形式まとめ ／ 進める順番の案が出た：①日程ずれの記録 ②講義進行資料 script_m08 の作成（期限超過）③S2 の実施と記録 ④押印 PDF の SharePoint 格納確認。この順で着手してよいか指示する ／ https://claude.ai/code/session_01CYJnVqu5iYU5Hbdrw9RY64
 
 ## 🟧 手作業
-- [ ] SDF-CAM 窓口 ／ 削り残り部加工のNC、工具の径とR、設定画面のスクショを SampleSTL/_raw/in/hypermill_corner_nc/ に入れ、TEST04B の確認結果とあわせて伝える（実施済みか未確認）。12/27 05:00 UTCの質問は記録から消えて作業が進んでいる（答えたかは未確認）。v0.2.1は条件付き合格（「検証」の報告、条件5件）。削除候補は35件・約17GB。v0.2.2の狭い溝の粗加工を修正中。隅取り線のカクつき修正をv1.2.0の完了条件に追加。12/27に使用量の集計報告、12/29朝に三叉路の絵が届く予定 ／ https://claude.ai/code/session_01CYJnVtwPhU118zZsjAZthf
-- [ ] FLOP 相談役 ／ 端末停止の通知をGoogleで設定し、メールが届いたら知らせる（済んだか未確認）。0silverの追加は取りやめ、今夜は待機して明日再判断の予定 ／ https://claude.ai/code/session_01CYJnVqQuojcRw5VYqMyZGz
+- [ ] SDF-CAM 完了報告 ／ 実機で使う前に、v0.2.1の説明（02_説明）を見てNCの始まりの行を確認し、治具との当たりは別の方法でも確かめる（治具の当たりの見落としはv0.2.3で修正予定）。試用の結果があれば伝える。狭い深い溝の直しをv0.2.2に入れるかの質問は要約から消えた（回答済みかは未確認）。隅取りの試作CR2-xを「開発の記録_YWT」に追記済み（製品未反映、合否なし） ／ https://claude.ai/code/session_01CYJnVqonxXmYUoDvZEDn9m
+- [ ] SDF-CAM 窓口 ／ 削り残り部加工のNC、工具の径とR、設定画面のスクショを SampleSTL/_raw/in/hypermill_corner_nc/ に入れ、TEST04B の確認結果とあわせて伝える（実施済みか未確認）。12/27 05:00 UTCの質問は記録から消えて作業が進んでいる（答えたかは未確認）。v0.2.1は条件付き合格（「検証」の報告、条件5件）。削除候補は35件・約17GB。v0.2.2は既知の不具合付きで「検証」へ回す方針。切削計算の差を調査中。隅取り線のカクつき修正をv1.2.0の完了条件に追加。12/27に使用量の集計報告、12/29朝に三叉路の絵が届く予定 ／ https://claude.ai/code/session_01CYJnVtwPhU118zZsjAZthf
+- [ ] FLOP 相談役 ／ 端末停止の通知をGoogleで設定し、メールが届いたら知らせる（済んだか未確認）。#4279に投稿済みで、残高と朝の改善案を見張り中 ／ https://claude.ai/code/session_01CYJnVqQuojcRw5VYqMyZGz
 - [ ] SDF-CAM 相談役 ／ 1/5以降、VERICUT設定とV56iパラメータを確認する。使用量のリセット（月曜）の後に、再集計を見て、相談役のモデルを Fable に戻すか Opus のままにするか決める（試作CR2-dをクラウドで計算中、13時半ごろ見込み、時間帯不明。小さい工具の扱いの相談は済んだか未確認） ／ https://claude.ai/code/session_01CYJnVrhTW4ALmZm1ccocFj
 - [ ] nx_custom_toolpath ／ NXで手順1〜4を実行し、_toolpath_probe_out フォルダを送る（旧 NXCAMオペレーションについて の続きとみられる） ／ https://claude.ai/code/session_01CYJnVu6VeK3E7afrJAkjWz
 - [ ] 作業1 開始準備 ／ （ded-cam）案内された手順で、ローカルで起動し、設定を埋め、試験片で測って結果を伝える ／ https://claude.ai/code/session_01CYJnVuTaQRvtJEHxbci2Tk
@@ -45,8 +45,8 @@
 - [ ] Lasertec65 資料の自動参照 ／ 資料を _inbox/ に入れて「取り込んで」と頼めば、仕分け・重複除去・目次追記まで Claude が行う。資料を _inbox/ に入れて依頼する（削除は手動） ／ https://claude.ai/code/session_01CYJnVsKKzkipJPLEnaJQBT
 
 ## 🟦 外部待ち
-- [ ] SDF-CAM 判断 ／ 回答不要（等高線の4か所の質問は要約から消えた。回答済みかは未確認）。隅取り線の角のカクつきをv1.2.0で直す予定で、前後の絵を提示する予定。実機で使う前は注意（φ2の工具で約2mmを一度に削る行がv0.2.0からあるとの報告あり） ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
-- [ ] SDF-CAM 開発 ／ 12/27 21:56 UTCに更新あり、実行中。報告の要約がなく、内容は未確認。あなたの作業は確認できていない ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
+- [ ] SDF-CAM 判断 ／ 回答不要（等高線の4か所の質問は要約から消えた。回答済みかは未確認）。v0.2.2の全テストを実行中で、TEST03の2面は既知の不具合として記載。隅取り線の角のカクつきをv1.2.0で直す予定で、前後の絵を提示する予定。実機で使う前は注意（φ2の工具で約2mmを一度に削る行がv0.2.0からあるとの報告あり） ／ https://claude.ai/code/session_01CYJnVu7wT8XBki8nH4mvD9
+- [ ] SDF-CAM 開発 ／ 12/27 22:48 UTCに更新あり、実行中。報告の要約がなく、内容は未確認。あなたの作業は確認できていない ／ https://claude.ai/code/session_01CYJnVt3SZWP8K6VmwWecwF
 - [ ] SDF-CAM データ整備 ／ 組選択画面のシンプル案の見本4枚を SampleSTL/_raw/check/combo_simple/ に作成済み。凹みの一覧を作成し窓口へ報告済み。導入手順書の点検結果30件を窓口へ送付済み。削除してよい古いファイル35件・約17GBの一覧を確定（未削除、判断は「窓口」がまとめる）。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVqLRvK78oHoWG35RGt
 - [ ] SDF-CAM 検証 ／ v0.2.1は条件付き合格（条件5件、中身は要約にない）。v0.2.2の候補は12/28夕〜12/30朝の見込みで、「開発」の修正待ち。v0.2.0は治具8組で治具への当たりを検出できず、v0.2.3で修正予定。実機での再起動確認は未実施。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVuWdxapvEGny3EuhhJ
 - [ ] SDF-CAM 調査 ／ 浅い段の水平削り案を採用し、試作を「開発」に依頼済み（12/31夜の見込み、時間帯不明）。J-PlatPatでの権利確認は済んだか未確認。傾いた溝は一方向で削る方針に決定し、特許資料に2件追記済み。粗加工の戻りの早送り調査は報告済み（現場の送り値は未確認）。次のv1.1.0配布前の特許比較の時期は「判断」が知らせる。あなたの作業なし ／ https://claude.ai/code/session_01CYJnVsZfxmoZyHPV49YADs
