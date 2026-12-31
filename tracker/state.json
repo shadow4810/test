@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-31T14:00:00Z",
+  "last_checked": "2026-12-31T19:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -198,7 +198,7 @@
       "title": "🟧 SDF-CAM 完了報告",
       "base_title": "SDF-CAM 完了報告",
       "group": "🟧手作業",
-      "updated_at": "2026-12-31T12:29:30.019623Z"
+      "updated_at": "2026-12-31T18:14:14.710884Z"
     },
     "session_01CYJnVsZfxmoZyHPV49YADs": {
       "title": "🟦 SDF-CAM 調査",
@@ -210,7 +210,7 @@
       "title": "🟧 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
       "group": "🟧手作業",
-      "updated_at": "2026-12-31T12:17:07.182769Z"
+      "updated_at": "2026-12-31T18:53:06.735627Z"
     },
     "session_01CYJnVuWdxapvEGny3EuhhJ": {
       "title": "🟦 SDF-CAM 検証",
@@ -228,7 +228,7 @@
       "title": "🟧 SDF-CAM 窓口",
       "base_title": "SDF-CAM 窓口",
       "group": "🟧手作業",
-      "updated_at": "2026-12-31T11:18:37.761263Z"
+      "updated_at": "2026-12-31T18:53:12.994601Z"
     },
     "session_01CYJnVu6VeK3E7afrJAkjWz": {
       "title": "🟧 nx_custom_toolpath",
@@ -243,16 +243,16 @@
       "updated_at": "2026-12-31T03:18:20.978282Z"
     },
     "session_01CYJnVqQuojcRw5VYqMyZGz": {
-      "title": "🟧 FLOP 相談役",
+      "title": "🟥 FLOP 相談役",
       "base_title": "FLOP 相談役",
-      "group": "🟧手作業",
-      "updated_at": "2026-12-31T13:58:30.589936Z"
+      "group": "🟥判断待ち",
+      "updated_at": "2026-12-31T18:08:39.281331Z"
     },
     "session_01CYJnVt3SZWP8K6VmwWecwF": {
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-31T13:56:23.768082Z"
+      "updated_at": "2026-12-31T18:51:04.721046Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
