@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-31T00:00:00Z",
+  "last_checked": "2026-12-31T02:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -198,7 +198,7 @@
       "title": "🟧 SDF-CAM 完了報告",
       "base_title": "SDF-CAM 完了報告",
       "group": "🟧手作業",
-      "updated_at": "2026-12-30T23:23:35.735846Z"
+      "updated_at": "2026-12-31T01:28:17.657853Z"
     },
     "session_01CYJnVsZfxmoZyHPV49YADs": {
       "title": "🟦 SDF-CAM 調査",
@@ -210,7 +210,7 @@
       "title": "🟧 SDF-CAM 判断",
       "base_title": "SDF-CAM 判断",
       "group": "🟧手作業",
-      "updated_at": "2026-12-30T23:43:16.317296Z"
+      "updated_at": "2026-12-31T01:46:47.839063Z"
     },
     "session_01CYJnVuWdxapvEGny3EuhhJ": {
       "title": "🟦 SDF-CAM 検証",
@@ -243,16 +243,16 @@
       "updated_at": "2026-12-30T03:19:06.384388Z"
     },
     "session_01CYJnVqQuojcRw5VYqMyZGz": {
-      "title": "🟥 FLOP 相談役",
+      "title": "🟧 FLOP 相談役",
       "base_title": "FLOP 相談役",
-      "group": "🟥判断待ち",
-      "updated_at": "2026-12-30T23:58:17.425518Z"
+      "group": "🟧手作業",
+      "updated_at": "2026-12-31T01:51:07.798997Z"
     },
     "session_01CYJnVt3SZWP8K6VmwWecwF": {
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦外部待ち",
-      "updated_at": "2026-12-30T23:42:59.781252Z"
+      "updated_at": "2026-12-31T01:58:14.196282Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
