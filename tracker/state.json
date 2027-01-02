@@ -1,5 +1,5 @@
 {
-  "last_checked": "2027-01-02T14:00:00Z",
+  "last_checked": "2027-01-02T15:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -243,10 +243,10 @@
       "updated_at": "2027-01-02T09:26:42.471067Z"
     },
     "session_01CYJnVqQuojcRw5VYqMyZGz": {
-      "title": "🟥 FLOP 相談役",
+      "title": "🟧 FLOP 相談役",
       "base_title": "FLOP 相談役",
-      "group": "🟥判断待ち",
-      "updated_at": "2027-01-02T13:53:15.996496Z"
+      "group": "🟧手作業",
+      "updated_at": "2027-01-02T14:53:32.833457Z"
     },
     "session_01CYJnVt3SZWP8K6VmwWecwF": {
       "title": "🟦 SDF-CAM 開発",
