@@ -1,5 +1,5 @@
 {
-  "last_checked": "2027-01-02T03:00:00Z",
+  "last_checked": "2027-01-02T04:00:00Z",
   "self": "session_01XQTdaAEYnqDzHmLLr94d5X",
   "sessions": {
     "session_01CYJnVugiBUHase4M39htmJ": {
@@ -243,16 +243,16 @@
       "updated_at": "2026-12-31T03:18:20.978282Z"
     },
     "session_01CYJnVqQuojcRw5VYqMyZGz": {
-      "title": "🟥 FLOP 相談役",
+      "title": "🟧 FLOP 相談役",
       "base_title": "FLOP 相談役",
-      "group": "🟥判断待ち",
-      "updated_at": "2027-01-02T02:48:48.895074Z"
+      "group": "🟧手作業",
+      "updated_at": "2027-01-02T03:49:10.803599Z"
     },
     "session_01CYJnVt3SZWP8K6VmwWecwF": {
       "title": "🟦 SDF-CAM 開発",
       "base_title": "SDF-CAM 開発",
       "group": "🟦外部待ち",
-      "updated_at": "2027-01-02T02:26:59.575596Z"
+      "updated_at": "2027-01-02T03:58:32.507447Z"
     }
   },
   "done_rule": "✅は仕事全体が終わった時だけ。報告が区切りでも次の段階・確認・レビューが残っていれば🟥/🟧/🟦に入れる"
